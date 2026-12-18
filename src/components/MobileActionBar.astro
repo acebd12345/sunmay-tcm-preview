@@ -1,0 +1,150 @@
+---
+import { SITE } from '../data/site';
+---
+
+<nav class="mobile-action-bar" id="mobileActionBar" aria-label="手機版快速操作列">
+  <a href={SITE.phoneHref} class="mab-item">
+    <svg class="mab-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M5.4 4.2 C6.8 3.6, 8.2 4.1, 9.1 5.8 L10.2 8.1 C10.6 8.9, 10.2 9.8, 9.4 10.4 L8.3 11.2 C9.4 13.3, 11.1 15, 13.2 16.1 L14 15 C14.6 14.2, 15.5 13.8, 16.3 14.2 L18.6 15.3 C20.3 16.2, 20.8 17.6, 20.2 19 C19.5 20.5, 17.7 21.1, 15.9 20.6 C10.4 19.1, 5.3 14, 3.8 8.5 C3.3 6.7, 3.9 4.9, 5.4 4.2 Z"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+    <span>電話</span>
+  </a>
+
+  <a
+    href={SITE.lineUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mab-item"
+  >
+    <svg class="mab-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M12 4.2 C6.9 4.2, 3.2 7.4, 3.2 11.4 C3.2 13.8, 4.6 15.9, 6.8 17.2 L5.9 20.1 L9.4 18.4 C10.2 18.6, 11.1 18.7, 12 18.7 C17.1 18.7, 20.8 15.5, 20.8 11.4 C20.8 7.4, 17.1 4.2, 12 4.2 Z"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path d="M8.6 11.4 H15.4 M12 8.6 V14.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity="0" />
+    </svg>
+    <span>LINE</span>
+  </a>
+
+  <a href="#schedule" class="mab-item">
+    <svg class="mab-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect
+        x="4.2"
+        y="5.6"
+        width="15.6"
+        height="14.2"
+        rx="2"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+      />
+      <path
+        d="M8.2 3.8 V6.8 M15.8 3.8 V6.8 M4.4 10.2 H19.6 M8.5 14.2 H12.2"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+      />
+    </svg>
+    <span>門診表</span>
+  </a>
+
+  <a
+    href={SITE.bookingUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="mab-cta"
+  >
+    線上預約
+  </a>
+</nav>
+
+<style>
+  .mobile-action-bar {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .mobile-action-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 110;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.32fr);
+      align-items: center;
+      gap: 0.35rem;
+      min-height: 62px;
+      padding: 0.45rem 0.75rem calc(0.45rem + env(safe-area-inset-bottom));
+      background-color: var(--surface-header);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--line-gold);
+      box-shadow: 0 -6px 24px rgba(14, 18, 15, 0.08);
+      transform: translateY(115%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 280ms var(--ease-editorial), opacity 240ms ease;
+    }
+
+    .mobile-action-bar.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mab-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.16rem;
+      min-height: 46px;
+      color: var(--color-nav);
+      font-size: 0.72rem;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      transition: color 180ms ease;
+    }
+
+    .mab-item:hover,
+    .mab-item:focus-visible {
+      color: var(--color-forest);
+    }
+
+    .mab-icon {
+      width: 18px;
+      height: 18px;
+    }
+
+    .mab-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 0.9rem;
+      background-color: var(--btn-primary-bg);
+      color: var(--btn-primary-text);
+      border-radius: 3px;
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      transition: background-color 180ms ease;
+    }
+
+    .mab-cta:hover {
+      background-color: var(--btn-primary-hover);
+    }
+  }
+</style>

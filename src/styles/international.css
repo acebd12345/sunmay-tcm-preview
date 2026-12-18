@@ -4,13 +4,13 @@
    ========================================================================== */
 
 body.theme-en {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   color: var(--color-prose);
 }
 
 .theme-en .site-header--ruled {
-  background-color: rgba(250, 250, 247, 0.97);
-  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+  background-color: var(--surface-header);
+  border-bottom: 1px solid var(--line-forest);
   height: 76px;
 }
 
@@ -20,7 +20,7 @@ body.theme-en {
 
 /* ---------- HERO ---------- */
 .theme-en .en-hero {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   padding-top: clamp(2rem, 4.5vw, 3.75rem);
   padding-bottom: clamp(2.5rem, 5vw, 4.25rem);
 }
@@ -109,15 +109,15 @@ body.theme-en {
 /* ---------- BANDS ---------- */
 .theme-en .en-band {
   padding-block: clamp(3.5rem, 6vw, 5.5rem);
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
 }
 
 .theme-en .en-band--linen {
-  background-color: #f4f2ea;
+  background-color: var(--surface-linen);
 }
 
 .theme-en .en-band--sage {
-  background-color: #eef1e8;
+  background-color: var(--surface-sage);
 }
 
 .theme-en .en-h2 {
@@ -138,7 +138,7 @@ body.theme-en {
 
 .theme-en .en-reason-item {
   padding-top: 1.1rem;
-  border-top: 1px solid rgba(45, 82, 53, 0.2);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-en .en-reason-item h3 {
@@ -253,7 +253,7 @@ body.theme-en {
 .theme-en .en-hours-table td {
   text-align: left;
   padding: 0.6rem 0.75rem 0.6rem 0;
-  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+  border-bottom: 1px solid var(--line-forest);
   font-size: 0.92rem;
   font-variant-numeric: lining-nums tabular-nums;
 }
@@ -413,7 +413,7 @@ body.theme-en {
   grid-template-columns: 92px minmax(0, 1fr);
   gap: 0.75rem;
   padding-block: 0.85rem;
-  border-bottom: 1px solid rgba(45, 82, 53, 0.16);
+  border-bottom: 1px solid var(--line-forest);
   font-size: 0.93rem;
 }
 
@@ -427,7 +427,7 @@ body.theme-en {
   width: 100%;
   height: 100%;
   min-height: 360px;
-  border: 1px solid rgba(45, 82, 53, 0.18);
+  border: 1px solid var(--line-forest);
   border-radius: 3px;
   overflow: hidden;
 }

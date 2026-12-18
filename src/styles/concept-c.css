@@ -5,13 +5,13 @@
    ========================================================================== */
 
 body.theme-c {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   color: var(--color-prose);
 }
 
 .theme-c .site-header--ruled {
-  background-color: rgba(250, 250, 247, 0.97);
-  border-bottom: 1px solid rgba(45, 82, 53, 0.12);
+  background-color: var(--surface-header);
+  border-bottom: 1px solid var(--line-forest);
   height: 76px;
 }
 
@@ -21,9 +21,21 @@ body.theme-c {
 
 /* ---------- HERO ---------- */
 .theme-c .hero-c {
-  background-color: var(--bg-ivory);
+  position: relative;
+  background-color: var(--surface-base);
   padding-top: clamp(2rem, 4.5vw, 4rem);
   padding-bottom: clamp(2.25rem, 4.5vw, 4rem);
+}
+
+/* Subtle dark handmade botanical journal paper grain in nocturnal mode */
+html[data-theme="night"] .theme-c .hero-c::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: radial-gradient(rgba(234, 230, 216, 0.7) 0.65px, transparent 0.65px);
+  background-size: 14px 14px;
 }
 
 .theme-c .hero-c-grid {
@@ -55,6 +67,11 @@ body.theme-c {
   width: 54px;
   height: 16px;
   color: var(--accent-dusty-blue);
+  transition: color 600ms ease;
+}
+
+html[data-theme="night"] .theme-c .hero-c-pulse-svg {
+  color: var(--color-gold);
 }
 
 .theme-c .hero-c-title {
@@ -122,7 +139,7 @@ body.theme-c {
 
 /* ---------- CLEAN UNBOXED CLINIC INFO BAR ---------- */
 .theme-c .c-info-bar {
-  background-color: #f3f1e9;
+  background-color: var(--surface-quickbar);
   padding-block: 1.25rem;
 }
 
@@ -156,15 +173,15 @@ body.theme-c {
 /* ---------- SECTION BANDS (Tonal Shifts instead of repetitive hairlines) ---------- */
 .theme-c .c-band {
   padding-block: clamp(3.75rem, 6.5vw, 6rem);
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
 }
 
 .theme-c .c-band--linen {
-  background-color: #f4f2ea;
+  background-color: var(--surface-linen);
 }
 
 .theme-c .c-band--sage {
-  background-color: #eef1e8;
+  background-color: var(--surface-sage);
 }
 
 .theme-c .c-heading {
@@ -200,12 +217,17 @@ body.theme-c {
   margin-bottom: 1.75rem;
 }
 
+.theme-c .m-specs-toggle,
+.theme-c .c-loc-mrt-mobile {
+  display: none;
+}
+
 .theme-c .c-metrics-row {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
   padding-top: 1.15rem;
-  border-top: 1px solid rgba(45, 82, 53, 0.16);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-c .c-metric-title {
@@ -303,7 +325,7 @@ body.theme-c {
 }
 
 .theme-c .c-doc-row + .c-doc-row {
-  border-top: 1px solid rgba(45, 82, 53, 0.14);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-c .c-doc-plate img {
@@ -359,7 +381,7 @@ body.theme-c {
 .theme-c .c-sched-table td {
   padding: 1rem 0.65rem;
   text-align: center;
-  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+  border-bottom: 1px solid var(--line-forest);
 }
 
 .theme-c .c-sched-table thead th {
@@ -453,7 +475,7 @@ body.theme-c {
 
 .theme-c .c-testi-item {
   padding-top: 1.1rem;
-  border-top: 1px solid rgba(45, 82, 53, 0.18);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-c .c-testi-item.is-extra {
@@ -470,11 +492,11 @@ body.theme-c {
 }
 
 .theme-c .c-faq-row {
-  border-top: 1px solid rgba(45, 82, 53, 0.16);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-c .c-faq-row:last-child {
-  border-bottom: 1px solid rgba(45, 82, 53, 0.16);
+  border-bottom: 1px solid var(--line-forest);
 }
 
 .theme-c .c-faq-row summary {
@@ -549,10 +571,179 @@ body.theme-c {
   .theme-c .c-testi-open {
     grid-template-columns: 1fr;
   }
-  .theme-c .c-tr-open {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.35rem 0.9rem;
+
+  /* ---- MOBILE CONTENT STRATEGY (390x844 UX & Reading Order) ---- */
+  .theme-c main#main-content {
+    display: flex;
+    flex-direction: column;
   }
+  .theme-c .hero-c { order: 1; }
+  .theme-c .c-info-bar { order: 2; padding-block: 0; }
+  .theme-c #schedule { order: 3; }
+  .theme-c #treatments { order: 4; }
+  .theme-c #doctor { order: 5; }
+  .theme-c #about { order: 6; }
+  .theme-c #environment { order: 7; }
+  .theme-c #testimonials { order: 8; }
+  .theme-c #faq { order: 9; }
+  .theme-c #location { order: 10; padding-top: 2rem !important; padding-bottom: 2.5rem; }
+
+  .theme-c .c-info-grid {
+    display: none;
+  }
+
+  .theme-c .c-band {
+    padding-block: 2.35rem;
+  }
+
+  .theme-c .c-heading {
+    font-size: 1.55rem;
+    margin-bottom: 1.1rem;
+  }
+
+  /* Compact Schedule on Mobile */
+  .theme-c #schedule .schedule-actions {
+    display: none;
+  }
+
+  /* 3-col compact Treatments */
+  .theme-c .c-tr-open {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.05rem 0.55rem;
+  }
+  .theme-c .c-tr-item {
+    align-items: center;
+    text-align: center;
+  }
+  .theme-c .c-tr-art {
+    max-width: 86px;
+    margin-bottom: 0.3rem;
+  }
+  .theme-c .c-tr-name {
+    font-size: 0.84rem;
+    line-height: 1.35;
+    margin-bottom: 0;
+  }
+  .theme-c .c-tr-desc {
+    display: none;
+  }
+
+  /* Tabbed Physicians */
+  .theme-c .c-doc-row {
+    padding-block: 0.25rem 0;
+    gap: 1rem;
+  }
+  .theme-c .c-doc-row + .c-doc-row {
+    border-top: none;
+  }
+  .theme-c [data-doc-panel]:not(.is-mobile-active) {
+    display: none;
+  }
+  .theme-c .c-doc-plate img {
+    max-width: 215px;
+    aspect-ratio: 4 / 4.2;
+    margin-inline: auto;
+  }
+  .theme-c .c-doc-name {
+    font-size: 1.35rem;
+  }
+  .theme-c .c-doc-quote {
+    font-size: 0.96rem;
+    margin-bottom: 0.55rem;
+  }
+  .theme-c .c-doc-summary {
+    display: none;
+  }
+  .theme-c .c-doc-focus {
+    font-size: 0.83rem;
+    margin-bottom: 0.75rem;
+  }
+
+  /* Streamlined About: 1 photo only (lobby tree already shown in Hero), collapsed diagnostics */
+  .theme-c .c-philo-spread {
+    gap: 1.15rem;
+  }
+  .theme-c .c-philo-quote {
+    font-size: 1.08rem;
+    margin-bottom: 0.7rem;
+  }
+  .theme-c .c-philo-prose {
+    font-size: 0.92rem;
+    margin-bottom: 0.85rem;
+  }
+  .theme-c .m-specs-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.72rem 0;
+    border: none;
+    border-top: 1px solid var(--line-forest);
+    border-bottom: 1px solid var(--line-forest);
+    background: transparent;
+    font-family: var(--font-serif);
+    font-size: 0.9rem;
+    color: var(--color-green);
+    text-align: left;
+  }
+  .theme-c .c-metrics-wrap:not(.is-open) .c-metrics-row {
+    display: none;
+  }
+  .theme-c .c-metrics-row {
+    gap: 0.75rem;
+    padding-top: 0.8rem;
+    border-top: none;
+  }
+  .theme-c .c-philo-plates figure:last-child {
+    display: none;
+  }
+  .theme-c .c-philo-plates figure:first-child img {
+    aspect-ratio: 16 / 10;
+  }
+
+  /* 1-Card Swipeable Testimonials */
+  .theme-c .c-testi-open {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 0;
+  }
+  .theme-c .c-testi-open::-webkit-scrollbar {
+    display: none;
+  }
+  .theme-c .c-testi-item,
+  .theme-c .c-testi-item.is-extra {
+    display: block;
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    padding-top: 0.9rem;
+  }
+  .theme-c .c-testi-quote {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 0.5rem !important;
+  }
+  .theme-c .c-testi-quote.is-expanded {
+    display: block;
+    -webkit-line-clamp: unset;
+  }
+  .theme-c .c-testi-more-wrap {
+    display: none;
+  }
+
+  /* Merged Location + Mortar */
+  .theme-c .c-loc-mrt-mobile {
+    display: block;
+  }
+  .theme-c .c-loc-links-desktop,
+  .theme-c .c-loc-illu {
+    display: none;
+  }
+
   .theme-c .c-sched-desktop {
     display: none;
   }
@@ -561,6 +752,7 @@ body.theme-c {
   }
   .theme-c #location .a-loc-grid {
     grid-template-columns: 1fr !important;
+    gap: 1rem !important;
   }
   .theme-c #location .map-frame-wrap {
     height: auto !important;

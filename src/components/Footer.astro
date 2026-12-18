@@ -37,10 +37,21 @@ const prefix = isHome ? '' : '/';
           </a>
         </div>
       </div>
-      <div class="closing-cta-art" aria-hidden="true">
+      <div class="closing-cta-art art-swap" aria-hidden="true">
         <img
           src="/images/illustrations/footer-cta-mortar.webp"
           alt=""
+          class="art-swap__day"
+          data-theme-art="day"
+          width="881"
+          height="789"
+          loading="lazy"
+        />
+        <img
+          src="/images/illustrations/footer-cta-mortar-night.webp"
+          alt=""
+          class="art-swap__night"
+          data-theme-art="night"
           width="881"
           height="789"
           loading="lazy"
@@ -60,7 +71,7 @@ const prefix = isHome ? '' : '/';
     >
       <path
         d="M0,48 C260,8 520,66 840,34 C1120,6 1300,36 1440,20 L1440,72 L0,72 Z"
-        fill="#2D5235"
+        fill="var(--surface-footer-hill)"
       />
     </svg>
     <div class="closing-hill-inner">
@@ -118,10 +129,21 @@ const prefix = isHome ? '' : '/';
           </a>
         </div>
       </div>
-      <div class="closing-mono-plate" aria-hidden="true">
+      <div class="closing-mono-plate art-swap" aria-hidden="true">
         <img
           src="/images/illustrations/footer-cta-mortar.webp"
           alt=""
+          class="art-swap__day"
+          data-theme-art="day"
+          width="881"
+          height="789"
+          loading="lazy"
+        />
+        <img
+          src="/images/illustrations/footer-cta-mortar-night.webp"
+          alt=""
+          class="art-swap__night"
+          data-theme-art="night"
           width="881"
           height="789"
           loading="lazy"
@@ -206,16 +228,82 @@ const prefix = isHome ? '' : '/';
       </div>
     </div>
 
+    <div class="footer-mobile-compact">
+      <div class="fmc-brand">
+        <img
+          src={SITE.images.logoFooter}
+          alt="森美中醫診所 Logo"
+          class="footer-logo"
+          width="176"
+          height="44"
+          loading="lazy"
+        />
+        <p class="footer-tagline">
+          {lang === 'zh'
+            ? '用數據把脈，用溫度開方。'
+            : 'Precision Diagnostics, Warmth in Care.'}
+        </p>
+      </div>
+
+      <details class="fmc-acc">
+        <summary>
+          <span>{lang === 'zh' ? '診療項目（12 項）' : 'Treatments (12)'}</span>
+          <span class="fmc-plus" aria-hidden="true">+</span>
+        </summary>
+        <ul class="footer-links footer-links--two-col fmc-links">
+          {TREATMENTS.map((t) => (
+            <li><a href={t.href}>{t.name}</a></li>
+          ))}
+        </ul>
+      </details>
+
+      <details class="fmc-acc">
+        <summary>
+          <span>{lang === 'zh' ? '診所導覽與聯絡' : 'Clinic Links & Contact'}</span>
+          <span class="fmc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="fmc-split-links">
+          <ul class="footer-links">
+            <li><a href={`${prefix}#about`}>{lang === 'zh' ? '關於森美' : 'About Sunmay'}</a></li>
+            <li><a href={`${prefix}#doctor`}>{lang === 'zh' ? '醫師介紹' : 'Physicians'}</a></li>
+            <li><a href={`${prefix}#environment`}>{lang === 'zh' ? '診所環境' : 'Clinic Space'}</a></li>
+            <li><a href={`${prefix}#schedule`}>{lang === 'zh' ? '診療時間' : 'Clinic Hours'}</a></li>
+            <li><a href={`${prefix}#faq`}>{lang === 'zh' ? '常見問題' : 'FAQ'}</a></li>
+            <li><a href="/international-patients">English</a></li>
+          </ul>
+          <ul class="footer-links">
+            <li>
+              <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
+                {lang === 'zh' ? '仁愛路四段266巷15弄20號' : SITE.addressEn}
+              </a>
+            </li>
+            <li><a href={SITE.phoneHref}>{lang === 'zh' ? SITE.phoneDisplay : SITE.phoneIntl}</a></li>
+            <li><a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+          </ul>
+        </div>
+      </details>
+
+      <div class="fmc-social">
+        <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>
+        <span aria-hidden="true">·</span>
+        <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer">LINE</a>
+        <span aria-hidden="true">·</span>
+        <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
+        <span aria-hidden="true">·</span>
+        <a href={SITE.social.threads} target="_blank" rel="noopener noreferrer">Threads</a>
+      </div>
+    </div>
+
     <div class="footer-bottom">
       <span>© 2026 森美中醫診所 Sunmay TCM Clinic</span>
-      <span>台北市大安區 · 02-2701-0768</span>
+      <span class="footer-bottom-desktop-meta">台北市大安區 · 02-2701-0768</span>
     </div>
   </div>
 </footer>
 
 <style>
   .closing-cta {
-    background-color: #fafaf7;
+    background-color: var(--surface-base);
     overflow: hidden;
   }
 
@@ -239,18 +327,18 @@ const prefix = isHome ? '' : '/';
     font-weight: 400;
     line-height: 1.38;
     letter-spacing: 0.06em;
-    color: #2d5235;
+    color: var(--color-forest);
     margin-bottom: 0.65rem;
   }
 
   .closing-heading--light {
-    color: #fafaf7;
+    color: #F0E8CF;
     text-align: center;
     margin-bottom: 1.45rem;
   }
 
   .closing-sub {
-    color: #58554e;
+    color: var(--color-prose);
     font-size: 0.98rem;
     line-height: 1.85;
     margin-bottom: 1.55rem;
@@ -271,8 +359,8 @@ const prefix = isHome ? '' : '/';
     display: inline-flex;
     align-items: center;
     padding: 0.85rem 1.75rem;
-    background-color: #407248;
-    color: #fafaf7;
+    background-color: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
     border-radius: 3px;
     font-size: 0.94rem;
     letter-spacing: 0.08em;
@@ -281,25 +369,34 @@ const prefix = isHome ? '' : '/';
   }
 
   .closing-btn-primary:hover {
-    background-color: #2d5235;
+    background-color: var(--btn-primary-hover);
   }
 
   .closing-btn-ivory {
     display: inline-flex;
     align-items: center;
     padding: 0.85rem 1.75rem;
-    background-color: #fafaf7;
-    color: #2d5235;
+    background-color: #FAFAF7;
+    color: #2D5235;
     border-radius: 3px;
     font-size: 0.94rem;
     font-weight: 500;
     letter-spacing: 0.08em;
     white-space: nowrap;
-    transition: background-color 220ms ease;
+    transition: background-color 220ms ease, color 220ms ease;
   }
 
   .closing-btn-ivory:hover {
-    background-color: #f0ede2;
+    background-color: #F0EDE2;
+  }
+
+  :global(html[data-theme="night"]) .closing-btn-ivory {
+    background-color: #3D6A4A;
+    color: #F0E8CF;
+  }
+
+  :global(html[data-theme="night"]) .closing-btn-ivory:hover {
+    background-color: #4C7F5A;
   }
 
   .closing-phone {
@@ -308,26 +405,26 @@ const prefix = isHome ? '' : '/';
     font-size: 1.02rem;
     line-height: 1.25;
     letter-spacing: 0.04em;
-    color: #4a4840;
+    color: var(--color-nav);
     white-space: nowrap;
   }
 
   .closing-phone--light {
-    color: #fafaf7;
+    color: #F0E8CF;
   }
 
   .closing-line-link {
     font-size: 0.88rem;
     letter-spacing: 0.06em;
-    color: #407248;
-    border-bottom: 1px solid rgba(173, 162, 141, 0.55);
+    color: var(--color-green);
+    border-bottom: 1px solid var(--line-gold-strong);
     padding-bottom: 2px;
     white-space: nowrap;
   }
 
   .closing-line-link--light {
-    color: #e5dfd1;
-    border-bottom-color: rgba(250, 250, 247, 0.45);
+    color: #E5DFD1;
+    border-bottom-color: rgba(240, 232, 207, 0.45);
   }
 
   .closing-cta-art,
@@ -357,13 +454,124 @@ const prefix = isHome ? '' : '/';
   }
 
   .closing-hill-inner {
-    background-color: #2d5235;
+    background-color: var(--surface-footer-hill);
     padding-block: clamp(2.25rem, 4vw, 3.5rem) clamp(1.25rem, 2.5vw, 2rem);
-    border-bottom: 1px solid rgba(250, 250, 247, 0.14);
+    border-bottom: 1px solid rgba(240, 232, 207, 0.14);
   }
 
   .closing-cta--monograph {
-    background-color: #f3f1e9;
+    background-color: var(--surface-quickbar);
+  }
+
+  .footer-mobile-compact {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    :global(.theme-a .closing-cta),
+    :global(.theme-b .closing-cta),
+    :global(.theme-c .closing-cta) {
+      display: none;
+    }
+
+    .site-footer {
+      padding-top: 2rem;
+      padding-bottom: calc(6.75rem + env(safe-area-inset-bottom));
+    }
+
+    .footer-grid {
+      display: none;
+    }
+
+    .footer-mobile-compact {
+      display: block;
+    }
+
+    .fmc-brand {
+      text-align: center;
+      padding-bottom: 1.1rem;
+      border-bottom: 1px solid rgba(234, 230, 216, 0.14);
+    }
+
+    .fmc-brand .footer-logo {
+      margin-inline: auto;
+      height: 36px;
+      margin-bottom: 0.55rem;
+    }
+
+    .fmc-brand .footer-tagline {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+    }
+
+    .fmc-acc {
+      border-bottom: 1px solid rgba(234, 230, 216, 0.14);
+    }
+
+    .fmc-acc summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-block: 0.82rem;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--font-serif);
+      font-size: 0.94rem;
+      color: var(--color-gold);
+      letter-spacing: 0.08em;
+    }
+
+    .fmc-acc summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .fmc-plus {
+      font-size: 1.05rem;
+      transition: transform 200ms ease;
+    }
+
+    .fmc-acc[open] .fmc-plus {
+      transform: rotate(45deg);
+    }
+
+    .fmc-links {
+      padding-bottom: 0.95rem;
+    }
+
+    .fmc-split-links {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem 1.25rem;
+      padding-bottom: 0.95rem;
+    }
+
+    .fmc-social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.35rem 0.52rem;
+      padding-block: 0.9rem 0.8rem;
+      font-size: 0.8rem;
+      color: rgba(234, 230, 216, 0.86);
+      letter-spacing: 0.04em;
+    }
+
+    .fmc-social span {
+      opacity: 0.45;
+    }
+
+    .footer-bottom {
+      justify-content: center;
+      padding-top: 0.65rem;
+      padding-bottom: 0;
+      font-size: 0.76rem;
+      border-top: 1px solid rgba(234, 230, 216, 0.12);
+    }
+
+    .footer-bottom-desktop-meta {
+      display: none;
+    }
   }
 
   @media (max-width: 860px) {

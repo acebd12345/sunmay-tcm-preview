@@ -49,24 +49,71 @@ const jsonLd = homepageMeta.jsonlds?.[0];
     <!-- I. HERO: THE LIVING HERBAL LANDSCAPE -->
     <section class="hero-b" aria-label="森美中醫草本山景主視覺">
       <div class="hero-b-canvas">
-        <div class="hero-b-bg hero-b-bg--desktop" aria-hidden="true">
+        <div class="hero-b-bg hero-b-bg--desktop art-swap hero-bg-swap" aria-hidden="true">
           <img
             src="/images/concepts/hero-b-desktop.webp"
             alt="森美草本山景全景故事插畫"
+            class="art-swap__day"
+            data-theme-art="day"
             width="1680"
             height="945"
             loading="eager"
           />
+          <img
+            src="/images/concepts/hero-b-desktop-night.webp"
+            alt="森美月夜草本山谷全景故事插畫"
+            class="art-swap__night"
+            data-theme-art="night"
+            width="1680"
+            height="945"
+            loading="lazy"
+          />
         </div>
-        <div class="hero-b-bg hero-b-bg--mobile" aria-hidden="true">
+        <div class="hero-b-bg hero-b-bg--mobile art-swap hero-bg-swap" aria-hidden="true">
           <img
             src="/images/concepts/hero-b-mobile.webp"
             alt="森美草本山景手機版故事插畫"
+            class="art-swap__day"
+            data-theme-art="day"
             width="756"
             height="1344"
             loading="eager"
           />
+          <img
+            src="/images/concepts/hero-b-mobile-night.webp"
+            alt="森美月夜草本山谷手機版故事插畫"
+            class="art-swap__night"
+            data-theme-art="night"
+            width="756"
+            height="1344"
+            loading="lazy"
+          />
         </div>
+
+        <!-- Subtle nocturnal stars, soft lantern warmth & path guide light -->
+        <svg
+          class="hero-b-night-fx"
+          data-night-ambient
+          viewBox="0 0 1680 945"
+          preserveAspectRatio="xMidYMid slice"
+          aria-hidden="true"
+        >
+          <circle class="star star--1" cx="120" cy="86" r="2.2" />
+          <circle class="star star--2" cx="290" cy="140" r="1.7" />
+          <circle class="star star--3" cx="430" cy="68" r="2" />
+          <circle class="star star--4" cx="1260" cy="92" r="1.8" />
+          <circle class="star star--5" cx="1445" cy="135" r="2.3" />
+          <circle class="star star--6" cx="1575" cy="76" r="1.9" />
+          <circle class="lantern lantern--1" cx="210" cy="495" r="16" />
+          <circle class="lantern lantern--2" cx="505" cy="605" r="14" />
+          <circle class="lantern lantern--3" cx="1270" cy="590" r="15" />
+          <path id="valleyPathGuide" d="M 960 885 Q 1030 785 1135 725" fill="none" stroke="none" />
+          <circle class="path-spark" r="3.4">
+            <animateMotion dur="9.5s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1">
+              <mpath href="#valleyPathGuide" />
+            </animateMotion>
+          </circle>
+        </svg>
 
         <div class="hero-b-overlay">
           <p class="hero-b-eyebrow" data-hero-stagger>台北大安區 · 中醫診所</p>
@@ -95,7 +142,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
 
     <!-- II. CURVED HILLSIDE: ABOUT & CARE PROCESS -->
     <svg class="b-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0,34 C320,4 720,52 1080,22 C1260,8 1380,18 1440,26 L1440,54 L0,54 Z" fill="#f1f3eb" />
+      <path d="M0,34 C320,4 720,52 1080,22 C1260,8 1380,18 1440,26 L1440,54 L0,54 Z" fill="var(--b-wave-sage)" />
     </svg>
 
     <section id="about" class="b-band-sage">
@@ -148,8 +195,8 @@ const jsonLd = homepageMeta.jsonlds?.[0];
       </div>
     </section>
 
-    <svg class="b-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true" style="background-color: #fafaf7;">
-      <path d="M0,0 L1440,0 L1440,26 C1160,52 780,6 420,38 C200,52 70,32 0,20 Z" fill="#f1f3eb" />
+    <svg class="b-wave b-wave--to-ivory" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,0 L1440,0 L1440,26 C1160,52 780,6 420,38 C200,52 70,32 0,20 Z" fill="var(--b-wave-sage)" />
     </svg>
 
     <!-- III. EARLY SCHEDULE -->
@@ -312,9 +359,28 @@ const jsonLd = homepageMeta.jsonlds?.[0];
       <div class="container">
         <h2 class="b-h2">醫師團隊</h2>
 
+        <div class="m-doc-tabs" role="tablist" aria-label="選擇介紹醫師">
+          {DOCTORS.map((doc, idx) => (
+            <button
+              type="button"
+              role="tab"
+              class={`m-doc-tab ${idx === 0 ? 'is-active' : ''}`}
+              aria-selected={idx === 0 ? 'true' : 'false'}
+              data-doc-tab={doc.id}
+            >
+              {doc.name.replace(' 中醫師', '')}
+            </button>
+          ))}
+        </div>
+
         <div class="b-doc-grid">
-          {DOCTORS.map((doc) => (
-            <article id={doc.id} class="b-doc-card" data-reveal>
+          {DOCTORS.map((doc, idx) => (
+            <article
+              id={doc.id}
+              data-doc-panel
+              class={`b-doc-card ${idx === 0 ? 'is-mobile-active' : ''}`}
+              data-reveal
+            >
               <div class="b-doc-portrait">
                 <img
                   src={doc.photo}
@@ -392,7 +458,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
     </section>
 
     <!-- VII. TESTIMONIALS -->
-    <section id="testimonials" class="b-band-sage" style="background-color: #f4f2ea;">
+    <section id="testimonials" class="b-band-sage b-band-testi">
       <div class="container">
         <div class="b-testi-head">
           <h2 class="b-h2">患者評價</h2>
@@ -403,15 +469,23 @@ const jsonLd = homepageMeta.jsonlds?.[0];
           </div>
         </div>
 
-        <div class="b-testi-grid" id="bTestiGrid">
+        <div class="b-testi-grid" id="bTestiGrid" data-m-testi-track>
           {TESTIMONIALS.slice(0, 6).map((item) => (
-            <article class="b-testi-card" data-topic-label={item.topic}>
-              <p class="b-testi-quote">「{item.quote}」</p>
+            <article class="b-testi-card" data-topic-label={item.topic} data-m-testi-card>
+              <p class="b-testi-quote" data-m-testi-quote>「{item.quote}」</p>
+              <button type="button" class="m-testi-expand" data-m-testi-expand>
+                展開閱讀
+              </button>
               <div class="b-testi-meta">
                 {item.author} · {item.topic}
               </div>
             </article>
           ))}
+        </div>
+        <div class="m-testi-pager" aria-label="評價輪播控制">
+          <button type="button" class="m-testi-nav-btn" data-m-testi-prev aria-label="上一則評價">←</button>
+          <div class="m-testi-dots" data-m-testi-dots></div>
+          <button type="button" class="m-testi-nav-btn" data-m-testi-next aria-label="下一則評價">→</button>
         </div>
       </div>
     </section>
@@ -453,17 +527,28 @@ const jsonLd = homepageMeta.jsonlds?.[0];
             <strong>台北市大安區<span style="white-space: nowrap;">仁愛路四段266巷15弄20號</span></strong> {SITE.addressNote}<br />
             捷運信義安和站或忠孝敦化站步行約 <span style="white-space: nowrap;">7–9 分鐘</span>。
           </p>
-          <p style="margin-bottom: 1.35rem;">
+          <p class="b-loc-links-desktop" style="margin-bottom: 1.35rem;">
             電話：<a href={SITE.phoneHref} style="color: var(--color-forest);">{SITE.phoneDisplay}</a>
             <span style="margin-inline: 0.75rem;">｜</span>
             <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" style="color: var(--color-green); border-bottom: 1px solid var(--line-gold-strong); white-space: nowrap;">
               開啟 Google 地圖 ↗
             </a>
           </p>
-          <div style="max-width: 265px;">
+          <div class="b-loc-illu art-swap" style="max-width: 265px;">
             <img
               src="/images/illustrations/location-daan.webp"
               alt="大安靜巷示意插畫"
+              class="art-swap__day"
+              data-theme-art="day"
+              width="500"
+              height="427"
+              loading="lazy"
+            />
+            <img
+              src="/images/illustrations/location-daan-night.webp"
+              alt="大安靜巷夜間示意插畫"
+              class="art-swap__night"
+              data-theme-art="night"
               width="500"
               height="427"
               loading="lazy"
@@ -471,13 +556,27 @@ const jsonLd = homepageMeta.jsonlds?.[0];
           </div>
         </div>
 
-        <div class="map-frame-wrap">
-          <iframe
-            src={SITE.mapsEmbedUrl}
-            title="森美中醫診所 Google 地圖"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
+        <div class="b-loc-map-col">
+          <div class="map-frame-wrap">
+            <iframe
+              src={SITE.mapsEmbedUrl}
+              title="森美中醫診所 Google 地圖"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <div class="m-loc-mobile-actions">
+            <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Google 導航 ↗
+            </a>
+            <a href={SITE.phoneHref} class="btn-outline">
+              電話聯絡
+            </a>
+          </div>
+          <div class="m-loc-mortar art-swap" aria-hidden="true">
+            <img src="/images/illustrations/footer-cta-mortar.webp" alt="" class="art-swap__day" data-theme-art="day" width="881" height="789" loading="lazy" />
+            <img src="/images/illustrations/footer-cta-mortar-night.webp" alt="" class="art-swap__night" data-theme-art="night" width="881" height="789" loading="lazy" />
+          </div>
         </div>
       </div>
     </section>

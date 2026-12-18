@@ -132,21 +132,21 @@ ul, ol {
   justify-content: center;
   gap: 0.6rem;
   padding: 0.82rem 1.7rem;
-  background-color: var(--color-green);
-  color: #FAFAF7;
-  border: 1px solid var(--color-green);
+  background-color: var(--btn-primary-bg);
+  color: var(--btn-primary-text);
+  border: 1px solid var(--btn-primary-bg);
   border-radius: 3px;
   font-family: var(--font-sans);
   font-size: 0.92rem;
   font-weight: 400;
   letter-spacing: 0.08em;
   line-height: 1.2;
-  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease;
+  transition: background-color var(--dur-fast) ease, border-color var(--dur-fast) ease, color var(--dur-fast) ease;
 }
 
 .btn-primary:hover {
-  background-color: var(--color-forest);
-  border-color: var(--color-forest);
+  background-color: var(--btn-primary-hover);
+  border-color: var(--btn-primary-hover);
 }
 
 .btn-outline {
@@ -170,7 +170,7 @@ ul, ol {
 .btn-outline:hover {
   border-color: var(--color-green);
   color: var(--color-green);
-  background-color: rgba(64, 114, 72, 0.04);
+  background-color: var(--wash-sage);
 }
 
 .editorial-link {
@@ -212,6 +212,80 @@ ul, ol {
   mix-blend-mode: normal;
 }
 
+/* Stacked Day & Night Illustration Crossfade */
+.art-swap {
+  position: relative;
+}
+
+.art-swap__day,
+.art-swap__night {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity var(--dur-theme) var(--ease-editorial);
+}
+
+.art-swap__day {
+  opacity: 1;
+}
+
+.art-swap__night {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+html[data-theme="night"] .art-swap__day {
+  opacity: 0;
+}
+
+html[data-theme="night"] .art-swap__night {
+  opacity: 1;
+}
+
+.hero-bg-swap .art-swap__day,
+.hero-bg-swap .art-swap__night {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: inherit;
+}
+
+.doc-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 28px;
+  padding-inline: 0.5rem;
+  border-radius: 2px;
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  transition: opacity 200ms ease, background-color var(--dur-theme) var(--ease-editorial), color var(--dur-theme) var(--ease-editorial);
+}
+
+.doc-badge--lee {
+  background-color: var(--badge-lee-bg);
+  color: var(--badge-lee-text);
+}
+
+.doc-badge--dong {
+  background-color: var(--badge-dong-bg);
+  color: var(--badge-dong-text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-swap__day,
+  .art-swap__night {
+    transition-duration: 0.001ms;
+  }
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -232,5 +306,218 @@ ul, ol {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+  }
+}
+
+/* ==========================================================================
+   MOBILE CONTENT STRATEGY SHARED PATTERNS (Hidden on Desktop > 768px)
+   ========================================================================== */
+.m-shortcut-bar,
+.m-doc-tabs,
+.m-testi-pager,
+.m-testi-expand,
+.m-loc-mobile-actions,
+.m-loc-mortar {
+  display: none;
+}
+
+.m-specs-acc {
+  margin-top: 0.5rem;
+}
+
+.m-specs-acc summary {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  /* 1. Compact 3-action shortcut strip (replaces verbose hero info stack) */
+  .m-shortcut-bar {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background-color: var(--surface-quickbar);
+    border-top: 1px solid var(--line-gold);
+    border-bottom: 1px solid var(--line-gold);
+    order: 2;
+  }
+
+  .m-shortcut-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.42rem;
+    min-height: 54px;
+    padding: 0.65rem 0.5rem;
+    font-family: var(--font-serif);
+    font-size: 0.86rem;
+    color: var(--color-forest);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+
+  .m-shortcut-link + .m-shortcut-link {
+    border-left: 1px solid var(--line-gold);
+  }
+
+  .m-shortcut-icon {
+    width: 16px;
+    height: 16px;
+    color: var(--color-gold-text);
+    flex-shrink: 0;
+  }
+
+  /* 2. Tabbed Physician Switcher */
+  .m-doc-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.35rem;
+    border-bottom: 1px solid var(--line-gold);
+  }
+
+  .m-doc-tab {
+    position: relative;
+    padding: 0.68rem 0.5rem 0.75rem;
+    border: none;
+    background: transparent;
+    font-family: var(--font-serif);
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    color: var(--color-body);
+    text-align: center;
+    transition: color 180ms ease;
+  }
+
+  .m-doc-tab::after {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: -1px;
+    height: 2px;
+    background-color: var(--color-forest);
+    transform: scaleX(0);
+    transition: transform 240ms var(--ease-editorial);
+  }
+
+  .m-doc-tab.is-active {
+    color: var(--color-forest);
+    font-weight: 500;
+  }
+
+  .m-doc-tab.is-active::after {
+    transform: scaleX(1);
+  }
+
+  /* 3. Collapsible Diagnostic Specs (About section C) */
+  .m-specs-acc {
+    border-top: 1px solid var(--line-forest);
+    border-bottom: 1px solid var(--line-forest);
+    margin-bottom: 1rem;
+  }
+
+  .m-specs-acc summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 0.72rem;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--font-serif);
+    font-size: 0.92rem;
+    color: var(--color-green);
+  }
+
+  .m-specs-acc summary::-webkit-details-marker {
+    display: none;
+  }
+
+  /* 4. 1-Card Swipeable Testimonial Carousel Controls */
+  .m-testi-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    padding-top: 0.25rem;
+  }
+
+  .m-testi-nav-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line-gold-strong);
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-forest);
+    font-size: 0.95rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .m-testi-nav-btn:disabled {
+    opacity: 0.32;
+    cursor: default;
+  }
+
+  .m-testi-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.42rem;
+    flex-wrap: wrap;
+  }
+
+  .m-testi-dot {
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--line-gold-strong);
+    transition: background-color 200ms ease, transform 200ms ease;
+  }
+
+  .m-testi-dot.is-active {
+    background-color: var(--color-forest);
+    transform: scale(1.25);
+  }
+
+  .m-testi-expand {
+    display: inline-block;
+    border: none;
+    background: transparent;
+    padding: 0;
+    margin-top: -0.25rem;
+    margin-bottom: 0.65rem;
+    color: var(--color-green);
+    font-size: 0.82rem;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--line-gold);
+  }
+
+  /* 5. Merged Location + Action Row + Closing Mortar */
+  .m-loc-mobile-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  .m-loc-mobile-actions a {
+    min-height: 44px;
+    padding-inline: 0.75rem;
+    font-size: 0.88rem;
+  }
+
+  .m-loc-mortar {
+    display: block;
+    max-width: 228px;
+    margin: 1.5rem auto -2.5rem;
+  }
+
+  .m-loc-mortar img {
+    width: 100%;
+    height: auto;
   }
 }

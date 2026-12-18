@@ -20,6 +20,48 @@
   --accent-dusty-blue: #78919B;
   --accent-mustard: #C6A15D;
 
+  /* Semantic Surface, Interactive & Illustration Variables (Day Defaults) */
+  --surface-base: #FAFAF7;
+  --surface-linen: #F4F2EA;
+  --surface-sage: #EEF1E8;
+  --surface-oat: #F4F1E8;
+  --surface-quickbar: #F3F1E9;
+  --surface-header: rgba(250, 250, 247, 0.96);
+  --surface-dropdown: #FAFAF7;
+  --surface-footer: #2D5235;
+  --surface-footer-hill: #2D5235;
+  --surface-cta-band: #F4F2EA;
+  --b-wave-sage: #F1F3EB;
+
+  --btn-primary-bg: #407248;
+  --btn-primary-hover: #2D5235;
+  --btn-primary-text: #FAFAF7;
+  --btn-active-bg: #2D5235;
+  --btn-active-text: #FAFAF7;
+
+  --badge-lee-bg: #2D5235;
+  --badge-lee-text: #FAFAF7;
+  --badge-dong-bg: #91A58A;
+  --badge-dong-text: #1A1A18;
+
+  --color-moonlight: #F0E8CF;
+  --color-firefly: #E4CE87;
+  --deep-foliage: #294638;
+
+  --logo-filter: none;
+  --footer-logo-filter: brightness(0) invert(1);
+  --hero-scroll-shadow: 0 1px 8px rgba(250, 250, 247, 0.94);
+
+  --sprig-leaf: #91A58A;
+  --sprig-stem: #587355;
+  --sprig-vein: #FAFAF7;
+  --sprig-vein-opacity: 0.65;
+
+  --switcher-bg: #FAFAF7;
+  --switcher-text: #4A4840;
+  --switcher-active-bg: #2D5235;
+  --switcher-active-text: #FAFAF7;
+
   /* Hairlines & Organic Washes */
   --line-gold: rgba(173, 162, 141, 0.34);
   --line-gold-strong: rgba(173, 162, 141, 0.58);
@@ -51,4 +93,142 @@
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-fast: 240ms;
   --dur-med: 480ms;
+  --dur-theme: 1050ms;
+}
+
+/* ==========================================================================
+   SHARED NIGHTTIME PALETTE — Quiet Botanical Nocturne (Concept A & Subpages)
+   ========================================================================== */
+html[data-theme="night"] {
+  --bg-ivory: #14251F;
+  --bg-ivory-soft: #1D3028;
+  --bg-paper-wash: #23372D;
+
+  --color-forest: #EAE6D8;
+  --color-green: #91AB91;
+  --color-gold: #C9AC78;
+  --color-gold-text: #C9AC78;
+  --color-nav: #DCE1D4;
+  --color-body: #A3AF9F;
+  --color-prose: #C1C9BA;
+  --color-body-deep: #B5BFB0;
+  --color-charcoal: #EAE6D8;
+
+  --accent-sage: #91AB91;
+  --accent-terracotta: #B47A64;
+  --accent-apricot: #C9AC78;
+  --accent-dusty-blue: #687F88;
+  --accent-mustard: #C9AC78;
+
+  --surface-base: #14251F;
+  --surface-linen: #1B2D26;
+  --surface-sage: #1D3028;
+  --surface-oat: #23372D;
+  --surface-quickbar: #101E19;
+  --surface-header: rgba(20, 37, 31, 0.92);
+  --surface-dropdown: #1D3028;
+  --surface-footer: #0F1D18;
+  --surface-footer-hill: #15232C;
+  --surface-cta-band: #1D3028;
+  --b-wave-sage: #1E2E36;
+
+  --btn-primary-bg: #3D6A4A;
+  --btn-primary-hover: #4C7F5A;
+  --btn-primary-text: #F0E8CF;
+  --btn-active-bg: #3D6A4A;
+  --btn-active-text: #F0E8CF;
+
+  --badge-lee-bg: #3D6A4A;
+  --badge-lee-text: #F0E8CF;
+  --badge-dong-bg: #B47A64;
+  --badge-dong-text: #F0E8CF;
+
+  --logo-filter: brightness(0) invert(0.92) sepia(0.14) saturate(0.45);
+  --footer-logo-filter: brightness(0) invert(0.92) sepia(0.14) saturate(0.45);
+  --hero-scroll-shadow: 0 2px 12px rgba(15, 25, 32, 0.85);
+
+  --sprig-leaf: #7C967B;
+  --sprig-stem: #C9AC78;
+  --sprig-vein: #EAE6D8;
+  --sprig-vein-opacity: 0.48;
+
+  --switcher-bg: #1D3028;
+  --switcher-text: #DCE1D4;
+  --switcher-active-bg: #C9AC78;
+  --switcher-active-text: #14251F;
+
+  --line-gold: rgba(201, 172, 120, 0.22);
+  --line-gold-strong: rgba(201, 172, 120, 0.44);
+  --line-forest: rgba(169, 191, 164, 0.2);
+  --wash-apricot: rgba(201, 172, 120, 0.12);
+  --wash-sage: rgba(145, 171, 145, 0.12);
+}
+
+/* Concept B Night Override — The Nighttime Herbal Valley (#18262E) */
+html[data-theme="night"] body.theme-b {
+  --bg-ivory: #18262E;
+  --bg-ivory-soft: #1E2E36;
+  --bg-paper-wash: #22343D;
+  --surface-base: #18262E;
+  --surface-linen: #1C2B33;
+  --surface-sage: #1E2E36;
+  --surface-oat: #22343D;
+  --surface-quickbar: #152229;
+  --surface-header: rgba(24, 38, 46, 0.92);
+  --surface-dropdown: #1E2E36;
+  --surface-footer: #111D24;
+  --surface-footer-hill: #15232C;
+  --b-wave-sage: #1E2E36;
+  --switcher-bg: #1E2E36;
+  --switcher-active-text: #18262E;
+}
+
+/* Concept C Night Override — Nocturnal Materia Medica (#20251F) */
+html[data-theme="night"] body.theme-c {
+  --bg-ivory: #20251F;
+  --bg-ivory-soft: #262C24;
+  --bg-paper-wash: #293027;
+  --surface-base: #20251F;
+  --surface-linen: #262C24;
+  --surface-sage: #232A22;
+  --surface-oat: #293027;
+  --surface-quickbar: #1A1F19;
+  --surface-header: rgba(32, 37, 31, 0.93);
+  --surface-dropdown: #262C24;
+  --surface-footer: #171B16;
+  --switcher-bg: #262C24;
+  --switcher-active-text: #20251F;
+}
+
+/* Graceful 1.05s Environmental Theme Transition */
+html.is-theme-transitioning,
+html.is-theme-transitioning body,
+html.is-theme-transitioning header,
+html.is-theme-transitioning section,
+html.is-theme-transitioning footer,
+html.is-theme-transitioning nav,
+html.is-theme-transitioning aside,
+html.is-theme-transitioning main,
+html.is-theme-transitioning a,
+html.is-theme-transitioning button,
+html.is-theme-transitioning h1,
+html.is-theme-transitioning h2,
+html.is-theme-transitioning h3,
+html.is-theme-transitioning h4,
+html.is-theme-transitioning p,
+html.is-theme-transitioning span,
+html.is-theme-transitioning th,
+html.is-theme-transitioning td,
+html.is-theme-transitioning svg,
+html.is-theme-transitioning path {
+  transition-property: background-color, color, border-color, fill, stroke, opacity;
+  transition-duration: var(--dur-theme);
+  transition-timing-function: var(--ease-editorial);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.is-theme-transitioning,
+  html.is-theme-transitioning * {
+    transition-duration: 0.001ms !important;
+  }
 }

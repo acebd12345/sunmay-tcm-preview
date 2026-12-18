@@ -4,13 +4,13 @@
    ========================================================================== */
 
 body.theme-a {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   color: var(--color-prose);
 }
 
 .theme-a .site-header--default {
-  background-color: rgba(250, 250, 247, 0.96);
-  border-bottom: 1px solid rgba(173, 162, 141, 0.2);
+  background-color: var(--surface-header);
+  border-bottom: 1px solid var(--line-gold);
   height: 74px;
 }
 
@@ -21,7 +21,7 @@ body.theme-a {
 /* ---------- HERO: Forest Clearing ---------- */
 .theme-a .hero-a {
   position: relative;
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   overflow: hidden;
 }
 
@@ -51,6 +51,60 @@ body.theme-a {
 
 .theme-a .hero-a-bg--mobile {
   display: none;
+}
+
+/* Nighttime fireflies layer — calm irregular drift & opacity */
+.theme-a .hero-a-fireflies {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1250ms var(--ease-editorial);
+}
+
+html[data-theme="night"] .theme-a .hero-a-fireflies {
+  opacity: 1;
+}
+
+.theme-a .hero-a-fireflies .ff circle {
+  fill: #E4CE87;
+}
+
+.theme-a .hero-a-fireflies .ff .ff-halo {
+  fill: #E4CE87;
+  opacity: 0.24;
+}
+
+.theme-a .hero-a-fireflies .ff {
+  animation: ffDriftA 7.2s ease-in-out infinite alternate;
+}
+
+.theme-a .hero-a-fireflies .ff--2 { animation: ffDriftB 6.1s ease-in-out 0.8s infinite alternate; }
+.theme-a .hero-a-fireflies .ff--3 { animation: ffDriftA 8.4s ease-in-out 1.7s infinite alternate; }
+.theme-a .hero-a-fireflies .ff--4 { animation: ffDriftB 6.9s ease-in-out 0.4s infinite alternate; }
+.theme-a .hero-a-fireflies .ff--5 { animation: ffDriftA 7.8s ease-in-out 2.1s infinite alternate; }
+.theme-a .hero-a-fireflies .ff--6 { animation: ffDriftB 5.8s ease-in-out 1.2s infinite alternate; }
+.theme-a .hero-a-fireflies .ff--7 { animation: ffDriftA 8.9s ease-in-out 0.3s infinite alternate; }
+
+html:not([data-theme="night"]) .theme-a .hero-a-fireflies .ff,
+.theme-a .hero-a-fireflies.is-tab-hidden .ff,
+.theme-a .hero-a-fireflies.is-offscreen .ff {
+  animation-play-state: paused;
+}
+
+@keyframes ffDriftA {
+  0%   { opacity: 0.35; transform: translate(0, 0); }
+  50%  { opacity: 0.92; transform: translate(6px, -9px); }
+  100% { opacity: 0.48; transform: translate(-4px, -15px); }
+}
+
+@keyframes ffDriftB {
+  0%   { opacity: 0.28; transform: translate(0, 0); }
+  55%  { opacity: 0.88; transform: translate(-7px, -7px); }
+  100% { opacity: 0.42; transform: translate(5px, -12px); }
 }
 
 .theme-a .hero-a-overlay {
@@ -114,7 +168,7 @@ body.theme-a {
 
 /* ---------- CLEAN QUICK INFO BAR ---------- */
 .theme-a .quick-bar {
-  background-color: #f3f1e9;
+  background-color: var(--surface-quickbar);
   padding-block: 1.15rem;
 }
 
@@ -153,15 +207,15 @@ body.theme-a {
 /* ---------- SECTIONS (Tonal Rhythm, Zero Repetitive Eyebrows) ---------- */
 .theme-a .a-sec {
   padding-block: clamp(3.75rem, 6.2vw, 5.75rem);
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
 }
 
 .theme-a .a-sec--sage {
-  background-color: #eef1e8;
+  background-color: var(--surface-sage);
 }
 
 .theme-a .a-sec--linen {
-  background-color: #f4f2ea;
+  background-color: var(--surface-linen);
 }
 
 .theme-a .a-h2 {
@@ -253,9 +307,9 @@ body.theme-a {
 }
 
 .theme-a .a-filter-btn.is-active {
-  background-color: var(--color-forest);
-  border-color: var(--color-forest);
-  color: #fafaf7;
+  background-color: var(--btn-active-bg);
+  border-color: var(--btn-active-bg);
+  color: var(--btn-active-text);
 }
 
 .theme-a .a-tr-grid {
@@ -323,7 +377,7 @@ body.theme-a {
 }
 
 .theme-a .a-doc-spread + .a-doc-spread {
-  border-top: 1px solid rgba(45, 82, 53, 0.14);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-a .a-doc-spread--flip {
@@ -378,7 +432,7 @@ body.theme-a {
 
 .theme-a .a-doc-details {
   margin-bottom: 1.15rem;
-  border-top: 1px solid rgba(45, 82, 53, 0.16);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-a .a-doc-details summary {
@@ -418,7 +472,7 @@ body.theme-a {
 .theme-a .a-doc-cta {
   font-size: 0.9rem;
   color: var(--color-forest);
-  border-bottom: 1px solid var(--color-gold-strong);
+  border-bottom: 1px solid var(--line-gold-strong);
   padding-bottom: 2px;
   white-space: nowrap;
 }
@@ -493,13 +547,13 @@ body.theme-a {
 }
 
 .theme-a .doc-badge--lee {
-  background-color: var(--color-forest);
-  color: #fafaf7;
+  background-color: var(--badge-lee-bg);
+  color: var(--badge-lee-text);
 }
 
 .theme-a .doc-badge--dong {
-  background-color: var(--accent-sage);
-  color: #1a1a18;
+  background-color: var(--badge-dong-bg);
+  color: var(--badge-dong-text);
 }
 
 .theme-a .is-dimmed {
@@ -552,8 +606,8 @@ body.theme-a {
 }
 
 .theme-a .a-env-btn:hover {
-  background-color: var(--color-forest);
-  color: #fafaf7;
+  background-color: var(--btn-active-bg);
+  color: var(--btn-active-text);
 }
 
 .theme-a .a-env-side {
@@ -803,16 +857,187 @@ body.theme-a {
   .theme-a .a-loc-grid {
     grid-template-columns: 1fr;
   }
+
+  /* ---- MOBILE CONTENT STRATEGY (390x844 UX & Reading Order) ---- */
+  .theme-a main#main-content {
+    display: flex;
+    flex-direction: column;
+  }
+  .theme-a .hero-a { order: 1; }
+  .theme-a .quick-bar { order: 2; padding-block: 0; }
+  .theme-a #schedule { order: 3; }
+  .theme-a #treatments { order: 4; }
+  .theme-a #doctor { order: 5; }
+  .theme-a #about { order: 6; }
+  .theme-a #environment { order: 7; }
+  .theme-a #testimonials { order: 8; }
+  .theme-a #faq { order: 9; }
+  .theme-a #location { order: 10; }
+
+  .theme-a .quick-bar-grid {
+    display: none;
+  }
+
+  .theme-a .a-sec {
+    padding-block: 2.35rem;
+  }
+
+  .theme-a .a-h2 {
+    margin-bottom: 1.15rem;
+    font-size: 1.55rem;
+  }
+
+  /* Schedule compact mobile height */
+  .theme-a .a-sched-head {
+    margin-bottom: 1rem;
+    gap: 0.75rem;
+  }
+  .theme-a .a-sched-clock {
+    width: 46px;
+  }
+  .theme-a #schedule .schedule-actions {
+    display: none;
+  }
+
+  /* 3-col compact Treatments (Art + Title only; click opens full subpage) */
+  .theme-a .a-tr-top {
+    margin-bottom: 1.25rem;
+    gap: 0.8rem;
+  }
+  .theme-a .a-tr-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.05rem 0.55rem;
+  }
+  .theme-a .a-tr-card {
+    padding: 0.2rem 0.1rem;
+  }
+  .theme-a .a-tr-art {
+    max-width: 86px;
+    margin-bottom: 0.35rem;
+  }
+  .theme-a .a-tr-name {
+    font-size: 0.84rem;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+    margin-bottom: 0;
+  }
+  .theme-a .a-tr-desc {
+    display: none;
+  }
+
+  /* Tabbed Physicians */
+  .theme-a .a-doc-spread {
+    padding-block: 0.25rem 0;
+    gap: 1rem;
+  }
+  .theme-a .a-doc-spread + .a-doc-spread {
+    border-top: none;
+  }
+  .theme-a [data-doc-panel]:not(.is-mobile-active) {
+    display: none;
+  }
   .theme-a .a-doc-spread--flip .a-doc-photo {
     order: 0;
   }
-  .theme-a .a-tr-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem 0.75rem;
+  .theme-a .a-doc-photo {
+    max-width: 215px;
+    aspect-ratio: 4 / 4.2;
+    margin-inline: auto;
+    border-radius: 130px 130px 4px 4px;
   }
+  .theme-a .a-doc-name {
+    font-size: 1.35rem;
+  }
+  .theme-a .a-doc-quote {
+    font-size: 0.96rem;
+    margin-bottom: 0.55rem;
+  }
+  .theme-a .a-doc-focus {
+    font-size: 0.83rem;
+    margin-bottom: 0.75rem;
+  }
+  .theme-a .a-doc-details {
+    margin-bottom: 0.85rem;
+  }
+
+  /* Streamlined About */
+  .theme-a .a-about-grid {
+    gap: 1.15rem;
+  }
+  .theme-a .a-about-arch {
+    aspect-ratio: 16 / 10;
+    max-width: 100%;
+    border-radius: 110px 110px 4px 4px;
+  }
+  .theme-a .a-about-quote {
+    font-size: 1.08rem;
+    margin-block: 0 0.75rem;
+  }
+  .theme-a .a-about-prose {
+    font-size: 0.92rem;
+    gap: 0.65rem;
+  }
+
+  /* Compact Environment Viewer */
   .theme-a .a-env-side {
-    grid-template-columns: 1fr 1fr;
+    display: none;
   }
+
+  /* 1-Card Swipeable Testimonials */
+  .theme-a .a-testi-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 0;
+  }
+  .theme-a .a-testi-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .theme-a .a-testi-item,
+  .theme-a .a-testi-item.is-extra {
+    display: block;
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    padding-top: 0.9rem;
+  }
+  .theme-a .a-testi-quote {
+    font-size: 0.93rem;
+    line-height: 1.75;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .theme-a .a-testi-quote.is-expanded {
+    display: block;
+    -webkit-line-clamp: unset;
+  }
+  .theme-a .a-testi-more-wrap {
+    display: none;
+  }
+
+  /* Merged Location + Mortar */
+  .theme-a .a-loc-row--mobile-hide,
+  .theme-a .a-loc-illu {
+    display: none;
+  }
+  .theme-a .a-loc-grid {
+    gap: 1rem;
+  }
+  .theme-a .a-loc-rows {
+    margin-bottom: 0.35rem;
+  }
+  .theme-a .a-loc-row {
+    padding-block: 0.62rem;
+    font-size: 0.88rem;
+  }
+  .theme-a #location {
+    padding-bottom: 2.5rem;
+  }
+
   .theme-a .a-sched-table-desktop {
     display: none;
   }

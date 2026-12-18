@@ -1,5 +1,6 @@
 ---
 import { SITE, TREATMENTS } from '../data/site';
+import ThemeToggle from './ThemeToggle.astro';
 
 interface Props {
   isHome?: boolean;
@@ -83,6 +84,7 @@ const prefix = isHome ? '' : '/';
             </a>
           </li>
         </ul>
+        <ThemeToggle lang={lang} variant="desktop" />
         <a
           href={SITE.bookingUrl}
           target="_blank"
@@ -144,6 +146,7 @@ const prefix = isHome ? '' : '/';
             </a>
           </li>
         </ul>
+        <ThemeToggle lang={lang} variant="desktop" />
         <a
           href={SITE.lineUrl}
           target="_blank"
@@ -156,6 +159,7 @@ const prefix = isHome ? '' : '/';
     )}
 
     <div class="nav-mobile-actions">
+      <ThemeToggle lang={lang} variant="mobile" />
       <a
         href={SITE.lineUrl}
         target="_blank"

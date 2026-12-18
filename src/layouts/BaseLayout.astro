@@ -5,6 +5,7 @@ import '../styles/editorial.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ConceptSwitcher from '../components/ConceptSwitcher.astro';
+import MobileActionBar from '../components/MobileActionBar.astro';
 import { SITE } from '../data/site';
 
 interface AlternateLink {
@@ -65,6 +66,23 @@ const {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script is:inline>
+      (function () {
+        var k = 'sunmay-theme';
+        var t = null;
+        try {
+          t = window.localStorage.getItem(k);
+        } catch (e) {}
+        if (t !== 'day' && t !== 'night') {
+          t =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'night'
+              : 'day';
+        }
+        document.documentElement.dataset.theme = t;
+        document.documentElement.style.colorScheme = t === 'night' ? 'dark' : 'light';
+      })();
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     {keywords && <meta name="keywords" content={keywords} />}
@@ -124,8 +142,13 @@ const {
       ctaVariant={footerCtaVariant}
     />
     {activeConcept && <ConceptSwitcher active={activeConcept} />}
+    {(activeConcept === 'a' || activeConcept === 'b' || activeConcept === 'c') && (
+      <MobileActionBar />
+    )}
     <script>
+      import '../scripts/theme.ts';
       import '../scripts/motion.ts';
+      import '../scripts/mobile-ux.ts';
     </script>
   </body>
 </html>

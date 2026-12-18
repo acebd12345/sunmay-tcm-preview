@@ -4,13 +4,13 @@
    ========================================================================== */
 
 body.theme-b {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   color: var(--color-prose);
 }
 
 .theme-b .site-header--default {
-  background-color: rgba(250, 250, 247, 0.96);
-  border-bottom: 1px solid rgba(173, 162, 141, 0.2);
+  background-color: var(--surface-header);
+  border-bottom: 1px solid var(--line-gold);
   height: 74px;
 }
 
@@ -21,7 +21,7 @@ body.theme-b {
 /* ---------- HERO ---------- */
 .theme-b .hero-b {
   position: relative;
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   overflow: hidden;
 }
 
@@ -49,6 +49,63 @@ body.theme-b {
 
 .theme-b .hero-b-bg--mobile {
   display: none;
+}
+
+/* Nighttime stars, lantern warmth & quiet valley path guide */
+.theme-b .hero-b-night-fx {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1250ms var(--ease-editorial);
+}
+
+html[data-theme="night"] .theme-b .hero-b-night-fx {
+  opacity: 1;
+}
+
+.theme-b .hero-b-night-fx .star {
+  fill: #E4CE87;
+  animation: bTwinkle 5.6s ease-in-out infinite alternate;
+}
+
+.theme-b .hero-b-night-fx .star--2 { animation-delay: 1.1s; animation-duration: 6.4s; }
+.theme-b .hero-b-night-fx .star--3 { animation-delay: 2.3s; animation-duration: 4.9s; }
+.theme-b .hero-b-night-fx .star--4 { animation-delay: 0.7s; animation-duration: 6.8s; }
+.theme-b .hero-b-night-fx .star--5 { animation-delay: 1.9s; animation-duration: 5.3s; }
+.theme-b .hero-b-night-fx .star--6 { animation-delay: 2.9s; animation-duration: 6.1s; }
+
+.theme-b .hero-b-night-fx .lantern {
+  fill: #E4CE87;
+  opacity: 0.14;
+  animation: bLanternBreath 5.2s ease-in-out infinite alternate;
+}
+
+.theme-b .hero-b-night-fx .lantern--2 { animation-delay: 1.4s; }
+.theme-b .hero-b-night-fx .lantern--3 { animation-delay: 2.6s; }
+
+.theme-b .hero-b-night-fx .path-spark {
+  fill: #F0E8CF;
+  opacity: 0.72;
+}
+
+html:not([data-theme="night"]) .theme-b .hero-b-night-fx *,
+.theme-b .hero-b-night-fx.is-tab-hidden *,
+.theme-b .hero-b-night-fx.is-offscreen * {
+  animation-play-state: paused;
+}
+
+@keyframes bTwinkle {
+  0%   { opacity: 0.32; }
+  100% { opacity: 0.92; }
+}
+
+@keyframes bLanternBreath {
+  0%   { opacity: 0.08; transform: scale(0.95); }
+  100% { opacity: 0.2; transform: scale(1.06); }
 }
 
 .theme-b .hero-b-overlay {
@@ -125,8 +182,8 @@ body.theme-b {
   font-size: 0.82rem;
   letter-spacing: 0.14em;
   color: var(--color-forest);
-  text-shadow: 0 1px 8px rgba(250, 250, 247, 0.94);
-  transition: transform 200ms ease;
+  text-shadow: var(--hero-scroll-shadow);
+  transition: transform 200ms ease, color 300ms ease;
 }
 
 .theme-b .hero-b-scroll:hover {
@@ -140,18 +197,26 @@ body.theme-b {
   height: clamp(28px, 3.8vw, 54px);
 }
 
+.theme-b .b-wave--to-ivory {
+  background-color: var(--surface-base);
+}
+
 .theme-b .b-band-sage {
-  background-color: #f1f3eb;
+  background-color: var(--b-wave-sage);
   padding-block: clamp(2.75rem, 5vw, 4.5rem);
 }
 
+.theme-b .b-band-testi {
+  background-color: var(--surface-linen);
+}
+
 .theme-b .b-band-oat {
-  background-color: #f4f1e8;
+  background-color: var(--surface-oat);
   padding-block: clamp(3.25rem, 5.5vw, 5rem);
 }
 
 .theme-b .b-band-ivory {
-  background-color: var(--bg-ivory);
+  background-color: var(--surface-base);
   padding-block: clamp(3.5rem, 6vw, 5.5rem);
 }
 
@@ -207,7 +272,7 @@ body.theme-b {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.25rem, 2.5vw, 2rem);
   padding-top: 1.85rem;
-  border-top: 1px solid rgba(45, 82, 53, 0.16);
+  border-top: 1px solid var(--line-forest);
 }
 
 .theme-b .b-step-title {
@@ -232,7 +297,7 @@ body.theme-b {
 }
 
 .theme-b .b-sched-surface {
-  background-color: #f4f1e8;
+  background-color: var(--surface-oat);
   padding: clamp(1.25rem, 2.8vw, 2rem);
   border-radius: 3px;
 }
@@ -460,9 +525,9 @@ body.theme-b {
 }
 
 .theme-b .b-chip.is-active {
-  background-color: var(--color-forest);
-  border-color: var(--color-forest);
-  color: #fafaf7;
+  background-color: var(--btn-active-bg);
+  border-color: var(--btn-active-bg);
+  color: var(--btn-active-text);
 }
 
 .theme-b .b-testi-grid {
@@ -619,17 +684,176 @@ body.theme-b {
   .theme-b .hero-b-scroll {
     margin-bottom: 0.7rem;
   }
-  .theme-b .b-journey-steps,
-  .theme-b .b-testi-grid {
-    grid-template-columns: 1fr;
+  .theme-b main#main-content {
+    display: flex;
+    flex-direction: column;
+  }
+  .theme-b .hero-b { order: 1; }
+  .theme-b #schedule { order: 2; }
+  .theme-b #treatments { order: 3; padding-top: 2.35rem !important; }
+  .theme-b #doctor { order: 4; }
+  .theme-b #about { order: 5; }
+  .theme-b #environment { order: 6; }
+  .theme-b #testimonials { order: 7; }
+  .theme-b #faq { order: 8; }
+  .theme-b #location { order: 9; padding-top: 2rem !important; padding-bottom: 2.5rem; }
+  .theme-b .b-wave { display: none; }
+
+  .theme-b .b-band-sage,
+  .theme-b .b-band-oat,
+  .theme-b .b-band-ivory {
+    padding-block: 2.35rem;
+  }
+
+  .theme-b .b-h2 {
+    font-size: 1.55rem;
+    margin-bottom: 0.75rem;
+  }
+
+  /* Compact Schedule on Mobile */
+  .theme-b .b-sched-layout {
+    gap: 1.1rem;
+  }
+  .theme-b .b-sched-layout > div:first-child p,
+  .theme-b .b-sched-layout > div:first-child > div {
+    display: none;
+  }
+  .theme-b .b-sched-surface {
+    padding: 0.9rem;
+  }
+
+  /* 3-col compact Treatments */
+  .theme-b .b-chapters {
+    gap: 1.6rem;
+    margin-top: 1.15rem;
+  }
+  .theme-b .b-chapter-head {
+    margin-bottom: 0.9rem;
+    padding-bottom: 0.45rem;
+  }
+  .theme-b .b-chapter-title {
+    font-size: 1rem;
   }
   .theme-b .b-chapter-grid,
   .theme-b .b-chapter-grid[data-cols="5"],
   .theme-b .b-chapter-grid[data-cols="4"],
   .theme-b .b-chapter-grid[data-cols="3"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.15rem 0.75rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem 0.55rem;
   }
+  .theme-b .b-tr-item {
+    align-items: center;
+    text-align: center;
+  }
+  .theme-b .b-tr-art {
+    max-width: 82px;
+    margin-bottom: 0.3rem;
+  }
+  .theme-b .b-tr-name {
+    font-size: 0.84rem;
+    line-height: 1.35;
+    margin-bottom: 0;
+  }
+  .theme-b .b-tr-desc {
+    display: none;
+  }
+
+  /* Tabbed Physicians */
+  .theme-b .b-doc-grid {
+    grid-template-columns: 1fr;
+    margin-top: 0;
+    gap: 0;
+  }
+  .theme-b [data-doc-panel]:not(.is-mobile-active) {
+    display: none;
+  }
+  .theme-b .b-doc-portrait {
+    max-width: 215px;
+    aspect-ratio: 4 / 4.2;
+    margin-inline: auto;
+    margin-bottom: 0.9rem;
+    border-radius: 130px 130px 4px 4px;
+  }
+  .theme-b .b-doc-name {
+    font-size: 1.35rem;
+  }
+  .theme-b .b-doc-quote {
+    font-size: 0.96rem;
+    margin-bottom: 0.55rem;
+  }
+
+  /* Compact About (single clinic photo, tidy 3-step summary) */
+  .theme-b .b-about-grid {
+    gap: 1.15rem;
+    margin-bottom: 1.25rem;
+  }
+  .theme-b .b-about-photos {
+    grid-template-columns: 1fr;
+  }
+  .theme-b .b-about-photos img:last-child {
+    display: none;
+  }
+  .theme-b .b-about-photos img:first-child {
+    aspect-ratio: 16 / 10;
+  }
+  .theme-b .b-journey-steps {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding-top: 1rem;
+  }
+
+  /* Compact Environment Filmstrip */
+  .theme-b .b-env-head {
+    margin-bottom: 1rem;
+  }
+
+  /* 1-Card Swipeable Testimonials */
+  .theme-b .b-testi-head {
+    margin-bottom: 1rem;
+  }
+  .theme-b .b-topic-chips {
+    display: none;
+  }
+  .theme-b .b-testi-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    gap: 0;
+  }
+  .theme-b .b-testi-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .theme-b .b-testi-card {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: start;
+    padding-top: 0.9rem;
+  }
+  .theme-b .b-testi-quote {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+  }
+  .theme-b .b-testi-quote.is-expanded {
+    display: block;
+    -webkit-line-clamp: unset;
+  }
+
+  /* Merged Location + Mortar */
+  .theme-b .b-loc-grid {
+    gap: 1rem;
+  }
+  .theme-b .b-loc-links-desktop,
+  .theme-b .b-loc-illu {
+    display: none;
+  }
+  .theme-b .map-frame-wrap {
+    aspect-ratio: 16 / 10;
+  }
+
   .theme-b .b-sched-desktop {
     display: none;
   }

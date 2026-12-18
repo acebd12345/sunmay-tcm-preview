@@ -8,6 +8,7 @@ const concepts = [
     zhTitle: '森之間・療癒林間',
     href: '/concept-a',
     preview: '/images/concepts/preview-a.webp',
+    previewNight: '/images/concepts/preview-a-night.webp',
     summary: '以雙樹冠包圍象牙白林間空地作為首屏舞台，往下承接可依類別篩選的 12 項透明手繪診療圖鑑、鼠尾草底色醫師專訪與「1 寬 + 2 細節」診所空間檢視。',
   },
   {
@@ -15,6 +16,7 @@ const concepts = [
     zhTitle: '草本山景・故事長卷',
     href: '/concept-b',
     preview: '/images/concepts/preview-b.webp',
+    previewNight: '/images/concepts/preview-b-night.webp',
     summary: '由開闊草本山丘與把脈、研藥微小故事引入，將門診時刻表優先置於第 3 區塊，療程依「筋膜疼痛／體態美顏／內婦兒調養」三大臨床項目分區展開。',
   },
   {
@@ -22,6 +24,7 @@ const concepts = [
     zhTitle: '當代數據本草圖誌',
     href: '/concept-c',
     preview: '/images/concepts/preview-c.webp',
+    previewNight: '/images/concepts/preview-c-night.webp',
     summary: '桌機以宋體大字搭配大廳實景與草本把脈有機遮罩，手機版對齊定稿 v4 上下留白配置；內文改採純淨的紙色明暗分段與大圖診所空間瀏覽器。',
   },
 ];
@@ -54,13 +57,24 @@ const concepts = [
       <div class="hub-cards">
         {concepts.map((c) => (
           <article class="hub-card">
-            <a href={c.href} class="hub-thumb-wrap">
+            <a href={c.href} class="hub-thumb-wrap art-swap">
               <img
                 src={c.preview}
                 alt={`${c.zhTitle} 主視覺預覽`}
+                class="art-swap__day"
+                data-theme-art="day"
                 width="1200"
                 height="675"
                 loading="eager"
+              />
+              <img
+                src={c.previewNight}
+                alt={`${c.zhTitle} 夜間版主視覺預覽`}
+                class="art-swap__night"
+                data-theme-art="night"
+                width="1200"
+                height="675"
+                loading="lazy"
               />
             </a>
             <div class="hub-card-body">
@@ -99,21 +113,21 @@ const concepts = [
 
 <style>
   .hub-main {
-    background-color: #fafaf7;
+    background-color: var(--surface-base);
     padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
   }
 
   .hub-hero {
     padding-top: clamp(2.5rem, 5vw, 4.25rem);
     padding-bottom: clamp(2rem, 4vw, 3rem);
-    border-bottom: 1px solid rgba(173, 162, 141, 0.28);
+    border-bottom: 1px solid var(--line-gold);
   }
 
   .hub-title {
     font-family: var(--font-serif);
     font-size: clamp(1.85rem, 3.2vw, 2.75rem);
     font-weight: 400;
-    color: #2d5235;
+    color: var(--color-forest);
     letter-spacing: 0.06em;
     margin-bottom: 0.85rem;
   }
@@ -122,14 +136,14 @@ const concepts = [
     max-width: 50rem;
     font-size: 0.96rem;
     line-height: 1.9;
-    color: #58554e;
+    color: var(--color-prose);
     margin-bottom: 1.5rem;
   }
 
   .hub-lead code {
     font-size: 0.88em;
-    color: #2d5235;
-    background-color: #f2efe6;
+    color: var(--color-forest);
+    background-color: var(--surface-linen);
     padding: 0.1rem 0.35rem;
     border-radius: 2px;
   }
@@ -161,14 +175,14 @@ const concepts = [
     overflow: hidden;
     border-radius: 3px;
     margin-bottom: 1rem;
-    border: 1px solid rgba(45, 82, 53, 0.14);
+    border: 1px solid var(--line-forest);
   }
 
   .hub-thumb-wrap img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 280ms ease;
+    transition: transform 280ms ease, opacity var(--dur-theme) var(--ease-editorial);
   }
 
   .hub-card:hover .hub-thumb-wrap img {
@@ -184,7 +198,7 @@ const concepts = [
   .hub-card-code {
     font-family: var(--font-serif);
     font-size: 0.84rem;
-    color: #8a7b61;
+    color: var(--color-gold-text);
     margin-bottom: 0.3rem;
   }
 
@@ -192,30 +206,30 @@ const concepts = [
     font-family: var(--font-serif);
     font-size: 1.32rem;
     font-weight: 400;
-    color: #2d5235;
+    color: var(--color-forest);
     margin-bottom: 0.55rem;
   }
 
   .hub-card-summary {
     font-size: 0.9rem;
     line-height: 1.82;
-    color: #58554e;
+    color: var(--color-prose);
     margin-bottom: 1rem;
   }
 
   .hub-enter-link {
     margin-top: auto;
     align-self: flex-start;
-    color: #407248;
+    color: var(--color-green);
     font-size: 0.92rem;
-    border-bottom: 1px solid rgba(173, 162, 141, 0.6);
+    border-bottom: 1px solid var(--line-gold-strong);
     padding-bottom: 2px;
   }
 
   .hub-notes {
     margin-top: clamp(2.5rem, 4.5vw, 3.75rem);
     padding-top: 2rem;
-    border-top: 1px solid rgba(173, 162, 141, 0.28);
+    border-top: 1px solid var(--line-gold);
   }
 
   .hub-notes-grid {
@@ -227,14 +241,14 @@ const concepts = [
   .hub-notes h3 {
     font-family: var(--font-serif);
     font-size: 1.06rem;
-    color: #2d5235;
+    color: var(--color-forest);
     margin-bottom: 0.55rem;
   }
 
   .hub-notes p {
     font-size: 0.9rem;
     line-height: 1.85;
-    color: #58554e;
+    color: var(--color-prose);
   }
 
   .hub-sublinks ul {
@@ -245,8 +259,8 @@ const concepts = [
   }
 
   .hub-sublinks a {
-    color: #407248;
-    border-bottom: 1px solid rgba(173, 162, 141, 0.45);
+    color: var(--color-green);
+    border-bottom: 1px solid var(--line-gold);
   }
 
   @media (max-width: 1024px) {

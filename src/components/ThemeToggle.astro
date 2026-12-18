@@ -1,0 +1,147 @@
+---
+interface Props {
+  lang?: 'zh' | 'en';
+  variant?: 'desktop' | 'mobile';
+}
+
+const { lang = 'zh', variant = 'desktop' } = Astro.props;
+const defaultLabel = lang === 'en' ? 'Switch to nighttime mode' : '切換至夜間模式';
+---
+
+<button
+  type="button"
+  class={`theme-toggle theme-toggle--${variant}`}
+  data-theme-toggle
+  aria-pressed="false"
+  aria-label={defaultLabel}
+  title={defaultLabel}
+>
+  <span class="theme-toggle__glyph" aria-hidden="true">
+    <!-- Hand-drawn editorial sun with imperfect brushed rays -->
+    <svg
+      class="theme-toggle__sun"
+      viewBox="0 0 32 32"
+      fill="none"
+      focusable="false"
+    >
+      <path
+        d="M16 10.6 C19.2 10.4, 21.5 12.8, 21.4 16 C21.6 19.3, 19.1 21.6, 15.8 21.4 C12.5 21.5, 10.4 19, 10.6 15.8 C10.5 12.7, 12.8 10.5, 16 10.6 Z"
+        fill="currentColor"
+        fill-opacity="0.14"
+        stroke="currentColor"
+        stroke-width="1.45"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path d="M16 3.5 C16.2 5.4, 15.8 6.8, 16 7.9" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+      <path d="M16.1 24.1 C15.9 25.6, 16.2 27.1, 15.9 28.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+      <path d="M3.6 16.1 C5.3 15.8, 6.7 16.1, 7.9 15.9" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+      <path d="M24.1 16 C25.7 16.2, 27 15.8, 28.5 16.1" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" />
+      <path d="M7.3 7.5 C8.5 8.8, 9.6 9.8, 10.5 10.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M21.4 21.4 C22.5 22.3, 23.6 23.5, 24.7 24.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M24.6 7.4 C23.4 8.5, 22.4 9.6, 21.5 10.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M10.5 21.4 C9.4 22.6, 8.3 23.6, 7.2 24.7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+    </svg>
+
+    <!-- Hand-painted crescent moon with two tiny irregular stars -->
+    <svg
+      class="theme-toggle__moon"
+      viewBox="0 0 32 32"
+      fill="none"
+      focusable="false"
+    >
+      <path
+        d="M19.8 6.4 C15.1 7.2, 12.1 11.4, 12.6 16.3 C13.1 21.1, 17.2 24.6, 22.2 24.1 C23.4 24, 24.6 23.6, 25.5 23 C22.2 25.8, 17.2 26.8, 12.8 24.7 C8.1 22.4, 6.2 16.8, 8.3 11.9 C10.2 7.5, 15.1 5.1, 19.8 6.4 Z"
+        fill="#F0E8CF"
+        fill-opacity="0.22"
+        stroke="#F0E8CF"
+        stroke-width="1.45"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+      <path
+        d="M23.5 8.5 L24.1 10.4 L26 11 L24.1 11.6 L23.5 13.5 L22.9 11.6 L21 11 L22.9 10.4 Z"
+        fill="#E4CE87"
+      />
+      <circle cx="25.8" cy="17.2" r="1.1" fill="#E4CE87" />
+    </svg>
+  </span>
+</button>
+
+<style>
+  .theme-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--color-nav);
+    flex-shrink: 0;
+    transition:
+      border-color 260ms ease,
+      background-color 260ms ease,
+      color 260ms ease;
+  }
+
+  .theme-toggle:hover {
+    border-color: var(--line-gold-strong);
+    background-color: var(--wash-sage);
+    color: var(--color-forest);
+  }
+
+  .theme-toggle:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  .theme-toggle__glyph {
+    position: relative;
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  .theme-toggle__sun,
+  .theme-toggle__moon {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transition:
+      transform 720ms var(--ease-editorial),
+      opacity 560ms var(--ease-editorial);
+  }
+
+  .theme-toggle__sun {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+    color: var(--color-gold-text);
+  }
+
+  .theme-toggle__moon {
+    opacity: 0;
+    transform: rotate(38deg) scale(0.72);
+  }
+
+  :global(html[data-theme="night"]) .theme-toggle__sun {
+    opacity: 0;
+    transform: rotate(-52deg) scale(0.68);
+  }
+
+  :global(html[data-theme="night"]) .theme-toggle__moon {
+    opacity: 1;
+    transform: rotate(0deg) scale(1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .theme-toggle__sun,
+    .theme-toggle__moon {
+      transition-duration: 0.001ms;
+    }
+  }
+</style>
