@@ -1,0 +1,163 @@
+---
+interface Props {
+  active: 'hub' | 'a' | 'b' | 'c';
+}
+
+const { active } = Astro.props;
+
+const items = [
+  { id: 'hub', label: '總覽', href: '/' },
+  { id: 'a', label: 'A 森之間', href: '/concept-a' },
+  { id: 'b', label: 'B 草本山景', href: '/concept-b' },
+  { id: 'c', label: 'C 當代本草', href: '/concept-c' },
+] as const;
+---
+
+<aside class="concept-switcher" id="conceptSwitcher" aria-label="網站設計版本切換器">
+  <button
+    type="button"
+    class="cs-toggle"
+    id="csToggleBtn"
+    aria-expanded="true"
+    aria-controls="csLinks"
+    title="收合或展開設計方案切換"
+  >
+    <span class="cs-dot" aria-hidden="true"></span>
+    <span class="cs-toggle-label">版本</span>
+  </button>
+
+  <nav class="cs-links" id="csLinks">
+    {items.map((item) => (
+      <a
+        href={item.href}
+        class={`cs-link ${active === item.id ? 'is-active' : ''}`}
+        aria-current={active === item.id ? 'page' : undefined}
+      >
+        {item.label}
+      </a>
+    ))}
+  </nav>
+</aside>
+
+<style>
+  .concept-switcher {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    z-index: 120;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 4px;
+    background-color: #fafaf7;
+    border: 1px solid rgba(45, 82, 53, 0.24);
+    border-radius: 3px;
+    box-shadow: 0 6px 24px rgba(26, 26, 24, 0.08);
+    font-family: var(--font-sans);
+    max-width: calc(100vw - 24px);
+  }
+
+  .concept-switcher.is-collapsed .cs-links {
+    display: none;
+  }
+
+  .cs-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #4a4840;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    padding: 6px 9px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .cs-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #407248;
+  }
+
+  .cs-links {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .cs-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cs-link {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    color: #4a4840;
+    border-radius: 2px;
+    white-space: nowrap;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  .cs-link:hover {
+    color: #2d5235;
+    background-color: rgba(45, 82, 53, 0.07);
+  }
+
+  .cs-link.is-active {
+    background-color: #2d5235;
+    color: #fafaf7;
+    font-weight: 500;
+  }
+
+  @media (max-width: 768px) {
+    .concept-switcher:not(.is-expanded) .cs-links {
+      display: none;
+    }
+
+    .concept-switcher {
+      right: 10px;
+      bottom: 10px;
+      padding: 3px;
+    }
+
+    .cs-toggle {
+      padding: 5px 7px;
+      font-size: 11px;
+    }
+
+    .cs-link {
+      padding: 5px 7px;
+      font-size: 11px;
+    }
+  }
+</style>
+
+<script>
+  const switcher = document.getElementById('conceptSwitcher');
+  const toggleBtn = document.getElementById('csToggleBtn');
+  if (switcher && toggleBtn) {
+    const syncState = () => {
+      const mobile = window.innerWidth <= 768;
+      const open = mobile
+        ? switcher.classList.contains('is-expanded')
+        : !switcher.classList.contains('is-collapsed');
+      toggleBtn.setAttribute('aria-expanded', String(open));
+    };
+    syncState();
+    toggleBtn.addEventListener('click', () => {
+      if (window.innerWidth <= 768) {
+        switcher.classList.toggle('is-expanded');
+      } else {
+        switcher.classList.toggle('is-collapsed');
+      }
+      syncState();
+    });
+  }
+</script>

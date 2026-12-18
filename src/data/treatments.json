@@ -1,0 +1,5086 @@
+[
+  {
+    "slug": "weight-loss",
+    "url": "https://www.sunmay266.com/treatments/weight-loss",
+    "meta": {
+      "title": "中醫減重｜ACCUNIQ 體組成分析・客製化調理＋精準燃脂｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "告別無效少吃多動！森美中醫以 ACCUNIQ 高階身體組成分析每週追蹤數據，客製化瘦身藥錠／膠囊／水藥搭配長效埋線，依中醫減重六大目標調理體質、精準燃脂，打造易瘦體質。台北大安區中醫減重推薦。",
+        "keywords": "中醫減重,台北中醫減重,大安區中醫減重,埋線減重,減重門診,中醫瘦身,ACCUNIQ,易瘦體質,瘦瘦針比較,GLP-1,體脂,水藥",
+        "og:title": "中醫減重｜森美中醫診所",
+        "og:description": "告別無效少吃多動！森美中醫以 ACCUNIQ 高階身體組成分析每週追蹤數據，客製化瘦身藥錠／膠囊／水藥搭配長效埋線，依中醫減重六大目標調理體質、精準燃脂，打造易瘦體質。台北大安區中醫減重推薦。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/weight-loss",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "中醫減重｜森美中醫診所",
+        "twitter:description": "告別無效少吃多動！森美中醫以 ACCUNIQ 高階身體組成分析每週追蹤數據，客製化瘦身藥錠／膠囊／水藥搭配長效埋線，依中醫減重六大目標調理體質、精準燃脂，打造易瘦體質。台北大安區中醫減重推薦。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/weight-loss",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/weight-loss#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "中醫減重",
+                  "item": "https://www.sunmay266.com/treatments/weight-loss"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/weight-loss#webpage",
+              "url": "https://www.sunmay266.com/treatments/weight-loss",
+              "name": "中醫減重｜ACCUNIQ 體組成分析・客製化調理＋精準燃脂｜森美中醫診所・台北大安區",
+              "description": "告別無效少吃多動！森美中醫以 ACCUNIQ 高階身體組成分析每週追蹤數據，客製化瘦身藥錠／膠囊／水藥搭配長效埋線，依中醫減重六大目標調理體質、精準燃脂，打造易瘦體質。台北大安區中醫減重推薦。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/weight-loss#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/weight-loss#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/weight-loss#service",
+              "name": "中醫減重",
+              "alternateName": [
+                "中醫減重",
+                "中醫瘦身",
+                "埋線減重"
+              ],
+              "url": "https://www.sunmay266.com/treatments/weight-loss",
+              "description": "告別無效少吃多動！森美中醫以 ACCUNIQ 高階身體組成分析每週追蹤數據，客製化瘦身藥錠／膠囊／水藥搭配長效埋線，依中醫減重六大目標調理體質、精準燃脂，打造易瘦體質。台北大安區中醫減重推薦。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/weight-loss#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/weight-loss#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "中醫減重的特色是什麼？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "中醫先辨證找出致胖根源（脾虛濕重、痰瘀、肝鬱等），再用中藥、埋線配合飲食作息調整，改善讓身體失衡發胖的因素——處理的是「為什麼胖」，而不只是「吃太多」。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "中醫減重和瘦瘦針（GLP-1）怎麼選？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "瘦瘦針／錠透過模擬腸泌素抑制大腦食慾訊號、延緩胃排空來「控量」，可能有噁心、胃脹、便祕、疲倦等風險，且無法局部雕塑、全身等比例消瘦（有機率臉部脂肪流失），停藥後若沒有持續飲食管理容易復胖。中醫系統化減重則是「治本」：辨證論治恢復代謝平衡、提升基礎代謝、排除體內痰濕水腫，並能以穴位埋線精準鎖定局部多餘脂肪，過程中精神體力變好、睡眠與排便改善，養成易瘦體質、停藥後較不易回彈。有慢性病、備孕／懷孕／哺乳、或正在用藥者，務必先經過醫師詳細評估。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "有慢性病也適合做中醫減重嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "就診時請先告知醫師您的慢性病史，由醫師依體質評估。多數慢性病可進行療程，像脂肪肝、糖尿病前期、多囊性卵巢等，都可依照中醫辨證調理改善。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "多久會開始有感？需要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "多數人 1-2 週先感覺到精神、睡眠、腸胃或水腫的改善；體重與體脂通常需要 2-4 週後有較明顯的變化，實際效果依體質、生活飲食作息與目標而定。透過 ACCUNIQ 高階體組成儀每週監測，數據會告訴您身體細微的進步。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "怎麼避免復胖？療程後怎麼維持？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一開始要聽從醫囑穩定服藥，同步讓消化系統穩定、睡眠品質提高、放鬆壓力，有意識地選擇飲食（原型食物＋多喝水），並把運動習慣建立起來。進入「維持期」後可逐步減量藥物，把復胖的機會降到最低。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "埋線減重會痛嗎？安全嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "埋線使用可吸收的醫療級縫線，植入時感受類似一般針灸的短暫痠脹感。線材會自然被人體吸收，無需取出。實際適合與否，會由醫師評估體質後決定。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "TCM WEIGHT MANAGEMENT",
+      "title": "中醫減重",
+      "rawTitle": "⚖️ 中醫減重",
+      "subtitle": "告別無效少吃多動——客製化體質調理＋精準燃脂",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "中醫減重的特色是什麼？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "不只是瘦，更是找回身體平衡。中醫減重先辨證找出致胖根源——脾虛濕重、痰瘀、肝鬱等——再以中藥、埋線配合飲食作息調整，改善讓身體失衡發胖的因素。森美中醫結合中醫減重六大核心目標：健脾和胃（顧消化、少脹氣）、祛濕利水（減水濕、消浮腫）、化痰散結（化痰濁、散積聚）、疏肝理氣（減壓力、降食慾）、活血化瘀（促循環、化瘀阻）、溫腎固陽（正本元、升代謝）。",
+          "每週透過 ACCUNIQ 高階身體組成儀量測您的「身體密碼」：體脂肪比例、內臟脂肪、肌肉量、水分分佈與失衡點，穩定追蹤與記錄，讓減重成果可視覺化。醫師再依您的作息、飲食習慣、壓力與運動狀況，調整中藥與針灸／埋線，定期以數據滾動式修正，為您客製化瘦身療程。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "反覆節食、復胖，想養成「易瘦體質」的人",
+          "腹部、大腿、蝴蝶袖等局部難瘦，想加強雕塑",
+          "壓力大、食慾旺盛，或水腫明顯的體質",
+          "產後想循序漸進恢復身材的媽媽",
+          "考慮瘦瘦針但擔心副作用與復胖，想先了解中醫選項",
+          "有脂肪肝、糖尿病前期、多囊性卵巢等代謝問題（由醫師評估）"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "ACCUNIQ 高階身體組成分析",
+            "description": "每週量測體脂肪比例、內臟脂肪、肌肉量與水分分佈，找出身體的失衡點；數據可視覺化，減重成果看得見。"
+          },
+          {
+            "title": "客製化瘦身藥錠／膠囊／水藥",
+            "description": "依不同體質狀況開立不同處方，提供藥錠、膠囊、水藥三種劑型選擇，服用方便、配合度高。"
+          },
+          {
+            "title": "森美客製化長效埋線",
+            "description": "針對在意部位精準燃脂、加強雕塑；長效型多股合成線吸收期約 30 天，作用持續不中斷。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1數據評估：ACCUNIQ 量測體脂肪、內臟脂肪、肌肉量與水分分佈，找出失衡點"
+          },
+          {
+            "title": "",
+            "description": "2辨證定向：中醫師辨證體質，結合六大核心目標擬定調理方向"
+          },
+          {
+            "title": "",
+            "description": "3客製療程：依作息、飲食習慣、壓力與運動狀況，調整中藥與針灸／埋線"
+          },
+          {
+            "title": "",
+            "description": "4滾動修正：每週追蹤數據變化，動態調整處方與療程"
+          },
+          {
+            "title": "",
+            "description": "5維持期：逐步減量藥物，建立飲食與運動習慣，降低復胖機會"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "中醫減重的特色是什麼？",
+            "answer": "中醫先辨證找出致胖根源（脾虛濕重、痰瘀、肝鬱等），再用中藥、埋線配合飲食作息調整，改善讓身體失衡發胖的因素——處理的是「為什麼胖」，而不只是「吃太多」。"
+          },
+          {
+            "question": "中醫減重和瘦瘦針（GLP-1）怎麼選？",
+            "answer": "瘦瘦針／錠透過模擬腸泌素抑制大腦食慾訊號、延緩胃排空來「控量」，可能有噁心、胃脹、便祕、疲倦等風險，且無法局部雕塑、全身等比例消瘦（有機率臉部脂肪流失），停藥後若沒有持續飲食管理容易復胖。中醫系統化減重則是「治本」：辨證論治恢復代謝平衡、提升基礎代謝、排除體內痰濕水腫，並能以穴位埋線精準鎖定局部多餘脂肪，過程中精神體力變好、睡眠與排便改善，養成易瘦體質、停藥後較不易回彈。有慢性病、備孕／懷孕／哺乳、或正在用藥者，務必先經過醫師詳細評估。"
+          },
+          {
+            "question": "有慢性病也適合做中醫減重嗎？",
+            "answer": "就診時請先告知醫師您的慢性病史，由醫師依體質評估。多數慢性病可進行療程，像脂肪肝、糖尿病前期、多囊性卵巢等，都可依照中醫辨證調理改善。"
+          },
+          {
+            "question": "多久會開始有感？需要多久？",
+            "answer": "多數人 1-2 週先感覺到精神、睡眠、腸胃或水腫的改善；體重與體脂通常需要 2-4 週後有較明顯的變化，實際效果依體質、生活飲食作息與目標而定。透過 ACCUNIQ 高階體組成儀每週監測，數據會告訴您身體細微的進步。"
+          },
+          {
+            "question": "怎麼避免復胖？療程後怎麼維持？",
+            "answer": "一開始要聽從醫囑穩定服藥，同步讓消化系統穩定、睡眠品質提高、放鬆壓力，有意識地選擇飲食（原型食物＋多喝水），並把運動習慣建立起來。進入「維持期」後可逐步減量藥物，把復胖的機會降到最低。"
+          },
+          {
+            "question": "埋線減重會痛嗎？安全嗎？",
+            "answer": "埋線使用可吸收的醫療級縫線，植入時感受類似一般針灸的短暫痠脹感。線材會自然被人體吸收，無需取出。實際適合與否，會由醫師評估體質後決定。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/embedding",
+            "title": "埋線療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/gynecology",
+            "title": "婦科調理 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約中醫減重諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "acupotomy",
+    "url": "https://www.sunmay266.com/treatments/acupotomy",
+    "meta": {
+      "title": "超微針刀（小針刀・圓針）｜中醫微創・深層沾黏鬆解｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北針刀治療：森美中醫的針刀（圓針／筋膜針刀）結合「針灸」與「手術刀」優點，針對軟組織鬆解、剝離、減壓；施作前以超音波檢查患處精準治療，並以 OutBody 姿態分析監測肌肉平衡防止代償復發。適合五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。",
+        "keywords": "超微針刀,小針刀,圓針,筋膜針刀,針刀治療,中醫微創,台北針刀,筋膜沾黏,五十肩,頸椎病,腰椎病,坐骨神經痛,膝蓋退化,骨刺",
+        "og:title": "超微針刀｜森美中醫診所",
+        "og:description": "台北針刀治療：森美中醫的針刀（圓針／筋膜針刀）結合「針灸」與「手術刀」優點，針對軟組織鬆解、剝離、減壓；施作前以超音波檢查患處精準治療，並以 OutBody 姿態分析監測肌肉平衡防止代償復發。適合五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/acupotomy",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "超微針刀｜森美中醫診所",
+        "twitter:description": "台北針刀治療：森美中醫的針刀（圓針／筋膜針刀）結合「針灸」與「手術刀」優點，針對軟組織鬆解、剝離、減壓；施作前以超音波檢查患處精準治療，並以 OutBody 姿態分析監測肌肉平衡防止代償復發。適合五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/acupotomy",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/acupotomy#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "超微針刀",
+                  "item": "https://www.sunmay266.com/treatments/acupotomy"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/acupotomy#webpage",
+              "url": "https://www.sunmay266.com/treatments/acupotomy",
+              "name": "超微針刀（小針刀・圓針）｜中醫微創・深層沾黏鬆解｜森美中醫診所・台北大安區",
+              "description": "台北針刀治療：森美中醫的針刀（圓針／筋膜針刀）結合「針灸」與「手術刀」優點，針對軟組織鬆解、剝離、減壓；施作前以超音波檢查患處精準治療，並以 OutBody 姿態分析監測肌肉平衡防止代償復發。適合五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/acupotomy#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/acupotomy#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/acupotomy#service",
+              "name": "超微針刀",
+              "alternateName": [
+                "超微針刀",
+                "小針刀",
+                "圓針",
+                "筋膜針刀",
+                "針刀治療"
+              ],
+              "url": "https://www.sunmay266.com/treatments/acupotomy",
+              "description": "台北針刀治療：森美中醫的針刀（圓針／筋膜針刀）結合「針灸」與「手術刀」優點，針對軟組織鬆解、剝離、減壓；施作前以超音波檢查患處精準治療，並以 OutBody 姿態分析監測肌肉平衡防止代償復發。適合五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/acupotomy#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/acupotomy#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "施作針刀會痛嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "針刀為中醫微創治療，傷口僅如針孔般微小，感受類似針灸的痠脹感，一般不需麻醉。治療時間短，結束後即可正常活動。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "治療一次就會好嗎？需要幾次？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "針刀治療 1-3 次就有明顯改變；但若生活負荷、姿勢與肌力控制沒有改善，治療次數會增加。森美同時透過 OutBody 姿態分析監測肌肉平衡，確保療效不再因代償而復發。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "針刀和浮針怎麼選？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "針刀處理「深層組織沾黏」：五十肩、頸椎病、腰椎病（骨刺／狹窄）、坐骨神經痛、膝蓋退化，適合沾黏造成活動受限者；浮針處理「淺層筋膜緊張」：落枕、足底筋膜炎、網球肘、偏頭痛、經痛，適合怕痛族群。實際適合的治療方式由醫師評估，兩者也可能於療程中搭配。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "針刀術後要注意什麼？可以運動嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "術後 2 天內避免劇烈運動（跑步、重訓、球類）與提重物，也避免過度伸展或按摩患部；保持治療部位清潔乾燥，當天避免泡澡、泡溫泉、游泳與三溫暖。適量補充水分、避免飲酒熬夜，並搭配水藥調理會好得更快。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "針刀術後疼痛腫脹，要冰敷還是熱敷？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "術後 24 小時內若疼痛或腫脹，可適度冰敷——每次約 5-10 分鐘，避免直接接觸皮膚；24 小時後若局部緊繃痠痛，可依醫囑改為熱敷。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "術後如果有瘀青是正常的嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "治療後可能出現局部痠痛、輕微瘀青、短暫腫脹或 1-3 天內的緊繃感，通常屬於正常現象，會逐漸改善（瘀青約 3-5 天自然消散）；多休息可讓效果增加。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "超微針刀和一般針灸有什麼不同？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "針灸以刺激穴位、調節氣血為主；針刀則是以特殊針具對沾黏的筋膜、肌腱附著點進行物理性鬆解、剝離、減壓，兩者原理與適應症不同，有時會搭配使用。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "MICRO ACUPOTOMY",
+      "title": "超微針刀",
+      "rawTitle": "🪡 超微針刀",
+      "subtitle": "中醫微創治療——精準鎖定深層痛點，從根源鬆解頑固沾黏",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "針刀是什麼？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "針刀（圓針／筋膜針刀）是一種結合「針灸」與「手術刀」優點的中醫微創治療工具，針對軟組織進行「鬆解、剝離、減壓」。透過微創鬆解慢性沾黏，治療效果為一般針灸的數倍，降低對止痛藥或肌肉鬆弛劑的依賴，徹底打破「痠痛、代償、再痠痛」的惡性循環。",
+          "森美中醫利用超音波儀器，可在施作前檢查患處，達到精準治療效果；並同時透過 OutBody 姿態分析監測肌肉平衡，確保療效不再因代償而復發。治療過程僅需數分鐘，無須請假住院、隨做隨走；再依照個人體質給予客製化的水藥調理，加速術後組織修復與排瘀。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "針刀 vs 浮針怎麼選？",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [
+          {
+            "title": "針刀（圓針）：深層＆組織沾黏",
+            "items": [],
+            "paragraphs": [
+              "針對軟組織進行「鬆解／剝離／減壓」。適應疾病：五十肩、頸椎病、腰椎病（骨刺／狹窄）、坐骨神經痛、膝蓋退化；適合沾黏造成活動受限、保守治療效果差者。術後痠痛、瘀青較常見，多休息可讓效果增加。"
+            ]
+          },
+          {
+            "title": "浮針：淺層＆筋膜緊張",
+            "items": [],
+            "paragraphs": [
+              "針體沿皮下淺層做「掃散／牽動」刺激，搭配動作活動改善疼痛、恢復筋膜張力。適應疾病：落枕、足底筋膜炎、骨盆底肌炎、網球肘、偏頭痛、經痛；適合症狀以疼痛緊繃為主、怕痛的病人。恢復快、疼痛輕微。"
+            ]
+          }
+        ],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "五十肩、肩關節活動受限",
+          "頸椎病、腰椎病（骨刺／椎管狹窄）",
+          "坐骨神經痛",
+          "膝蓋退化、關節疼痛",
+          "慢性沾黏造成活動受限，推拿復健等保守治療效果差",
+          "長期依賴止痛藥或肌肉鬆弛劑，想從根源處理疼痛"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "中醫微創先鋒",
+            "description": "結合「針灸」與「手術刀」優點的微創治療工具，針對軟組織精準鬆解、剝離、減壓，傷口僅如針孔般微小。"
+          },
+          {
+            "title": "強效除痛、告別反覆",
+            "description": "治療效果為一般針灸的數倍；透過微創鬆解慢性沾黏，降低對止痛藥或肌肉鬆弛劑的依賴，打破「痠痛、代償、再痠痛」的惡性循環。"
+          },
+          {
+            "title": "超音波定位＋OutBody 姿態分析",
+            "description": "施作前以超音波儀器檢查患處，精準鎖定治療位置；再以 OutBody 姿態分析監測肌肉平衡，確保療效不因代償而復發。"
+          },
+          {
+            "title": "恢復期零門檻",
+            "description": "治療過程僅需數分鐘，無須請假住院，隨做隨走，不影響您的日常節奏。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1超音波評估：施作前檢查患處，精準定位沾黏與病灶"
+          },
+          {
+            "title": "",
+            "description": "2治療計畫：說明治療部位、次數與預期進程"
+          },
+          {
+            "title": "",
+            "description": "3針刀治療：微創鬆解，過程僅需數分鐘，隨做隨走"
+          },
+          {
+            "title": "",
+            "description": "4姿態分析：OutBody 監測肌肉平衡，避免代償導致復發"
+          },
+          {
+            "title": "",
+            "description": "5水藥調理：依體質客製化水藥，加速組織修復與排瘀"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "針刀術後注意事項",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "治療後可能出現局部痠痛、輕微瘀青、短暫腫脹、1-3 天內緊繃或不適感，通常屬於正常現象，會逐漸改善",
+          "術後 2 天內避免劇烈運動（跑步、重訓、球類活動）；避免提重物，以免增加治療部位負擔",
+          "避免過度伸展或按摩患部，以防刺激組織",
+          "保持治療部位清潔乾燥；當天避免泡澡、泡溫泉、游泳或三溫暖",
+          "術後 24 小時內若疼痛或腫脹，可適度冰敷，每次約 5-10 分鐘、避免直接接觸皮膚；24 小時後若局部緊繃痠痛，可依醫囑熱敷",
+          "治療後可適量補充水分幫助身體恢復；當天避免飲酒和熬夜，以利組織修復、減少局部刺激與不適"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "施作針刀會痛嗎？",
+            "answer": "針刀為中醫微創治療，傷口僅如針孔般微小，感受類似針灸的痠脹感，一般不需麻醉。治療時間短，結束後即可正常活動。"
+          },
+          {
+            "question": "治療一次就會好嗎？需要幾次？",
+            "answer": "針刀治療 1-3 次就有明顯改變；但若生活負荷、姿勢與肌力控制沒有改善，治療次數會增加。森美同時透過 OutBody 姿態分析監測肌肉平衡，確保療效不再因代償而復發。"
+          },
+          {
+            "question": "針刀和浮針怎麼選？",
+            "answer": "針刀處理「深層組織沾黏」：五十肩、頸椎病、腰椎病（骨刺／狹窄）、坐骨神經痛、膝蓋退化，適合沾黏造成活動受限者；浮針處理「淺層筋膜緊張」：落枕、足底筋膜炎、網球肘、偏頭痛、經痛，適合怕痛族群。實際適合的治療方式由醫師評估，兩者也可能於療程中搭配。"
+          },
+          {
+            "question": "針刀術後要注意什麼？可以運動嗎？",
+            "answer": "術後 2 天內避免劇烈運動（跑步、重訓、球類）與提重物，也避免過度伸展或按摩患部；保持治療部位清潔乾燥，當天避免泡澡、泡溫泉、游泳與三溫暖。適量補充水分、避免飲酒熬夜，並搭配水藥調理會好得更快。"
+          },
+          {
+            "question": "針刀術後疼痛腫脹，要冰敷還是熱敷？",
+            "answer": "術後 24 小時內若疼痛或腫脹，可適度冰敷——每次約 5-10 分鐘，避免直接接觸皮膚；24 小時後若局部緊繃痠痛，可依醫囑改為熱敷。"
+          },
+          {
+            "question": "術後如果有瘀青是正常的嗎？",
+            "answer": "治療後可能出現局部痠痛、輕微瘀青、短暫腫脹或 1-3 天內的緊繃感，通常屬於正常現象，會逐漸改善（瘀青約 3-5 天自然消散）；多休息可讓效果增加。"
+          },
+          {
+            "question": "超微針刀和一般針灸有什麼不同？",
+            "answer": "針灸以刺激穴位、調節氣血為主；針刀則是以特殊針具對沾黏的筋膜、肌腱附著點進行物理性鬆解、剝離、減壓，兩者原理與適應症不同，有時會搭配使用。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/fu-needling",
+            "title": "浮針療法 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/embedding",
+            "title": "埋線療程 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約超微針刀諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "fu-needling",
+    "url": "https://www.sunmay266.com/treatments/fu-needling",
+    "meta": {
+      "title": "浮針療法｜筋膜張力源頭鬆解・低痛感中醫微創｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北浮針治療：森美中醫以專利管針沿皮下淺筋膜層水平「掃散」，處理牽動痛點的「筋膜張力源」，不深刺肌肉與骨骼、痛感低、幾乎無修復期。適合落枕、足底筋膜炎、網球肘、偏頭痛、經痛，以及怕針怕痛的族群。",
+        "keywords": "浮針,浮針療法,台北浮針,浮針治療,筋膜疼痛,筋膜張力,中醫微創,落枕,足底筋膜炎,網球肘,偏頭痛,經痛,怕針,大安區浮針",
+        "og:title": "浮針療法｜森美中醫診所",
+        "og:description": "台北浮針治療：森美中醫以專利管針沿皮下淺筋膜層水平「掃散」，處理牽動痛點的「筋膜張力源」，不深刺肌肉與骨骼、痛感低、幾乎無修復期。適合落枕、足底筋膜炎、網球肘、偏頭痛、經痛，以及怕針怕痛的族群。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/fu-needling",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "浮針療法｜森美中醫診所",
+        "twitter:description": "台北浮針治療：森美中醫以專利管針沿皮下淺筋膜層水平「掃散」，處理牽動痛點的「筋膜張力源」，不深刺肌肉與骨骼、痛感低、幾乎無修復期。適合落枕、足底筋膜炎、網球肘、偏頭痛、經痛，以及怕針怕痛的族群。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/fu-needling",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/fu-needling#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "浮針療法",
+                  "item": "https://www.sunmay266.com/treatments/fu-needling"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/fu-needling#webpage",
+              "url": "https://www.sunmay266.com/treatments/fu-needling",
+              "name": "浮針療法｜筋膜張力源頭鬆解・低痛感中醫微創｜森美中醫診所・台北大安區",
+              "description": "台北浮針治療：森美中醫以專利管針沿皮下淺筋膜層水平「掃散」，處理牽動痛點的「筋膜張力源」，不深刺肌肉與骨骼、痛感低、幾乎無修復期。適合落枕、足底筋膜炎、網球肘、偏頭痛、經痛，以及怕針怕痛的族群。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/fu-needling#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/fu-needling#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/fu-needling#service",
+              "name": "浮針療法",
+              "alternateName": [
+                "浮針",
+                "浮針療法",
+                "Fu's Subcutaneous Needling",
+                "FSN"
+              ],
+              "url": "https://www.sunmay266.com/treatments/fu-needling",
+              "description": "台北浮針治療：森美中醫以專利管針沿皮下淺筋膜層水平「掃散」，處理牽動痛點的「筋膜張力源」，不深刺肌肉與骨骼、痛感低、幾乎無修復期。適合落枕、足底筋膜炎、網球肘、偏頭痛、經痛，以及怕針怕痛的族群。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/fu-needling#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/fu-needling#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "施作浮針會痛嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "浮針為中醫微創治療，傷口僅如針孔般微小；針體作用於淺筋膜層、不深刺肌肉，痛感低，是怕針者也能放鬆接受的方案。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "浮針治療一次就會好嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "浮針起效快，治療中常能立即感受變化，但需要多次治療來穩定療效——療程依病況通常需 3-6 次。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "浮針和針刀怎麼選？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "浮針處理「淺層筋膜緊張」：落枕、足底筋膜炎、骨盆底肌炎、網球肘、偏頭痛、經痛，適合症狀以疼痛緊繃為主、怕痛的病人；針刀處理「深層組織沾黏」：五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。實際適合的治療方式由醫師評估。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "浮針要留針多久？怎麼取下？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "留針 3 小時後即可拔針，由浮針尾端往上撕開即可；偶有出血反應，用乾淨紙巾輕壓 30 秒即可。若留針期間活動時感到刺痛或劇痛，請取下。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "浮針術後要注意什麼？可以運動嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "治療後可正常活動、做輕量運動（瑜珈、伸展），但避免劇烈運動與立即按摩治療部位；三日內避免泡澡、游泳、泡溫泉及三溫暖。飲食宜清淡、補充水分、避免熬夜；並依醫師指示做患部功能鍛鍊、注意姿勢調整，有助提升療效。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "術後有瘀青是正常的嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "治療部位的痠、脹、麻、緊繃感多屬暫時反應；局部輕微瘀青通常可自行緩解，不需特別處理。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "FU'S SUBCUTANEOUS NEEDLING",
+      "title": "浮針療法",
+      "rawTitle": "🪶 浮針療法",
+      "subtitle": "處理牽動痛點的筋膜張力源——怕針、怕痛也能放鬆接受",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "浮針是什麼？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "傳統療法常只處理「痛點」，浮針則處理牽動痛點的「筋膜張力源」。透過專利管針沿皮下淺筋膜層進行水平「掃散」，搭配動作與活動來改善疼痛、恢復筋膜張力；針體不接觸肌肉與骨骼，風險極低，是源頭鬆解的中醫微創方案。",
+          "浮針治療過程不深刺肌肉，是怕針者也能放鬆接受的選擇；治療後幾乎無痠脹感，傷口僅如針孔微小，術後 3 小時即可碰水，修復與放鬆同步進行。浮針起效快，療程依病況通常需 3-6 次以穩定療效；森美並依個人體質給予客製化水藥調理，加速組織修復。"
+        ],
+        "figures": [
+          {
+            "src": "/images/official/img_jpeg_21.jpg",
+            "alt": "森美中醫診所醫師以浮針專利管針為患者肩部進行掃散治療",
+            "caption": "醫師以專利管針沿皮下淺筋膜層水平掃散，不深刺肌肉，低恐懼感、低痛感"
+          }
+        ],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "浮針 vs 針刀（圓針）怎麼選？",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [
+          {
+            "title": "浮針：淺層＆筋膜緊張",
+            "items": [],
+            "paragraphs": [
+              "針體沿皮下淺層做「掃散／牽動」刺激，搭配動作活動改善疼痛、恢復筋膜張力。適應疾病：落枕、足底筋膜炎、骨盆底肌炎、網球肘、偏頭痛、經痛；適合症狀以疼痛緊繃為主、怕痛的病人。恢復快、疼痛輕微。"
+            ]
+          },
+          {
+            "title": "針刀（圓針）：深層＆組織沾黏",
+            "items": [],
+            "paragraphs": [
+              "針對軟組織進行「鬆解／剝離／減壓」。適應疾病：五十肩、頸椎病、腰椎病（骨刺／狹窄）、坐骨神經痛、膝蓋退化；適合沾黏造成活動受限、保守治療效果差者。術後痠痛、瘀青較常見，多休息可讓效果增加。"
+            ]
+          }
+        ],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "落枕、肩頸急性疼痛與緊繃",
+          "足底筋膜炎、網球肘等筋膜勞損",
+          "偏頭痛反覆發作",
+          "經痛、骨盆底肌炎",
+          "怕針、怕痛，無法接受深刺治療的人",
+          "症狀以疼痛、緊繃為主，想快速緩解的人"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "源頭鬆解",
+            "description": "不只處理痛點，而是處理牽動痛點的「筋膜張力源」；專利管針水平掃散，不接觸肌肉與骨骼，風險極低。"
+          },
+          {
+            "title": "低恐懼感",
+            "description": "治療過程不深刺肌肉，是怕針者也能放鬆接受的微創方案。"
+          },
+          {
+            "title": "無修復期",
+            "description": "治療後幾乎無痠脹感，傷口僅如針孔微小，術後 3 小時即可碰水，修復與放鬆同步進行。"
+          },
+          {
+            "title": "水藥調理加速修復",
+            "description": "依個人體質給予客製化水藥調理，加速術後組織修復與排瘀。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1評估定位：找出牽動痛點的筋膜張力源，而非只看痛點"
+          },
+          {
+            "title": "",
+            "description": "2掃散治療：專利管針沿皮下淺筋膜層水平掃散，搭配動作與活動"
+          },
+          {
+            "title": "",
+            "description": "3即時回饋：治療中即可感受疼痛與活動度的變化"
+          },
+          {
+            "title": "",
+            "description": "4術後衛教：3 小時內傷口不碰水，配合伸展與關節活動維持成果"
+          },
+          {
+            "title": "",
+            "description": "5療程安排：起效快，依病況通常需 3-6 次穩定療效"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "浮針術後注意事項",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "治療後請正常活動，可做輕量運動（如瑜珈、伸展）；避免劇烈運動（跑步、重訓、打球等），也避免立即按摩或用力按壓治療部位",
+          "浮針取下時機：留針 3 小時後即可拔針；若活動時浮針部位感到刺痛或劇痛，請取下",
+          "浮針取下方式：由浮針尾端往上撕開即可；偶有出血反應，用乾淨紙巾輕壓 30 秒即可",
+          "治療部位若有痠、脹、麻、緊繃感，多屬暫時反應；局部若有輕微瘀青，通常可自行緩解",
+          "保持治療部位清潔、避免污染；三日內避免泡澡、游泳、泡溫泉及三溫暖",
+          "治療後可適量補充水分，飲食宜清淡、避免過量飲酒；避免熬夜與過度疲勞，以利組織修復",
+          "依醫師指示進行患部活動或功能鍛鍊，有助提升療效；注意姿勢調整，避免長時間維持不良姿勢"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "施作浮針會痛嗎？",
+            "answer": "浮針為中醫微創治療，傷口僅如針孔般微小；針體作用於淺筋膜層、不深刺肌肉，痛感低，是怕針者也能放鬆接受的方案。"
+          },
+          {
+            "question": "浮針治療一次就會好嗎？",
+            "answer": "浮針起效快，治療中常能立即感受變化，但需要多次治療來穩定療效——療程依病況通常需 3-6 次。"
+          },
+          {
+            "question": "浮針和針刀怎麼選？",
+            "answer": "浮針處理「淺層筋膜緊張」：落枕、足底筋膜炎、骨盆底肌炎、網球肘、偏頭痛、經痛，適合症狀以疼痛緊繃為主、怕痛的病人；針刀處理「深層組織沾黏」：五十肩、頸椎病、腰椎病、坐骨神經痛、膝蓋退化。實際適合的治療方式由醫師評估。"
+          },
+          {
+            "question": "浮針要留針多久？怎麼取下？",
+            "answer": "留針 3 小時後即可拔針，由浮針尾端往上撕開即可；偶有出血反應，用乾淨紙巾輕壓 30 秒即可。若留針期間活動時感到刺痛或劇痛，請取下。"
+          },
+          {
+            "question": "浮針術後要注意什麼？可以運動嗎？",
+            "answer": "治療後可正常活動、做輕量運動（瑜珈、伸展），但避免劇烈運動與立即按摩治療部位；三日內避免泡澡、游泳、泡溫泉及三溫暖。飲食宜清淡、補充水分、避免熬夜；並依醫師指示做患部功能鍛鍊、注意姿勢調整，有助提升療效。"
+          },
+          {
+            "question": "術後有瘀青是正常的嗎？",
+            "answer": "治療部位的痠、脹、麻、緊繃感多屬暫時反應；局部輕微瘀青通常可自行緩解，不需特別處理。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/acupotomy",
+            "title": "超微針刀 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/embedding",
+            "title": "埋線療程 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約浮針療法諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "acupuncture",
+    "url": "https://www.sunmay266.com/treatments/acupuncture",
+    "meta": {
+      "title": "針灸療程｜疼痛管理・自律神經調節・雷射針灸｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北大安區針灸推薦：森美中醫診所結合傳統針灸與現代精準取穴，提供疼痛管理、自律神經調節、免疫調理與雷射針灸（無痛選擇），李俊儀院長依體質規劃療程。",
+        "keywords": "針灸,台北針灸,大安區針灸,雷射針灸,浮針,自律神經失調,疼痛管理",
+        "og:title": "針灸療程｜森美中醫診所",
+        "og:description": "台北大安區針灸推薦：森美中醫診所結合傳統針灸與現代精準取穴，提供疼痛管理、自律神經調節、免疫調理與雷射針灸（無痛選擇），李俊儀院長依體質規劃療程。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/acupuncture",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "針灸療程｜森美中醫診所",
+        "twitter:description": "台北大安區針灸推薦：森美中醫診所結合傳統針灸與現代精準取穴，提供疼痛管理、自律神經調節、免疫調理與雷射針灸（無痛選擇），李俊儀院長依體質規劃療程。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/acupuncture",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/acupuncture#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "針灸療程",
+                  "item": "https://www.sunmay266.com/treatments/acupuncture"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/acupuncture#webpage",
+              "url": "https://www.sunmay266.com/treatments/acupuncture",
+              "name": "針灸療程｜疼痛管理・自律神經調節・雷射針灸｜森美中醫診所・台北大安區",
+              "description": "台北大安區針灸推薦：森美中醫診所結合傳統針灸與現代精準取穴，提供疼痛管理、自律神經調節、免疫調理與雷射針灸（無痛選擇），李俊儀院長依體質規劃療程。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/acupuncture#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/acupuncture#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/acupuncture#service",
+              "name": "針灸療程",
+              "alternateName": "Acupuncture",
+              "url": "https://www.sunmay266.com/treatments/acupuncture",
+              "description": "台北大安區針灸推薦：森美中醫診所結合傳統針灸與現代精準取穴，提供疼痛管理、自律神經調節、免疫調理與雷射針灸（無痛選擇），李俊儀院長依體質規劃療程。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/acupuncture#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/acupuncture#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "針灸會很痛嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "進針瞬間可能有輕微刺感，之後多為痠、麻、脹的「得氣感」，多數人可以輕鬆接受。若真的怕針，可選擇完全無痛的雷射針灸。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "針灸多久做一次比較好？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "視症狀而定：急性問題可能需要較密集治療，慢性調理通常每週 1-2 次。院長會依您的狀況建議頻率。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "健保有給付針灸嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "本診所提供健保針灸服務，部分特殊針法（如浮針、雷射針灸）屬自費項目，掛號前可來電 02-2701-0768 詢問。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "ACUPUNCTURE",
+      "title": "針灸療程",
+      "rawTitle": "👩‍⚕️ 針灸療程",
+      "subtitle": "傳統經絡智慧，現代精準取穴",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "針灸是中醫最具代表性的治療方式，透過刺激特定穴位調節氣血循環與神經系統反應。現代研究也持續探索針灸在疼痛管理、自律神經調節等領域的應用。森美中醫在傳統經絡理論基礎上，結合解剖定位精準取穴。",
+          "除了傳統針具，診所亦備有雷射針灸設備——以低能量雷射刺激穴位，完全無針、無痛，適合怕針的成人與兒童。此外也提供特殊長效浮針技術，針對頑固性疼痛提供更多治療選擇。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "頭痛、偏頭痛、肩頸痠痛等慢性疼痛困擾",
+          "睡眠品質差、容易緊繃焦慮（自律神經相關）",
+          "換季容易感冒、過敏，想調整免疫狀態",
+          "運動傷害後的恢復調理",
+          "怕針但想嘗試針灸（可選擇雷射針灸）",
+          "腸胃機能失調、食慾與消化問題"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "精準取穴",
+            "description": "結合經絡理論與現代解剖定位，每一針都有明確的治療目的。"
+          },
+          {
+            "title": "雷射針灸無痛選擇",
+            "description": "低能量雷射刺激穴位，無針無痛，兒童與怕針族群也能安心接受治療。"
+          },
+          {
+            "title": "浮針技術",
+            "description": "特殊長效浮針針對肌筋膜疼痛，作用於皮下疏鬆結締組織，是頑固疼痛的治療選擇之一。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1問診辨證：了解症狀、病史與體質"
+          },
+          {
+            "title": "",
+            "description": "2治療規劃：選擇合適的針法（傳統針灸／雷射針灸／浮針）"
+          },
+          {
+            "title": "",
+            "description": "3針灸治療：留針約 15-20 分鐘，過程放鬆舒適"
+          },
+          {
+            "title": "",
+            "description": "4療後觀察：說明治療後注意事項"
+          },
+          {
+            "title": "",
+            "description": "5療程追蹤：依症狀變化調整取穴與頻率"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "針灸會很痛嗎？",
+            "answer": "進針瞬間可能有輕微刺感，之後多為痠、麻、脹的「得氣感」，多數人可以輕鬆接受。若真的怕針，可選擇完全無痛的雷射針灸。"
+          },
+          {
+            "question": "針灸多久做一次比較好？",
+            "answer": "視症狀而定：急性問題可能需要較密集治療，慢性調理通常每週 1-2 次。院長會依您的狀況建議頻率。"
+          },
+          {
+            "question": "健保有給付針灸嗎？",
+            "answer": "本診所提供健保針灸服務，部分特殊針法（如浮針、雷射針灸）屬自費項目，掛號前可來電 02-2701-0768 詢問。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/acupotomy",
+            "title": "超微針刀 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/fu-needling",
+            "title": "浮針療法 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/facial-acupuncture",
+            "title": "美顏針 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約針灸療程諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "facial-acupuncture",
+    "url": "https://www.sunmay266.com/treatments/facial-acupuncture",
+    "meta": {
+      "title": "美顏針｜自然提拉・淡化細紋・無恢復期｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北美顏針推薦：森美中醫診所以極細針具刺激臉部經絡與肌肉，促進膠原蛋白生成、改善循環，自然提升輪廓、淡化細紋，無恢復期。由具 FACE 美顏針專科醫師資格的董芯羽中醫師主治。",
+        "keywords": "美顏針,台北美顏針,臉部針灸,中醫美顏,自然拉提,淡化細紋,大安區美顏針,董芯羽中醫師,FACE美顏針專科醫師",
+        "og:title": "美顏針｜森美中醫診所",
+        "og:description": "台北美顏針推薦：森美中醫診所以極細針具刺激臉部經絡與肌肉，促進膠原蛋白生成、改善循環，自然提升輪廓、淡化細紋，無恢復期。由具 FACE 美顏針專科醫師資格的董芯羽中醫師主治。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/facial-acupuncture",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "美顏針｜森美中醫診所",
+        "twitter:description": "台北美顏針推薦：森美中醫診所以極細針具刺激臉部經絡與肌肉，促進膠原蛋白生成、改善循環，自然提升輪廓、淡化細紋，無恢復期。由具 FACE 美顏針專科醫師資格的董芯羽中醫師主治。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/facial-acupuncture",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "美顏針",
+                  "item": "https://www.sunmay266.com/treatments/facial-acupuncture"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#webpage",
+              "url": "https://www.sunmay266.com/treatments/facial-acupuncture",
+              "name": "美顏針｜自然提拉・淡化細紋・無恢復期｜森美中醫診所・台北大安區",
+              "description": "台北美顏針推薦：森美中醫診所以極細針具刺激臉部經絡與肌肉，促進膠原蛋白生成、改善循環，自然提升輪廓、淡化細紋，無恢復期，是侵入式醫美之外的天然選擇。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#service",
+              "name": "美顏針",
+              "alternateName": "Facial Acupuncture",
+              "url": "https://www.sunmay266.com/treatments/facial-acupuncture",
+              "description": "台北美顏針推薦：森美中醫診所以極細針具刺激臉部經絡與肌肉，促進膠原蛋白生成、改善循環，自然提升輪廓、淡化細紋，無恢復期，是侵入式醫美之外的天然選擇。由具 FACE 美顏針專科醫師資格的董芯羽中醫師主治。",
+              "provider": [
+                {
+                  "@id": "https://www.sunmay266.com/#clinic"
+                },
+                {
+                  "@id": "https://www.sunmay266.com/#physician-2"
+                }
+              ],
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/facial-acupuncture#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "美顏針多久做一次？效果可以維持多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一般建議初期每週 1 次、連續數週，之後轉為維持性保養。效果與維持時間因個人膚況、年齡與生活習慣而異，醫師會依狀況建議頻率。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "美顏針會留下痕跡或瘀青嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "使用極細針具，多數情況不會留下明顯痕跡；少數人可能出現微小瘀點，通常數天內自然消退，可正常上妝遮蓋。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "和醫美的電音波、注射比起來如何選擇？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "美顏針走的是「喚醒自身修復力」路線，自然溫和、無恢復期；與醫美並不衝突，也有患者作為醫美療程間的保養。實際適合方案建議與醫師討論。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "森美中醫美顏針由哪位醫師主治？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "森美中醫診所兩位醫師皆提供美顏針療程：李俊儀院長為顏面針灸醫學會專科醫師，董芯羽中醫師則具備 FACE 美顏針專科醫師資格，並結合微針、埋線雕塑等美容醫學技術，協助患者由內而外調整肌膚緊緻度與氣色。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "FACIAL ACUPUNCTURE",
+      "title": "美顏針",
+      "rawTitle": "✨ 美顏針",
+      "subtitle": "以經絡喚醒肌膚的自然生命力",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "美顏針（Facial Acupuncture）是專門針對臉部的針灸技術，使用比一般針灸更細的特殊針具，刺激臉部穴位、經絡與表情肌肉，促進局部血液循環與膠原蛋白生成，達到自然提拉輪廓、淡化細紋、改善氣色的效果。",
+          "與注射式醫美不同，美顏針不注入任何外來物質，而是喚醒肌膚自身的修復機制，效果自然、無恢復期，做完即可正常上妝與社交。同時，中醫視「面色」為整體氣血的反映，療程中也會搭配整體體質調理，由內而外改善膚況。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "在意臉部輪廓鬆弛、想自然拉提不想動刀",
+          "細紋、法令紋逐漸明顯，想溫和改善",
+          "氣色暗沉、疲倦感寫在臉上",
+          "對注射填充有疑慮，偏好天然方式",
+          "醫美療程間的保養維持",
+          "產後或壓力大導致的膚況不穩定"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "極細針具、幾乎無感",
+            "description": "美顏針使用的針具比傳統針灸更細，多數人僅有極輕微的感受，過程可放鬆休息。"
+          },
+          {
+            "title": "無恢復期",
+            "description": "療程後即可正常上妝、上班、社交，無需請假休息，適合忙碌的都會族群。"
+          },
+          {
+            "title": "由內而外的整體調理",
+            "description": "搭配體質辨證與經絡調理，同步改善氣色、睡眠與循環，讓效果更持久自然。"
+          },
+          {
+            "title": "專科醫師主治",
+            "description": "董芯羽中醫師具備 FACE 美顏針專科醫師資格，結合微針、埋線雕塑等美容醫學技術，精準規劃個人化取穴方案。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1膚況與體質評估：了解在意部位與整體氣血狀態"
+          },
+          {
+            "title": "",
+            "description": "2療程說明：規劃針對性的取穴計畫"
+          },
+          {
+            "title": "",
+            "description": "3美顏針施作：臉部精準下針，留針放鬆約 20-30 分鐘"
+          },
+          {
+            "title": "",
+            "description": "4療後護理：說明保養注意事項"
+          },
+          {
+            "title": "",
+            "description": "5週期保養：依需求安排維持頻率"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "美顏針多久做一次？效果可以維持多久？",
+            "answer": "一般建議初期每週 1 次、連續數週，之後轉為維持性保養。效果與維持時間因個人膚況、年齡與生活習慣而異，醫師會依狀況建議頻率。"
+          },
+          {
+            "question": "美顏針會留下痕跡或瘀青嗎？",
+            "answer": "使用極細針具，多數情況不會留下明顯痕跡；少數人可能出現微小瘀點，通常數天內自然消退，可正常上妝遮蓋。"
+          },
+          {
+            "question": "和醫美的電音波、注射比起來如何選擇？",
+            "answer": "美顏針走的是「喚醒自身修復力」路線，自然溫和、無恢復期；與醫美並不衝突，也有患者作為醫美療程間的保養。實際適合方案建議與醫師討論。"
+          },
+          {
+            "question": "森美中醫美顏針由哪位醫師主治？",
+            "answer": "森美中醫診所兩位醫師皆提供美顏針療程：李俊儀院長為顏面針灸醫學會專科醫師，董芯羽中醫師則具備 FACE 美顏針專科醫師資格，並結合微針、埋線雕塑等美容醫學技術，協助患者由內而外調整肌膚緊緻度與氣色。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/exosome-hair",
+            "title": "外泌體養髮 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/gynecology",
+            "title": "婦科調理 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約美顏針諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "embedding",
+    "url": "https://www.sunmay266.com/treatments/embedding",
+    "meta": {
+      "title": "體雕埋線（穴位埋線）｜長效多股合成線・局部精準雕塑｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "森美體雕埋線：醫療級可吸收縫線透過特殊針具植入特定穴位，長效型多股合成線吸收期約 30 天（傳統羊腸線約 7-10 天）、雕塑效果較強；針對腹部、大腿、蝴蝶袖、富貴包等難瘦部位，增加局部循環代謝脂肪。台北大安區埋線推薦。",
+        "keywords": "埋線,穴位埋線,體雕埋線,埋線減重,長效埋線,蝴蝶袖,富貴包,埋線禁忌,埋線術後注意,台北埋線,大安區埋線",
+        "og:title": "埋線療程｜森美中醫診所",
+        "og:description": "森美體雕埋線：醫療級可吸收縫線透過特殊針具植入特定穴位，長效型多股合成線吸收期約 30 天（傳統羊腸線約 7-10 天）、雕塑效果較強；針對腹部、大腿、蝴蝶袖、富貴包等難瘦部位，增加局部循環代謝脂肪。台北大安區埋線推薦。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/embedding",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "埋線療程｜森美中醫診所",
+        "twitter:description": "森美體雕埋線：醫療級可吸收縫線透過特殊針具植入特定穴位，長效型多股合成線吸收期約 30 天（傳統羊腸線約 7-10 天）、雕塑效果較強；針對腹部、大腿、蝴蝶袖、富貴包等難瘦部位，增加局部循環代謝脂肪。台北大安區埋線推薦。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/embedding",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/embedding#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "埋線療程",
+                  "item": "https://www.sunmay266.com/treatments/embedding"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/embedding#webpage",
+              "url": "https://www.sunmay266.com/treatments/embedding",
+              "name": "體雕埋線（穴位埋線）｜長效多股合成線・局部精準雕塑｜森美中醫診所・台北大安區",
+              "description": "森美體雕埋線：醫療級可吸收縫線透過特殊針具植入特定穴位，長效型多股合成線吸收期約 30 天（傳統羊腸線約 7-10 天）、雕塑效果較強；針對腹部、大腿、蝴蝶袖、富貴包等難瘦部位，增加局部循環代謝脂肪。台北大安區埋線推薦。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/embedding#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/embedding#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/embedding#service",
+              "name": "埋線療程",
+              "alternateName": [
+                "穴位埋線",
+                "體雕埋線",
+                "埋線減重",
+                "長效埋線"
+              ],
+              "url": "https://www.sunmay266.com/treatments/embedding",
+              "description": "森美體雕埋線：醫療級可吸收縫線透過特殊針具植入特定穴位，長效型多股合成線吸收期約 30 天（傳統羊腸線約 7-10 天）、雕塑效果較強；針對腹部、大腿、蝴蝶袖、富貴包等難瘦部位，增加局部循環代謝脂肪。台北大安區埋線推薦。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/embedding#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/embedding#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "埋線可以瘦哪些部位？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "最常見的是腹部、大腿、蝴蝶袖與富貴包等難瘦部位。埋線透過增加局部血液循環來代謝脂肪，達到局部雕塑的效果——這是節食或全身性減重較難做到的。實際埋線部位由醫師評估規劃。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "森美埋線和傳統埋線有什麼不同？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "森美使用長效型多股合成線，吸收期約 30 天、雕塑效果較強；傳統埋線多以羊腸線製成，吸收期約 7-10 天、效果較弱。線材作用時間越長，穴位刺激越持久，回診頻率也可以拉長。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "誰不適合埋線？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "蟹足腫體質、凝血功能異常、埋線部位有皮膚感染、免疫力低下者以及孕婦，不適合埋線。就診時請主動告知病史與體質狀況，由醫師評估。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "埋線後要注意什麼？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "48 小時內以淋浴方式洗澡、不塗抹乳液或瘦身霜；劇烈運動、游泳、溫泉先暫停一到兩天；穿寬鬆衣物讓埋線部位保持乾燥透氣。若出現瘀青屬正常現象，48 小時後可溫熱敷幫助消退。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "埋的線需要取出來嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不需要。使用的是醫療級可吸收縫線，約 30 天內會被人體自然分解吸收。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "埋線減重是不是埋了就會瘦？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "埋線是輔助工具，作用是增加局部循環、持續刺激穴位；健康減重仍需搭配中藥調理與飲食調整。診所會以 ACCUNIQ 身體組成數據追蹤，確保減的是脂肪而非肌肉。成效因個人體質與配合度而異。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "THREAD EMBEDDING",
+      "title": "埋線療程",
+      "rawTitle": "🧵 埋線療程",
+      "subtitle": "針對難瘦部位，精準燃脂、加強雕塑",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "什麼是穴位埋線？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "森美埋線是將醫療級可吸收縫線，透過特殊針具植入特定穴位。線材會在體內緩慢分解並被吸收，過程中持續刺激穴位——針對難瘦的腹部、大腿、蝴蝶袖、富貴包，埋線能增加局部血液循環來代謝脂肪，達到精準雕塑的效果。",
+          "森美採用長效型多股合成線，吸收期約 30 天，相較傳統羊腸線（吸收期約 7-10 天）作用時間更長、雕塑效果較強。由李俊儀院長評估體質後施作，並可與中醫減重療程搭配，以 ACCUNIQ 身體組成數據追蹤成效。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "森美埋線 vs 傳統埋線",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [
+          {
+            "title": "森美埋線：長效型多股合成線",
+            "items": [],
+            "paragraphs": [
+              "吸收期約 30 天，穴位刺激時間長，雕塑效果較強。"
+            ]
+          },
+          {
+            "title": "傳統埋線：羊腸線製成",
+            "items": [],
+            "paragraphs": [
+              "吸收期約 7-10 天，作用時間短，雕塑效果較弱。"
+            ]
+          }
+        ],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "腹部、大腿、蝴蝶袖、富貴包等局部難瘦部位",
+          "進行中醫減重，想加強局部雕塑與代謝",
+          "工作忙碌、難以每週回診，需要長效調理",
+          "代謝偏慢、容易水腫的族群",
+          "食慾旺盛難控制，想輔助調節",
+          "已有針灸經驗，想升級為長效調理"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "長效型多股合成線",
+            "description": "醫療級可吸收縫線，吸收期約 30 天，是傳統羊腸線（7-10 天）的 3 倍以上；穴位刺激更持久，雕塑效果較強。"
+          },
+          {
+            "title": "鎖定難瘦部位",
+            "description": "腹部、大腿、蝴蝶袖、富貴包——埋線透過增加局部血液循環來代謝脂肪，做到全身性減重難以達成的局部雕塑。"
+          },
+          {
+            "title": "醫師評估、無菌施作",
+            "description": "施作前由院長確認體質與禁忌（蟹足腫體質、凝血功能異常、皮膚感染、免疫力低下、孕婦不適合），全程無菌操作。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1體質評估：確認適應症與禁忌，設定雕塑目標"
+          },
+          {
+            "title": "",
+            "description": "2部位規劃：依需求選擇穴位（腹部、大腿、蝴蝶袖、富貴包等）"
+          },
+          {
+            "title": "",
+            "description": "3消毒施作：無菌操作植入線材，過程快速"
+          },
+          {
+            "title": "",
+            "description": "4術後衛教：說明 48 小時內的照護重點"
+          },
+          {
+            "title": "",
+            "description": "5定期追蹤：約 2-4 週回診評估，視需求補線"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "體雕埋線術後注意事項",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "回家後 48 小時內以淋浴方式洗澡，不要塗抹乳液或瘦身霜；埋線當天清潔請避開埋線部位",
+          "避免從事劇烈運動；游泳、溫泉等也先暫停一到兩天",
+          "盡量穿著寬鬆的衣物，讓埋線部位保持乾燥透氣",
+          "埋線部位若出現瘀青屬正常現象（施針時可能剛好碰到皮下微血管），不用擔心、也不需特別按摩；48 小時後可溫熱敷幫助瘀青消退，想加速退瘀可至藥局購買「喜療瘀」藥膏",
+          "療程當天建議穿著深色、寬鬆有彈性、上下身分開的衣物（寬鬆 T 恤、運動短褲），以利施作並保護您的衣物"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "埋線可以瘦哪些部位？",
+            "answer": "最常見的是腹部、大腿、蝴蝶袖與富貴包等難瘦部位。埋線透過增加局部血液循環來代謝脂肪，達到局部雕塑的效果——這是節食或全身性減重較難做到的。實際埋線部位由醫師評估規劃。"
+          },
+          {
+            "question": "森美埋線和傳統埋線有什麼不同？",
+            "answer": "森美使用長效型多股合成線，吸收期約 30 天、雕塑效果較強；傳統埋線多以羊腸線製成，吸收期約 7-10 天、效果較弱。線材作用時間越長，穴位刺激越持久，回診頻率也可以拉長。"
+          },
+          {
+            "question": "誰不適合埋線？",
+            "answer": "蟹足腫體質、凝血功能異常、埋線部位有皮膚感染、免疫力低下者以及孕婦，不適合埋線。就診時請主動告知病史與體質狀況，由醫師評估。"
+          },
+          {
+            "question": "埋線後要注意什麼？",
+            "answer": "48 小時內以淋浴方式洗澡、不塗抹乳液或瘦身霜；劇烈運動、游泳、溫泉先暫停一到兩天；穿寬鬆衣物讓埋線部位保持乾燥透氣。若出現瘀青屬正常現象，48 小時後可溫熱敷幫助消退。"
+          },
+          {
+            "question": "埋的線需要取出來嗎？",
+            "answer": "不需要。使用的是醫療級可吸收縫線，約 30 天內會被人體自然分解吸收。"
+          },
+          {
+            "question": "埋線減重是不是埋了就會瘦？",
+            "answer": "埋線是輔助工具，作用是增加局部循環、持續刺激穴位；健康減重仍需搭配中藥調理與飲食調整。診所會以 ACCUNIQ 身體組成數據追蹤，確保減的是脂肪而非肌肉。成效因個人體質與配合度而異。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/weight-loss",
+            "title": "中醫減重 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupotomy",
+            "title": "超微針刀 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約埋線療程諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "gynecology",
+    "url": "https://www.sunmay266.com/treatments/gynecology",
+    "meta": {
+      "title": "中醫婦科調理｜月經不調・備孕調理・更年期・PCOS｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北中醫婦科調理：森美中醫診所以中藥與針灸溫和調理月經失調、經痛、多囊性卵巢（PCOS）、備孕體質與更年期不適，依週期階段個人化用藥。",
+        "keywords": "中醫婦科,月經不調,經痛,備孕調理,PCOS,多囊性卵巢,更年期,台北中醫婦科,大安區中醫",
+        "og:title": "婦科調理｜森美中醫診所",
+        "og:description": "台北中醫婦科調理：森美中醫診所以中藥與針灸溫和調理月經失調、經痛、多囊性卵巢（PCOS）、備孕體質與更年期不適，依週期階段個人化用藥。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/gynecology",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "婦科調理｜森美中醫診所",
+        "twitter:description": "台北中醫婦科調理：森美中醫診所以中藥與針灸溫和調理月經失調、經痛、多囊性卵巢（PCOS）、備孕體質與更年期不適，依週期階段個人化用藥。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/gynecology",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/gynecology#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "婦科調理",
+                  "item": "https://www.sunmay266.com/treatments/gynecology"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/gynecology#webpage",
+              "url": "https://www.sunmay266.com/treatments/gynecology",
+              "name": "中醫婦科調理｜月經不調・備孕調理・更年期・PCOS｜森美中醫診所・台北大安區",
+              "description": "台北中醫婦科調理：森美中醫診所以中藥與針灸溫和調理月經失調、經痛、多囊性卵巢（PCOS）、備孕體質與更年期不適，依週期階段個人化用藥。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/gynecology#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/gynecology#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/gynecology#service",
+              "name": "婦科調理",
+              "alternateName": "Women'S Health",
+              "url": "https://www.sunmay266.com/treatments/gynecology",
+              "description": "台北中醫婦科調理：森美中醫診所以中藥與針灸溫和調理月經失調、經痛、多囊性卵巢（PCOS）、備孕體質與更年期不適，依週期階段個人化用藥。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/gynecology#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/gynecology#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "備孕調理大概需要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一般建議預留約 3 個月以上的調理期，讓身體狀態逐步穩定。實際時間因個人體質與基礎狀況而異，也可與婦產科的檢查治療同步進行。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "正在看西醫婦科，可以同時看中醫嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以。中醫調理與西醫治療多數情況可以並行，就診時請告知目前使用的藥物，院長會避開交互作用、規劃合適的用藥時間。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "經痛吃止痛藥就好，為什麼需要調理？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "止痛藥處理的是當下的疼痛，中醫調理的目標是改善造成經痛的體質因素（如氣滯血瘀、宮寒），目標是讓之後的週期越來越舒服。成效因人而異，需要一段時間的持續調理。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "WOMEN'S HEALTH",
+      "title": "婦科調理",
+      "rawTitle": "🌸 婦科調理",
+      "subtitle": "順著週期節奏，溫和找回平衡",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "女性的身體有自己的節奏。月經週期、荷爾蒙起伏、懷孕與更年期，每個階段都需要不同的照顧方式。中醫婦科調理的核心，是順著週期的自然節奏，以中藥與針灸溫和調整氣血與臟腑平衡。",
+          "無論是經期不規律、經痛、多囊性卵巢症候群（PCOS）的體質調理，或是備孕前的身體準備、更年期的潮熱失眠，森美中醫會依據您所處的週期階段與體質辨證，制訂階段性的調理計畫，並可與西醫治療並行配合。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "月經週期不規律、經量異常或經痛困擾",
+          "經前症候群明顯：情緒起伏、水腫、胸脹",
+          "PCOS（多囊性卵巢）想從體質面調理",
+          "計劃懷孕，想先調整好身體狀態",
+          "更年期潮熱、盜汗、失眠、情緒波動",
+          "手腳冰冷、容易疲倦的氣血虛弱體質"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "週期調理法",
+            "description": "依月經週期四階段（行經期、經後期、排卵期、經前期）調整用藥重點，順勢而為。"
+          },
+          {
+            "title": "中西醫觀點並用",
+            "description": "尊重西醫檢查數據（荷爾蒙、超音波等），中醫調理可與西醫治療並行，不衝突。"
+          },
+          {
+            "title": "身心同治",
+            "description": "婦科問題常與壓力、睡眠互相影響，療程同步照顧自律神經與情緒狀態。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1詳細問診：月經史、生活作息、相關檢查報告"
+          },
+          {
+            "title": "",
+            "description": "2體質辨證：判斷氣血、寒熱、虛實類型"
+          },
+          {
+            "title": "",
+            "description": "3週期用藥：依週期階段開立中藥，需要時搭配針灸"
+          },
+          {
+            "title": "",
+            "description": "4紀錄追蹤：觀察週期變化，逐月調整"
+          },
+          {
+            "title": "",
+            "description": "5階段目標：依目標（規律週期／備孕／緩解更年期）評估進展"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "備孕調理大概需要多久？",
+            "answer": "一般建議預留約 3 個月以上的調理期，讓身體狀態逐步穩定。實際時間因個人體質與基礎狀況而異，也可與婦產科的檢查治療同步進行。"
+          },
+          {
+            "question": "正在看西醫婦科，可以同時看中醫嗎？",
+            "answer": "可以。中醫調理與西醫治療多數情況可以並行，就診時請告知目前使用的藥物，院長會避開交互作用、規劃合適的用藥時間。"
+          },
+          {
+            "question": "經痛吃止痛藥就好，為什麼需要調理？",
+            "answer": "止痛藥處理的是當下的疼痛，中醫調理的目標是改善造成經痛的體質因素（如氣滯血瘀、宮寒），目標是讓之後的週期越來越舒服。成效因人而異，需要一段時間的持續調理。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/sanfu-sanjiu",
+            "title": "三伏貼・三九貼 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/weight-loss",
+            "title": "中醫減重 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約婦科調理諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "exosome-hair",
+    "url": "https://www.sunmay266.com/treatments/exosome-hair",
+    "meta": {
+      "title": "外泌體養髮｜落髮調理・頭皮健康・毛囊養護｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北外泌體養髮：森美中醫診所結合外泌體生物科技與中醫頭皮經絡調理，針對落髮困擾、頭皮健康與毛囊養護提供整合療程，溫和促進頭皮健康環境。",
+        "keywords": "外泌體,外泌體養髮,落髮,生髮,頭皮調理,台北養髮,雄性禿,產後落髮",
+        "og:title": "外泌體養髮｜森美中醫診所",
+        "og:description": "台北外泌體養髮：森美中醫診所結合外泌體生物科技與中醫頭皮經絡調理，針對落髮困擾、頭皮健康與毛囊養護提供整合療程，溫和促進頭皮健康環境。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/exosome-hair",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "外泌體養髮｜森美中醫診所",
+        "twitter:description": "台北外泌體養髮：森美中醫診所結合外泌體生物科技與中醫頭皮經絡調理，針對落髮困擾、頭皮健康與毛囊養護提供整合療程，溫和促進頭皮健康環境。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/exosome-hair",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/exosome-hair#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "外泌體養髮",
+                  "item": "https://www.sunmay266.com/treatments/exosome-hair"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/exosome-hair#webpage",
+              "url": "https://www.sunmay266.com/treatments/exosome-hair",
+              "name": "外泌體養髮｜落髮調理・頭皮健康・毛囊養護｜森美中醫診所・台北大安區",
+              "description": "台北外泌體養髮：森美中醫診所結合外泌體生物科技與中醫頭皮經絡調理，針對落髮困擾、頭皮健康與毛囊養護提供整合療程，溫和促進頭皮健康環境。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/exosome-hair#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/exosome-hair#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/exosome-hair#service",
+              "name": "外泌體養髮",
+              "alternateName": "Exosome Hair Care",
+              "url": "https://www.sunmay266.com/treatments/exosome-hair",
+              "description": "台北外泌體養髮：森美中醫診所結合外泌體生物科技與中醫頭皮經絡調理，針對落髮困擾、頭皮健康與毛囊養護提供整合療程，溫和促進頭皮健康環境。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/exosome-hair#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/exosome-hair#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "外泌體養髮多久有感？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "毛髮生長有自然週期，一般需要連續療程數週至數月後逐步觀察變化，實際成效因落髮原因、程度與個人體質而異，院長會在評估時說明合理預期。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "外泌體養髮療程會痛嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "療程溫和，頭皮導入與頭皮針的感受多數人都能輕鬆接受，無需恢復期，做完可正常作息。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "跟西醫的生髮治療衝突嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不衝突。若您正在使用生髮藥物或考慮植髮，可告知院長，療程可作為輔助養護並行規劃。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "EXOSOME HAIR CARE",
+      "title": "外泌體養髮",
+      "rawTitle": "💧 外泌體養髮",
+      "subtitle": "生物科技 × 中醫經絡的頭皮養護",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "落髮的原因很多：遺傳、壓力、產後荷爾蒙變化、頭皮健康失衡，或是身體氣血不足。單一方法往往效果有限，因此森美中醫將外泌體生物科技與中醫調理結合，從「頭皮環境」與「身體底子」兩個層面同步著手。",
+          "外泌體（Exosome）是細胞間傳遞訊息的微小囊泡，內含多種生長因子與訊息分子，應用於頭皮養護領域，協助建立健康的毛囊生長環境。搭配中醫頭皮針灸、經絡疏通與內服中藥調理氣血，內外並進養護髮根。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "髮量逐漸稀疏、髮線後移的初期落髮族群",
+          "產後落髮明顯，想溫和調理的媽媽",
+          "壓力大、熬夜後大量掉髮",
+          "頭皮出油、屑屑多等頭皮健康問題",
+          "做過植髮或生髮療程，想加強養護",
+          "想預防性保養髮質與頭皮的族群"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "外泌體頭皮導入",
+            "description": "將外泌體應用於頭皮養護，協助營造健康的毛囊環境，療程溫和。"
+          },
+          {
+            "title": "中醫內調並行",
+            "description": "中醫認為「髮為血之餘」，內服中藥調理氣血與臟腑，從根本改善養分供應。"
+          },
+          {
+            "title": "頭皮經絡調理",
+            "description": "頭皮針灸與經絡疏通促進局部循環，讓養護成分與氣血更容易到達毛囊。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1頭皮與體質評估：檢視落髮型態、頭皮狀況與整體氣血"
+          },
+          {
+            "title": "",
+            "description": "2療程規劃：組合外泌體導入、頭皮針灸與內服調理"
+          },
+          {
+            "title": "",
+            "description": "3定期療程：依規劃週期進行，通常需要連續數次"
+          },
+          {
+            "title": "",
+            "description": "4生活衛教：睡眠、飲食與洗護習慣調整建議"
+          },
+          {
+            "title": "",
+            "description": "5成效追蹤：定期記錄頭皮與髮量變化"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "外泌體養髮多久有感？",
+            "answer": "毛髮生長有自然週期，一般需要連續療程數週至數月後逐步觀察變化，實際成效因落髮原因、程度與個人體質而異，院長會在評估時說明合理預期。"
+          },
+          {
+            "question": "外泌體養髮療程會痛嗎？",
+            "answer": "療程溫和，頭皮導入與頭皮針的感受多數人都能輕鬆接受，無需恢復期，做完可正常作息。"
+          },
+          {
+            "question": "跟西醫的生髮治療衝突嗎？",
+            "answer": "不衝突。若您正在使用生髮藥物或考慮植髮，可告知院長，療程可作為輔助養護並行規劃。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/facial-acupuncture",
+            "title": "美顏針 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/gynecology",
+            "title": "婦科調理 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約外泌體養髮諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-growth",
+    "url": "https://www.sunmay266.com/treatments/pediatric-growth",
+    "meta": {
+      "title": "小兒轉骨｜超音波生長板評估・無痛雷射針灸・科學中醫轉骨｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北小兒轉骨推薦：森美中醫以超音波追蹤骨齡與生長板、無痛雷射針灸、客製化水藥／藥粉／藥錠三種劑型，科學監測孩子的黃金生長期。快速生長期男生約 12-16 歲、女生約 10-14 歲，李俊儀院長綜合辨證調理。",
+        "keywords": "轉骨,小兒轉骨,轉骨方,長高,生長板,骨齡,超音波生長板評估,兒童長高,無痛雷射針灸,轉骨時機,台北轉骨,大安區中醫,水藥,性早熟",
+        "og:title": "小兒轉骨｜森美中醫診所",
+        "og:description": "台北小兒轉骨推薦：森美中醫以超音波追蹤骨齡與生長板、無痛雷射針灸、客製化水藥／藥粉／藥錠三種劑型，科學監測孩子的黃金生長期。快速生長期男生約 12-16 歲、女生約 10-14 歲，李俊儀院長綜合辨證調理。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/pediatric-growth",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "小兒轉骨｜森美中醫診所",
+        "twitter:description": "台北小兒轉骨推薦：森美中醫以超音波追蹤骨齡與生長板、無痛雷射針灸、客製化水藥／藥粉／藥錠三種劑型，科學監測孩子的黃金生長期。快速生長期男生約 12-16 歲、女生約 10-14 歲，李俊儀院長綜合辨證調理。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/pediatric-growth",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/pediatric-growth#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "小兒轉骨",
+                  "item": "https://www.sunmay266.com/treatments/pediatric-growth"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/pediatric-growth#webpage",
+              "url": "https://www.sunmay266.com/treatments/pediatric-growth",
+              "name": "小兒轉骨｜超音波生長板評估・無痛雷射針灸・科學中醫轉骨｜森美中醫診所・台北大安區",
+              "description": "台北小兒轉骨推薦：森美中醫以超音波追蹤骨齡與生長板、無痛雷射針灸、客製化水藥／藥粉／藥錠三種劑型，科學監測孩子的黃金生長期。快速生長期男生約 12-16 歲、女生約 10-14 歲，李俊儀院長綜合辨證調理。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/pediatric-growth#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/pediatric-growth#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/pediatric-growth#service",
+              "name": "小兒轉骨",
+              "alternateName": [
+                "小兒轉骨",
+                "轉骨方",
+                "青春期轉骨調理",
+                "兒童長高調理"
+              ],
+              "url": "https://www.sunmay266.com/treatments/pediatric-growth",
+              "description": "台北小兒轉骨推薦：森美中醫以超音波追蹤骨齡與生長板、無痛雷射針灸、客製化水藥／藥粉／藥錠三種劑型，科學監測孩子的黃金生長期。快速生長期男生約 12-16 歲、女生約 10-14 歲，李俊儀院長綜合辨證調理。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/pediatric-growth#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/pediatric-growth#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "幾歲開始轉骨評估比較合適？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "孩子青春期的初期，是身高成長最快的「快速生長期」：男生約 12 至 16 歲，女生約 10 至 14 歲。判斷關鍵不在實際年齡而是骨齡，建議在生長板閉合前及早評估；若孩子提早出現第二性徵，骨齡可能超前，更應盡早檢查。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "什麼是超音波生長板評估？為什麼需要？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "生長板是骨骼末端的成長空間，一旦鈣化閉合，身高便停止增長。對於骨齡超前、年齡偏大的小朋友，生長板的評估是非常必要的一項檢查——確認生長板尚未閉合，轉骨調理才有發揮空間，也能作為追蹤調理成效的科學依據。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "雷射針灸小孩會痛嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不會。無痛雷射針灸為非侵入性、不需扎針、疼痛感低，孩子接受度高；治療後不影響日常作息，做完即可上學、運動，不會產生出血、瘀青等狀況。刺激量可依年齡、體型與敏感度精準調整。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "孩子怕苦、怕吃藥粉怎麼辦？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "森美中醫提供水藥、藥粉、藥錠三種不同劑型的中藥選擇，特別照顧怕吃藥粉、怕藥苦的孩童，讓服藥更容易接受、配合度更高。醫師會依孩子的體質、年齡、發育進度，調整適合的處方、劑量與服用方式。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "需要配合哪些生活習慣才有效？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "三個重點：睡眠好——生長激素分泌高峰在 22:00-02:00，應在此期間熟睡、不熬夜；運動好——多做跳躍運動（跳繩、籃球）刺激生長板，肌力和伸展也不可少；飲食好——戒飲料、多喝水，補充鈣質、優質蛋白質、維生素 D，飲食均衡。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "多久回診一次？療程要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一般約 2-4 週回診追蹤一次，加強療程 1 週 1 次；可以 3 個月為一個觀察段落，再調整後續處方。實際頻率與時長依孩子的發育階段與體質而定。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "轉骨方會不會造成性早熟？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "這正是不建議自行購買通用轉骨方的原因。院長會依孩子的發育階段與骨齡調整用藥內容與時機，避免不當補養。由專業中醫師評估開立並定期追蹤，安全性較有保障。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "PEDIATRIC GROWTH",
+      "title": "小兒轉骨",
+      "rawTitle": "🌱 小兒轉骨",
+      "subtitle": "精準掌握黃金生長點——科學中醫轉骨計畫",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "什麼是小兒轉骨？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "小兒轉骨是以中醫觀點，針對兒童與青少年成長期的體質進行調理。森美中醫的醫師會用超音波評估骨齡與生長板，搭配身高體重曲線、第二性徵發展、睡眠、食慾、排便、運動量與家族身高等綜合辨證，評估孩子是否有脾胃虛弱、腎氣不足、氣血不足或體質偏熱等情況，再以中藥調理；必要時搭配傳統針灸／雷射針灸、穴位按壓、脊椎調整、關節鬆動刺激生長板，協助孩子把握黃金成長期、提升體力與恢復力。",
+          "生長板是骨骼末端的成長空間，一旦鈣化閉合，身高便停止增長——判斷關鍵不在實際年齡，而是骨齡（生理成熟度）。若孩子提早出現第二性徵，骨齡可能超前，導致生長板提早關閉，轉骨調理便難以發揮作用。透過科學監測、及早介入體質調理，才能精準把握孩子一生一次的衝刺機會。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "進入青春期初期的快速生長期（男生約 12-16 歲、女生約 10-14 歲）",
+          "身高落後同齡孩子、生長曲線百分位偏低",
+          "提早出現第二性徵、擔心骨齡超前的孩子",
+          "食慾差、挑食、瘦小，脾胃吸收不佳",
+          "睡眠品質差、晚睡影響生長激素分泌",
+          "常過敏、感冒，體質偏弱的孩子"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "超音波追蹤生長板",
+            "description": "以超音波評估骨齡與生長板狀態，對骨齡超前、年齡偏大的孩子尤其必要；用科學監測取代猜測，精準掌握黃金生長點。"
+          },
+          {
+            "title": "無痛雷射針灸",
+            "description": "非侵入性、不需扎針、疼痛感低，孩子接受度高。做完即可上學、運動，不會出血或瘀青；能量與時間可依年齡、體型與敏感度精準調整，做到個別化客製療程。"
+          },
+          {
+            "title": "客製化水藥／藥粉／藥錠",
+            "description": "貼心提供三種劑型的中藥選擇，特別照顧怕吃藥粉、怕藥苦的孩子，讓服藥更容易接受、配合度更高。醫師依體質、年齡、發育進度調整處方、劑量與服用方式。"
+          },
+          {
+            "title": "綜合辨證、多元手法",
+            "description": "中藥調理之外，必要時搭配傳統針灸、穴位按壓、脊椎調整、關節鬆動刺激生長板，並以身高身體組成測量追蹤成效。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1發育評估：超音波骨齡與生長板檢查＋身高體重曲線＋第二性徵發展"
+          },
+          {
+            "title": "",
+            "description": "2綜合辨證：檢視睡眠、食慾、排便、運動量與家族身高，判斷體質類型"
+          },
+          {
+            "title": "",
+            "description": "3調理計畫：客製化中藥（水藥／藥粉／藥錠）＋無痛雷射針灸等手法"
+          },
+          {
+            "title": "",
+            "description": "4定期追蹤：一般約 2-4 週回診一次，加強療程 1 週 1 次"
+          },
+          {
+            "title": "",
+            "description": "5階段評估：以 3 個月為一個觀察段落，依進度調整後續處方"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "幾歲開始轉骨評估比較合適？",
+            "answer": "孩子青春期的初期，是身高成長最快的「快速生長期」：男生約 12 至 16 歲，女生約 10 至 14 歲。判斷關鍵不在實際年齡而是骨齡，建議在生長板閉合前及早評估；若孩子提早出現第二性徵，骨齡可能超前，更應盡早檢查。"
+          },
+          {
+            "question": "什麼是超音波生長板評估？為什麼需要？",
+            "answer": "生長板是骨骼末端的成長空間，一旦鈣化閉合，身高便停止增長。對於骨齡超前、年齡偏大的小朋友，生長板的評估是非常必要的一項檢查——確認生長板尚未閉合，轉骨調理才有發揮空間，也能作為追蹤調理成效的科學依據。"
+          },
+          {
+            "question": "雷射針灸小孩會痛嗎？",
+            "answer": "不會。無痛雷射針灸為非侵入性、不需扎針、疼痛感低，孩子接受度高；治療後不影響日常作息，做完即可上學、運動，不會產生出血、瘀青等狀況。刺激量可依年齡、體型與敏感度精準調整。"
+          },
+          {
+            "question": "孩子怕苦、怕吃藥粉怎麼辦？",
+            "answer": "森美中醫提供水藥、藥粉、藥錠三種不同劑型的中藥選擇，特別照顧怕吃藥粉、怕藥苦的孩童，讓服藥更容易接受、配合度更高。醫師會依孩子的體質、年齡、發育進度，調整適合的處方、劑量與服用方式。"
+          },
+          {
+            "question": "需要配合哪些生活習慣才有效？",
+            "answer": "三個重點：睡眠好——生長激素分泌高峰在 22:00-02:00，應在此期間熟睡、不熬夜；運動好——多做跳躍運動（跳繩、籃球）刺激生長板，肌力和伸展也不可少；飲食好——戒飲料、多喝水，補充鈣質、優質蛋白質、維生素 D，飲食均衡。"
+          },
+          {
+            "question": "多久回診一次？療程要多久？",
+            "answer": "一般約 2-4 週回診追蹤一次，加強療程 1 週 1 次；可以 3 個月為一個觀察段落，再調整後續處方。實際頻率與時長依孩子的發育階段與體質而定。"
+          },
+          {
+            "question": "轉骨方會不會造成性早熟？",
+            "answer": "這正是不建議自行購買通用轉骨方的原因。院長會依孩子的發育階段與骨齡調整用藥內容與時機，避免不當補養。由專業中醫師評估開立並定期追蹤，安全性較有保障。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/sanfu-sanjiu",
+            "title": "三伏貼・三九貼 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/gynecology",
+            "title": "婦科調理 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約小兒轉骨諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "sanfu-sanjiu",
+    "url": "https://www.sunmay266.com/treatments/sanfu-sanjiu",
+    "meta": {
+      "title": "三伏貼三九貼｜冬病夏治穴位敷貼・過敏氣喘體質調理｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北三伏貼三九貼：森美中醫診所依「冬病夏治」原理，於三伏（約 7 月中旬至 8 月下旬）與三九（約 12 月下旬至 1 月下旬）以辛溫藥材敷貼穴位，調節免疫、改善過敏體質，大人小孩皆適用；依體質選用不同貼敷藥球，預防更精準。",
+        "keywords": "三伏貼,三九貼,穴位敷貼,天灸,冬病夏治,台北三伏貼,大安區三伏貼,兒童三伏貼,三伏貼時間,三伏貼禁忌,過敏性鼻炎,氣喘,過敏體質",
+        "og:title": "三伏貼・三九貼｜森美中醫診所",
+        "og:description": "台北三伏貼三九貼：森美中醫診所依「冬病夏治」原理，於三伏（約 7 月中旬至 8 月下旬）與三九（約 12 月下旬至 1 月下旬）以辛溫藥材敷貼穴位，調節免疫、改善過敏體質，大人小孩皆適用；依體質選用不同貼敷藥球，預防更精準。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/sanfu-sanjiu",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "三伏貼・三九貼｜森美中醫診所",
+        "twitter:description": "台北三伏貼三九貼：森美中醫診所依「冬病夏治」原理，於三伏（約 7 月中旬至 8 月下旬）與三九（約 12 月下旬至 1 月下旬）以辛溫藥材敷貼穴位，調節免疫、改善過敏體質，大人小孩皆適用；依體質選用不同貼敷藥球，預防更精準。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/sanfu-sanjiu",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "三伏貼・三九貼",
+                  "item": "https://www.sunmay266.com/treatments/sanfu-sanjiu"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#webpage",
+              "url": "https://www.sunmay266.com/treatments/sanfu-sanjiu",
+              "name": "三伏貼三九貼｜冬病夏治穴位敷貼・過敏氣喘體質調理｜森美中醫診所・台北大安區",
+              "description": "台北三伏貼三九貼：森美中醫診所依「冬病夏治」原理，於三伏（約 7 月中旬至 8 月下旬）與三九（約 12 月下旬至 1 月下旬）以辛溫藥材敷貼穴位，調節免疫、改善過敏體質，大人小孩皆適用；依體質選用不同貼敷藥球，預防更精準。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-07-07"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#service",
+              "name": "三伏貼・三九貼",
+              "alternateName": [
+                "三伏貼",
+                "三九貼",
+                "穴位敷貼",
+                "天灸"
+              ],
+              "url": "https://www.sunmay266.com/treatments/sanfu-sanjiu",
+              "description": "台北三伏貼三九貼：森美中醫診所依「冬病夏治」原理，於三伏（約 7 月中旬至 8 月下旬）與三九（約 12 月下旬至 1 月下旬）以辛溫藥材敷貼穴位，調節免疫、改善過敏體質，大人小孩皆適用；依體質選用不同貼敷藥球，預防更精準。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              },
+              "offers": [
+                {
+                  "@type": "Offer",
+                  "name": "三伏貼單次貼敷",
+                  "price": "400",
+                  "priceCurrency": "TWD",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://www.sunmay266.com/treatments/sanfu-sanjiu"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "三伏貼完整療程（三次）",
+                  "price": "1000",
+                  "priceCurrency": "TWD",
+                  "availability": "https://schema.org/InStock",
+                  "url": "https://www.sunmay266.com/treatments/sanfu-sanjiu"
+                }
+              ]
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/sanfu-sanjiu#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "建議療程要貼幾次？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "體質轉化需要時間。建議於每年三伏與三九期間，分別連續貼 3 次、每次之間互相間隔約 1 週，相當於一年貼敷 6 次。連續貼敷三年能產生「免疫疊加效應」，大幅降低過敏發作頻率與嚴重度，效果較單次貼敷持久。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "如果錯過了三伏貼，可以直接貼三九貼嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以。三伏貼重「散寒」，三九貼重「防禦」。即使夏季沒貼，冬季貼敷也能及時鞏固陽氣，減少寒冬對呼吸道的傷害。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "可以併行其他治療嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以。三伏貼屬於外治法，與內服中藥、針灸併用能達到內外兼治的加乘效果。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "誰不適合貼三伏貼／三九貼？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一歲以下幼兒、孕婦、感冒發燒中、心肺功能不全、嚴重蟹足腫體質或皮膚有傷口者不適合。如有慢性病史，請務必先經醫師評估。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "小孩可以貼三伏貼嗎？幾歲可以開始？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可以，穴位敷貼大人小孩皆適用，一歲以上即可由醫師評估貼敷。過敏性鼻炎、反覆感冒、氣喘體質的孩子是常見的敷貼族群。孩童的敷貼時間會縮短為 2 小時內，並依年齡與耐受度調整。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "三伏貼費用怎麼計算？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "單次貼敷為 400 元；一次預付三次療程優惠價 1,000 元。由於體質轉化需要時間，連續貼敷 3 次（每次之間互相間隔約 1 週）才是一個完整療程，也最能發揮敷貼的效果，因此建議以三次療程方案完整調理。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "2026 年三伏貼是什麼時候？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "三伏的日期每年依節氣與庚日推算，2026 年約落在 7 月中旬至 8 月下旬。建議加入森美中醫官方 LINE（@068ohdvi）留意貼敷日程公告，或來電 02-2701-0768 詢問與預約。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "三伏貼當天可以洗澡嗎？穿著要注意什麼？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "貼滿 2 小時後撕下（成人可貼 2-4 小時、孩童 2 小時內），以溫水輕柔沖洗殘留藥膏後即可正常洗澡，但當天避免泡澡、游泳與三溫暖。穿著建議舊衣或深色上衣——藥膏含薑黃等成分，沾到衣物不易清洗；貼敷後盡量待在冷氣房，避免大量流汗稀釋藥膏、降低療效。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "要怎麼預約三伏貼？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "可加入官方 LINE（@068ohdvi）預約掛號、來電 02-2701-0768，或使用網路掛號系統預約。首次貼敷前醫師會先評估體質與適應症，確認適合再進行敷貼。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "SANFU & SANJIU PATCH",
+      "title": "三伏貼・三九貼",
+      "rawTitle": "🩹 三伏貼・三九貼",
+      "subtitle": "年度免疫系統優化計畫——冬病夏治三伏貼，夏病冬防三九貼",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "穴位敷貼是什麼？",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "穴位敷貼是依據「冬病夏治」原理的中醫外治法：在全年陽氣最旺（三伏）與最寒（三九）的時節，將辛溫藥材（例如：白芥子、甘草、細辛、延胡索、麻黃等）貼敷於特定穴位，經皮膚滲透調節免疫，改善過敏體質。",
+          "森美中醫的特色是依體質客製化：同樣是三伏貼，醫師會依每個人的體質辨證，選用不同配方的貼敷藥球，達到更精準的預防效果；並使用低敏感貼布減少皮膚過敏，搭配遠紅外線溫灸增加藥效。除了三伏與三九時節，全年亦提供過敏貼、經痛貼、暖宮貼，詳情可詢問櫃台與醫師。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "三伏＆三九是什麼時候？",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [
+          {
+            "title": "三伏貼",
+            "items": [],
+            "paragraphs": [
+              "夏至是全年氣溫最高、人體陽氣最旺、毛孔最張開的時候，最利於藥力滲透。約 7 月中旬至 8 月下旬。"
+            ]
+          },
+          {
+            "title": "三九貼",
+            "items": [],
+            "paragraphs": [
+              "冬至後的三個九日，是全年最冷、過敏與氣喘最易發作的時節，此時貼敷是為了加強抗寒能力。約 12 月下旬至 1 月下旬。"
+            ]
+          }
+        ],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "過敏性鼻炎／鼻過敏",
+          "免疫力低下、反覆感冒",
+          "久咳不癒（痰多、易咳痰）",
+          "氣喘／喘鳴體質",
+          "慢性支氣管炎",
+          "寒性體質（手腳冰冷）",
+          "消化虛弱（便祕、腹痛、腹瀉、胃口不佳）",
+          "女性寒凝型經痛",
+          "風濕痹痛／關節痠痛"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "依體質客製化貼敷藥球",
+            "description": "同樣是三伏貼，體質不同、使用的藥球就不同。醫師依個人體質辨證選用不同配方的貼敷藥球，達到更精準的預防效果，大人小孩皆適用。"
+          },
+          {
+            "title": "低敏感貼布",
+            "description": "選用低敏感貼布，減少敷貼過程的皮膚過敏反應。"
+          },
+          {
+            "title": "搭配遠紅外線溫灸",
+            "description": "敷貼時搭配遠紅外線溫灸，幫助藥力滲透、增加藥效。"
+          },
+          {
+            "title": "不分季節皆有敷貼選擇",
+            "description": "三伏、三九之外，全年提供過敏貼、經痛貼、暖宮貼，詳情詢問櫃台與醫師。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1醫師評估：確認體質與適應症，排除不適合敷貼的狀況"
+          },
+          {
+            "title": "",
+            "description": "2客製藥球：依體質辨證選用不同配方的貼敷藥球"
+          },
+          {
+            "title": "",
+            "description": "3穴位敷貼：貼敷於特定穴位，搭配遠紅外線溫灸"
+          },
+          {
+            "title": "",
+            "description": "4敷貼時間：成人約 2-4 小時、孩童 2 小時內，依年齡與耐受度調整"
+          },
+          {
+            "title": "",
+            "description": "5療程安排：三伏與三九期間各連續貼 3 次，每次之間互相間隔約 1 週"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "注意事項",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "療程節奏：一週貼一次，連續三週為一個療程",
+          "穿舊衣或深色衣服來診：藥膏含薑黃等成分，若不慎滲出可能沾染衣物且不易清洗，建議貼敷當天穿著不怕沾染的舊衣或深色上衣",
+          "貼完盡量待在冷氣房、避免外出活動：貼敷後可直接返家，避免劇烈活動、大量流汗與日曬——汗水會稀釋藥膏，造成滲漏並降低療效",
+          "貼滿 2 小時後撕下，再行沐浴：建議貼敷至少 2 小時（一般成人可貼 2-4 小時、孩童 2 小時內，依年齡與耐受度調整）；撕除後以溫水輕柔沖洗殘留藥膏，即可正常洗澡；當天避免泡澡、游泳、三溫暖",
+          "若藥膏滲出，用紙巾輕壓吸除即可，勿用力擦拭以免刺激皮膚",
+          "局部微紅、微熱、微癢為正常藥效反應；若出現明顯灼痛、越來越痛、大範圍起水泡、滲液或破皮，請立即移除貼布並聯繫診所",
+          "避免貼著睡覺；維持清淡飲食，忌生冷、辛辣食物，以免影響藥效吸收"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "建議療程要貼幾次？",
+            "answer": "體質轉化需要時間。建議於每年三伏與三九期間，分別連續貼 3 次、每次之間互相間隔約 1 週，相當於一年貼敷 6 次。連續貼敷三年能產生「免疫疊加效應」，大幅降低過敏發作頻率與嚴重度，效果較單次貼敷持久。"
+          },
+          {
+            "question": "如果錯過了三伏貼，可以直接貼三九貼嗎？",
+            "answer": "可以。三伏貼重「散寒」，三九貼重「防禦」。即使夏季沒貼，冬季貼敷也能及時鞏固陽氣，減少寒冬對呼吸道的傷害。"
+          },
+          {
+            "question": "可以併行其他治療嗎？",
+            "answer": "可以。三伏貼屬於外治法，與內服中藥、針灸併用能達到內外兼治的加乘效果。"
+          },
+          {
+            "question": "誰不適合貼三伏貼／三九貼？",
+            "answer": "一歲以下幼兒、孕婦、感冒發燒中、心肺功能不全、嚴重蟹足腫體質或皮膚有傷口者不適合。如有慢性病史，請務必先經醫師評估。"
+          },
+          {
+            "question": "小孩可以貼三伏貼嗎？幾歲可以開始？",
+            "answer": "可以，穴位敷貼大人小孩皆適用，一歲以上即可由醫師評估貼敷。過敏性鼻炎、反覆感冒、氣喘體質的孩子是常見的敷貼族群。孩童的敷貼時間會縮短為 2 小時內，並依年齡與耐受度調整。"
+          },
+          {
+            "question": "三伏貼費用怎麼計算？",
+            "answer": "單次貼敷為 400 元；一次預付三次療程優惠價 1,000 元。由於體質轉化需要時間，連續貼敷 3 次（每次之間互相間隔約 1 週）才是一個完整療程，也最能發揮敷貼的效果，因此建議以三次療程方案完整調理。"
+          },
+          {
+            "question": "2026 年三伏貼是什麼時候？",
+            "answer": "三伏的日期每年依節氣與庚日推算，2026 年約落在 7 月中旬至 8 月下旬。建議加入森美中醫官方 LINE（@068ohdvi）留意貼敷日程公告，或來電 02-2701-0768 詢問與預約。"
+          },
+          {
+            "question": "三伏貼當天可以洗澡嗎？穿著要注意什麼？",
+            "answer": "貼滿 2 小時後撕下（成人可貼 2-4 小時、孩童 2 小時內），以溫水輕柔沖洗殘留藥膏後即可正常洗澡，但當天避免泡澡、游泳與三溫暖。穿著建議舊衣或深色上衣——藥膏含薑黃等成分，沾到衣物不易清洗；貼敷後盡量待在冷氣房，避免大量流汗稀釋藥膏、降低療效。"
+          },
+          {
+            "question": "要怎麼預約三伏貼？",
+            "answer": "可加入官方 LINE（@068ohdvi）預約掛號、來電 02-2701-0768，或使用網路掛號系統預約。首次貼敷前醫師會先評估體質與適應症，確認適合再進行敷貼。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/pediatric-growth",
+            "title": "小兒轉骨 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/gynecology",
+            "title": "婦科調理 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約三伏貼・三九貼諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "sports-medicine",
+    "url": "https://www.sunmay266.com/treatments/sports-medicine",
+    "meta": {
+      "title": "中醫運動醫學｜運動傷害・姿勢矯正・傷害預防｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北運動醫學中醫推薦：森美中醫診所結合姿勢評估、動作功能檢測與傳統辨證論治，找出運動傷害與慢性疼痛的根本原因，制定個人化治療與運動處方。由具運動醫學系背景的董芯羽中醫師主治。",
+        "keywords": "中醫運動醫學,運動傷害中醫,運動醫學推薦,姿勢矯正,動作功能評估,傷害預防,董芯羽中醫師,台北運動醫學,大安區運動醫學",
+        "og:title": "中醫運動醫學｜森美中醫診所",
+        "og:description": "台北運動醫學中醫推薦：森美中醫診所結合姿勢評估、動作功能檢測與傳統辨證論治，找出運動傷害與慢性疼痛的根本原因，制定個人化治療與運動處方。由具運動醫學系背景的董芯羽中醫師主治。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/sports-medicine",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "中醫運動醫學｜森美中醫診所",
+        "twitter:description": "台北運動醫學中醫推薦：森美中醫診所結合姿勢評估、動作功能檢測與傳統辨證論治，找出運動傷害與慢性疼痛的根本原因，制定個人化治療與運動處方。由具運動醫學系背景的董芯羽中醫師主治。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/sports-medicine",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/sports-medicine#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "中醫運動醫學",
+                  "item": "https://www.sunmay266.com/treatments/sports-medicine"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/sports-medicine#webpage",
+              "url": "https://www.sunmay266.com/treatments/sports-medicine",
+              "name": "中醫運動醫學｜運動傷害・姿勢矯正・傷害預防｜森美中醫診所・台北大安區",
+              "description": "台北運動醫學中醫推薦：森美中醫診所結合姿勢評估、動作功能檢測與傳統辨證論治，找出運動傷害與慢性疼痛的根本原因，制定個人化治療與運動處方。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/sports-medicine#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/sports-medicine#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-09-02"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/sports-medicine#service",
+              "name": "中醫運動醫學",
+              "alternateName": "TCM Sports Medicine",
+              "url": "https://www.sunmay266.com/treatments/sports-medicine",
+              "description": "台北運動醫學中醫推薦：森美中醫診所結合姿勢評估、動作功能檢測與傳統辨證論治，找出運動傷害與慢性疼痛的根本原因，制定個人化治療與運動處方。由具運動醫學系背景的董芯羽中醫師主治。",
+              "provider": [
+                {
+                  "@id": "https://www.sunmay266.com/#clinic"
+                },
+                {
+                  "@id": "https://www.sunmay266.com/#physician-2"
+                }
+              ],
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/sports-medicine#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/sports-medicine#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "運動傷害多久可以看好？需要治療幾次？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "恢復時間因傷害類型、嚴重程度與生活習慣而異。輕微扭傷、拉傷通常數次治療即可明顯改善；慢性疼痛或長期姿勢代償問題則需要較長時間的評估與調整。醫師會依動作功能評估結果，規劃個人化的治療頻率與運動處方。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "沒有運動、平常也會痛，適合看運動醫學嗎？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "適合。運動醫學處理的不只是運動員的傷害，久坐、久站、姿勢不良造成的肩頸痛、下背痛、膝蓋痛，同樣可以透過姿勢評估與動作功能檢查找出根本原因，這類「非運動族群」的疼痛問題其實更常見。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "治療會很痛嗎？跟一般針灸有什麼不同？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "治療方式會依評估結果調整，可能包含針灸、結構治療與中藥調理，力道與強度會依患者耐受度施作。與一般針灸最大的不同在於治療前會先進行姿勢、動作功能與關節活動度等完整評估，找出疼痛背後的結構性原因，而非只是緩解局部症狀。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "森美中醫運動醫學由哪位醫師主治？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "森美中醫診所的董芯羽中醫師畢業於中國醫藥大學中醫學系並輔修運動醫學系，同時是台灣運動醫學醫學會會員，專精運動傷害、動作功能評估、姿勢調整與傷害預防、關節活動度優化及肌能系貼紮，是森美中醫運動醫學相關療程的主治醫師。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "SPORTS MEDICINE",
+      "title": "中醫運動醫學",
+      "rawTitle": "🏃 中醫運動醫學",
+      "subtitle": "從疼痛治療到傷害預防，找回身體真正的平衡",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "在傳統中醫學裡，我們講求「辨證論治」，即使是相同的症狀，在不同體質、不同生活型態的人身上，形成原因與治療方式也可能完全不同，而在處理各種傷害與疼痛時亦是如此。",
+          "舉例來說，同樣是膝蓋疼痛，有些人是單純關節退化造成的不適；有些人則是因為久坐導致臀部、核心肌群無力，活動時身體無法有效分散受力，導致膝蓋承受過多的壓力；也有些人是因為運動時動作習慣不佳，讓膝蓋長期累積了過大的負荷。由此可知，疼痛的位置不一定是真正的問題所在，找出造成疼痛的根本原因，往往比單純處理疼痛本身更重要。",
+          "因此在治療前，除了中醫四診評估外，也會依患者情況進行姿勢評估、動作功能評估、關節活動度檢查、肌肉張力與穩定度分析、疼痛誘發動作測試，找出影響身體功能的關鍵因素，制定更適合個人的治療計劃及運動處方。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "運動傷害（扭傷、拉傷、肌腱炎等）",
+          "肩頸痛、下背痛、膝蓋痛等急慢性疼痛",
+          "姿勢不良或動作受限等功能性問題",
+          "容易受傷或疼痛反覆發作"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程特色",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "客製化水藥／藥粉／藥錠",
+            "description": "從整體體質著手，協助提升組織修復能力、改善慢性發炎狀態，為身體恢復創造更好的條件。"
+          },
+          {
+            "title": "針灸、結構治療",
+            "description": "促進局部循環、恢復組織正常功能，改善疼痛與動作品質。"
+          },
+          {
+            "title": "運動處方與居家指導",
+            "description": "依據患者狀況提供簡單可執行的訓練建議，協助維持治療效果並降低再次受傷的風險。"
+          },
+          {
+            "title": "專科醫師主治",
+            "description": "董芯羽中醫師畢業於中國醫藥大學運動醫學系輔系，為台灣運動醫學醫學會會員，具備動作功能評估與傷害預防的完整訓練背景。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1中醫四診評估：了解體質與症狀全貌"
+          },
+          {
+            "title": "",
+            "description": "2功能性評估：姿勢評估、動作功能評估、關節活動度檢查、肌肉張力與穩定度分析、疼痛誘發動作測試"
+          },
+          {
+            "title": "",
+            "description": "3治療計畫說明：依評估結果規劃個人化治療與運動處方"
+          },
+          {
+            "title": "",
+            "description": "4治療施作：針灸、結構治療、中藥調理三管齊下"
+          },
+          {
+            "title": "",
+            "description": "5運動處方與居家指導：提供可執行的訓練建議，降低再受傷風險"
+          },
+          {
+            "title": "",
+            "description": "6追蹤調整：依恢復狀況調整治療與訓練強度"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "傷害預防，比受傷後治療更重要",
+        "classes": [],
+        "paragraphs": [
+          "許多疼痛與運動傷害其實並非突然發生，而是長時間累積的結果。當身體長期處於代償狀態時，即使沒有明顯外傷，也可能逐漸出現疼痛與功能下降：",
+          "透過定期評估、動作調整及適當訓練，不僅能降低受傷風險，也能提升身體使用效率與運動表現。疼痛往往只是身體發出的警訊，我們希望做到的不只是止痛，而是幫助患者恢復功能、找出疼痛反覆發作的原因，重新建立穩定且有效率的運作模式。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "久坐導致核心穩定不足",
+          "長期低頭造成肩頸負擔增加",
+          "跑步姿勢不良增加膝蓋壓力",
+          "突然增加運動量或訓練強度"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "運動傷害多久可以看好？需要治療幾次？",
+            "answer": "恢復時間因傷害類型、嚴重程度與生活習慣而異。輕微扭傷、拉傷通常數次治療即可明顯改善；慢性疼痛或長期姿勢代償問題則需要較長時間的評估與調整。醫師會依動作功能評估結果，規劃個人化的治療頻率與運動處方。"
+          },
+          {
+            "question": "沒有運動、平常也會痛，適合看運動醫學嗎？",
+            "answer": "適合。運動醫學處理的不只是運動員的傷害，久坐、久站、姿勢不良造成的肩頸痛、下背痛、膝蓋痛，同樣可以透過姿勢評估與動作功能檢查找出根本原因，這類「非運動族群」的疼痛問題其實更常見。"
+          },
+          {
+            "question": "治療會很痛嗎？跟一般針灸有什麼不同？",
+            "answer": "治療方式會依評估結果調整，可能包含針灸、結構治療與中藥調理，力道與強度會依患者耐受度施作。與一般針灸最大的不同在於治療前會先進行姿勢、動作功能與關節活動度等完整評估，找出疼痛背後的結構性原因，而非只是緩解局部症狀。"
+          },
+          {
+            "question": "森美中醫運動醫學由哪位醫師主治？",
+            "answer": "森美中醫診所的董芯羽中醫師畢業於中國醫藥大學中醫學系並輔修運動醫學系，同時是台灣運動醫學醫學會會員，專精運動傷害、動作功能評估、姿勢調整與傷害預防、關節活動度優化及肌能系貼紮，是森美中醫運動醫學相關療程的主治醫師。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupotomy",
+            "title": "超微針刀 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/fu-needling",
+            "title": "浮針療法 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約中醫運動醫學諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  },
+  {
+    "slug": "stroke-rehabilitation",
+    "url": "https://www.sunmay266.com/treatments/stroke-rehabilitation",
+    "meta": {
+      "title": "中風後遺症治療｜浮針・頭皮針・低能量雷射整合療法｜森美中醫診所・台北大安區",
+      "metas": {
+        "viewport": "width=device-width, initial-scale=1.0",
+        "description": "台北中風後遺症治療推薦：森美中醫診所結合浮針、頭皮針與低能量雷射（LLLT）整合療法，鬆解肢體痙攣、促進腦神經重塑、改善微循環，加速中風後肢體與語言功能恢復。",
+        "keywords": "中風後遺症,中風復健,浮針,頭皮針,低能量雷射,LLLT,肢體偏癱,語言障礙,台北中風治療,大安區中風復健",
+        "og:title": "中風後遺症治療｜森美中醫診所",
+        "og:description": "台北中風後遺症治療推薦：森美中醫診所結合浮針、頭皮針與低能量雷射（LLLT）整合療法，鬆解肢體痙攣、促進腦神經重塑、改善微循環，加速中風後肢體與語言功能恢復。",
+        "og:type": "website",
+        "og:url": "https://www.sunmay266.com/treatments/stroke-rehabilitation",
+        "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "og:site_name": "森美中醫診所",
+        "og:locale": "zh_TW",
+        "twitter:card": "summary",
+        "twitter:title": "中風後遺症治療｜森美中醫診所",
+        "twitter:description": "台北中風後遺症治療推薦：森美中醫診所結合浮針、頭皮針與低能量雷射（LLLT）整合療法，鬆解肢體痙攣、促進腦神經重塑、改善微循環，加速中風後肢體與語言功能恢復。",
+        "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+        "author": "森美中醫診所",
+        "geo.region": "TW-TPE",
+        "geo.placename": "台北市大安區"
+      },
+      "links": [
+        {
+          "rel": "canonical",
+          "href": "https://www.sunmay266.com/treatments/stroke-rehabilitation",
+          "hreflang": null
+        }
+      ],
+      "jsonlds": [
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "首頁",
+                  "item": "https://www.sunmay266.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "診療項目",
+                  "item": "https://www.sunmay266.com/#treatments"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "中風後遺症治療",
+                  "item": "https://www.sunmay266.com/treatments/stroke-rehabilitation"
+                }
+              ]
+            },
+            {
+              "@type": [
+                "WebPage",
+                "MedicalWebPage"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#webpage",
+              "url": "https://www.sunmay266.com/treatments/stroke-rehabilitation",
+              "name": "中風後遺症治療｜浮針・頭皮針・低能量雷射整合療法｜森美中醫診所・台北大安區",
+              "description": "台北中風後遺症治療推薦：森美中醫診所結合浮針、頭皮針與低能量雷射（LLLT）整合療法，鬆解肢體痙攣、促進腦神經重塑、改善微循環，加速中風後肢體與語言功能恢復。",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#breadcrumb"
+              },
+              "about": {
+                "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#service"
+              },
+              "inLanguage": "zh-TW",
+              "dateModified": "2026-09-02"
+            },
+            {
+              "@type": [
+                "MedicalTherapy",
+                "Service"
+              ],
+              "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#service",
+              "name": "中風後遺症治療",
+              "alternateName": "Post-Stroke Rehabilitation Therapy",
+              "url": "https://www.sunmay266.com/treatments/stroke-rehabilitation",
+              "description": "針對中風後遺症，結合浮針、頭皮針與低能量雷射（LLLT）的綜合療法，是中西醫整合醫學中結合中醫針灸與近代物理治療的創新方式，協助鬆解肢體痙攣、促進腦神經重塑、改善微循環。",
+              "provider": {
+                "@id": "https://www.sunmay266.com/#clinic"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "台北市"
+              },
+              "availableChannel": {
+                "@type": "ServiceChannel",
+                "serviceUrl": "https://line.me/R/ti/p/@068ohdvi",
+                "servicePhone": {
+                  "@type": "ContactPoint",
+                  "telephone": "+886-2-2701-0768"
+                }
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#faq",
+              "isPartOf": {
+                "@id": "https://www.sunmay266.com/treatments/stroke-rehabilitation#webpage"
+              },
+              "inLanguage": "zh-TW",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "這三種療法結合在一起，有什麼協同優勢？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "三者為「大腦—經絡—肌肉」的全方位搭配：頭皮針由上而下刺激大腦中樞重塑；浮針由下而上鬆解肢體痙攣與周邊患肌；低能量雷射提供細胞能量（ATP）並改善微循環，為神經與肌肉的修復提供養分。這種「中樞＋周邊＋微觀細胞」的綜合治療，能打破單一療法的瓶頸，加速復健進度。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "治療時會不會很痛？有哪些副作用？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "浮針只進針到皮下淺筋膜層（沒有神經末梢的層級），因此比傳統針灸痛感更低，且無深入內臟的風險，安全度高。頭皮針進針時會有輕微酸脹感，拔針後可能會有局部微血管瘀血，屬於正常現象。低能量雷射無創、無痛、無熱效應，過程相當舒適。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "中風後多久開始做這種綜合治療效果最好？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "黃金治療期為中風後 3 到 6 個月內。只要患者生命徵象穩定（血壓、心跳正常，無急性出血或感染），越早介入，神經修復與肢體功能恢復的效果越顯著。若已進入慢性期（超過半年），綜合治療仍有助於減輕肌張力過高、關節疼痛與改善生活品質。"
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "治療頻率與療程通常需要多久？",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "建議每週進行 1～2 次治療，通常以 10～12 次為一個基本療程。醫師會根據患者每次治療後的肌張力變化、語言與運動功能恢復狀況，動態調整針刺部位與雷射劑量。"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "breadcrumbs": [
+      {
+        "label": "首頁",
+        "href": "/"
+      },
+      {
+        "label": "診療項目",
+        "href": "/#treatments"
+      }
+    ],
+    "hero": {
+      "eyebrow": "POST-STROKE REHABILITATION",
+      "title": "中風後遺症治療",
+      "rawTitle": "🧠 中風後遺症治療",
+      "subtitle": "浮針、頭皮針與低能量雷射的整合療法，加速中樞神經修復與肢體功能恢復",
+      "metaNotes": []
+    },
+    "sections": [
+      {
+        "heading": "",
+        "classes": [
+          "intro"
+        ],
+        "paragraphs": [
+          "針對中風後遺症，結合浮針、頭皮針與低能量雷射（LLLT）的綜合療法，是目前中西醫整合醫學中結合中醫針灸與近代物理治療的創新方式。"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "適合誰",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [
+          "中風後肢體偏癱、肌張力過高（拳頭握緊、手肘屈曲、足內翻等）",
+          "語言表達或理解障礙、吞嚥困難",
+          "動作協調、注意力或記憶力等認知功能受影響",
+          "中風黃金期（3-6 個月內）或慢性期（超過半年）皆可評估介入"
+        ],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "三大療法的核心效果",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [
+          {
+            "title": "浮針 Fu's Subcutaneous Needling",
+            "description": "作用於皮下疏鬆結締組織，配合「掃散」操作與患者主動或被動的「再灌注動作」，能快速鬆解中風後常見的肢體僵硬與關節張力過高（如拳頭握緊、手肘屈曲、足內翻），並透過鬆解患肌恢復區域血流供氧，減緩肌肉萎縮與疼痛。"
+          },
+          {
+            "title": "頭皮針 Scalp Acupuncture",
+            "description": "針對大腦皮質在頭皮上的投影區域（如運動區、感覺區、語言區）進行針刺刺激，促進腦神經重塑、誘發腦部側枝循環建立，加速受損腦細胞的功能修復，對偏癱肢體控力、吞嚥困難及語言表達或理解障礙有高度針對性的調理作用。"
+          },
+          {
+            "title": "低能量雷射 LLLT",
+            "description": "利用特定波長的紅光雷射照射細胞，刺激細胞內粒線體產生 ATP（能量），並調節發炎反應，降低腦部與周邊組織的氧化壓力，提升腦部微循環。持續照射可輔助減輕肢體偏癱程度、改善動作協調，並對語言障礙、注意力或記憶力等認知功能帶來積極效果。"
+          }
+        ],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "療程流程",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [
+          {
+            "title": "",
+            "description": "1中醫四診與功能評估：了解肌張力、動作、語言及認知現況"
+          },
+          {
+            "title": "",
+            "description": "2治療計畫說明：規劃浮針、頭皮針與低能量雷射的搭配比例"
+          },
+          {
+            "title": "",
+            "description": "3浮針治療：鬆解肢體痙攣與患肌，恢復局部血流供氧"
+          },
+          {
+            "title": "",
+            "description": "4頭皮針治療：刺激運動、感覺、語言投影區，促進腦神經重塑"
+          },
+          {
+            "title": "",
+            "description": "5低能量雷射照射：提供細胞能量、改善微循環、降低發炎反應"
+          },
+          {
+            "title": "",
+            "description": "6追蹤調整：每週 1-2 次、10-12 次為一個基本療程，依恢復狀況動態調整"
+          }
+        ],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "治療黃金期與適用階段",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [
+          "黃金治療期：中風後 3 到 6 個月內，越早介入，神經修復與肢體功能恢復效果越顯著",
+          "慢性期（超過半年）：綜合治療仍有助於減輕肌張力過高、關節疼痛，改善生活品質",
+          "介入前提：患者生命徵象穩定（血壓、心跳正常），無急性出血或感染"
+        ],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "常見問題",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [
+          {
+            "question": "這三種療法結合在一起，有什麼協同優勢？",
+            "answer": "三者為「大腦—經絡—肌肉」的全方位搭配：頭皮針由上而下刺激大腦中樞重塑；浮針由下而上鬆解肢體痙攣與周邊患肌；低能量雷射提供細胞能量（ATP）並改善微循環，為神經與肌肉的修復提供養分。這種「中樞＋周邊＋微觀細胞」的綜合治療，能打破單一療法的瓶頸，加速復健進度。"
+          },
+          {
+            "question": "治療時會不會很痛？有哪些副作用？",
+            "answer": "浮針只進針到皮下淺筋膜層（沒有神經末梢的層級），因此比傳統針灸痛感更低，且無深入內臟的風險，安全度高。頭皮針進針時會有輕微酸脹感，拔針後可能會有局部微血管瘀血，屬於正常現象。低能量雷射無創、無痛、無熱效應，過程相當舒適。"
+          },
+          {
+            "question": "中風後多久開始做這種綜合治療效果最好？",
+            "answer": "黃金治療期為中風後 3 到 6 個月內。只要患者生命徵象穩定（血壓、心跳正常，無急性出血或感染），越早介入，神經修復與肢體功能恢復的效果越顯著。若已進入慢性期（超過半年），綜合治療仍有助於減輕肌張力過高、關節疼痛與改善生活品質。"
+          },
+          {
+            "question": "治療頻率與療程通常需要多久？",
+            "answer": "建議每週進行 1～2 次治療，通常以 10～12 次為一個基本療程。醫師會根據患者每次治療後的肌張力變化、語言與運動功能恢復狀況，動態調整針刺部位與雷射劑量。"
+          }
+        ],
+        "disclaimer": "※ 療程成效因個人體質與狀況而異，實際治療方式以醫師現場評估為準。本頁內容為衛教資訊，不能取代專業醫療診斷。",
+        "related": [],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "您可能也想了解",
+        "classes": [],
+        "paragraphs": [],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [
+          {
+            "href": "/treatments/fu-needling",
+            "title": "浮針療法 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/acupuncture",
+            "title": "針灸療程 →",
+            "description": ""
+          },
+          {
+            "href": "/treatments/sports-medicine",
+            "title": "中醫運動醫學 →",
+            "description": ""
+          }
+        ],
+        "cta": null,
+        "extraBlocks": []
+      },
+      {
+        "heading": "預約中風後遺症治療諮詢",
+        "classes": [
+          "cta"
+        ],
+        "paragraphs": [
+          "台北市大安區仁愛路四段 266 巷 15 弄 20 號（國泰醫院後方）"
+        ],
+        "figures": [],
+        "suitableItems": [],
+        "timingCards": [],
+        "features": [],
+        "processSteps": [],
+        "notes": [],
+        "faqs": [],
+        "disclaimer": "",
+        "related": [],
+        "cta": [
+          {
+            "label": "加入官方 LINE",
+            "href": "https://line.me/R/ti/p/@068ohdvi"
+          },
+          {
+            "label": "02-2701-0768",
+            "href": "tel:0227010768"
+          },
+          {
+            "label": "網路掛號",
+            "href": "https://gptcm.tw/GPNET/MainGo?CID=NATCM"
+          }
+        ],
+        "extraBlocks": []
+      }
+    ]
+  }
+]

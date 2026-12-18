@@ -1,0 +1,245 @@
+---
+import { SITE, TREATMENTS } from '../data/site';
+
+interface Props {
+  isHome?: boolean;
+  lang?: 'zh' | 'en';
+  headerStyle?: 'default' | 'overlay' | 'ruled';
+}
+
+const { isHome = false, lang = 'zh', headerStyle = 'default' } = Astro.props;
+const prefix = isHome ? '' : '/';
+---
+
+<header class={`site-header site-header--${headerStyle}`}>
+  <div class="container header-inner">
+    <a href={isHome ? '#top' : '/'} class="brand-logo" aria-label="森美中醫診所首頁">
+      <img
+        src={SITE.images.logoHeader}
+        alt="森美中醫診所 Sunmay TCM Clinic Logo"
+        width="180"
+        height="44"
+      />
+    </a>
+
+    {lang === 'zh' ? (
+      <nav class="nav-desktop" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href={`${prefix}#about`} class="nav-link">
+              關於森美
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,4 C28,1.8 68,5 99,2.4" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href={`${prefix}#schedule`} class="nav-link">
+              診療時間
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.5 C34,5.2 72,1.5 99,3.8" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href={`${prefix}#doctor`} class="nav-link" aria-haspopup="true">
+              醫師介紹 <span class="nav-caret" aria-hidden="true">▾</span>
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.8 C30,1.6 70,4.8 99,2.8" />
+              </svg>
+            </a>
+            <ul class="nav-dropdown" aria-label="醫師介紹選單">
+              <li><a href={`${prefix}#doctor-lee`}>李俊儀醫師</a></li>
+              <li><a href={`${prefix}#doctor-dong`}>董芯羽醫師</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href={`${prefix}#treatments`} class="nav-link" aria-haspopup="true">
+              診療項目 <span class="nav-caret" aria-hidden="true">▾</span>
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,4.2 C25,2 75,4.8 99,2.2" />
+              </svg>
+            </a>
+            <ul class="nav-dropdown nav-dropdown--columns" aria-label="診療項目選單">
+              {TREATMENTS.map((item) => (
+                <li><a href={item.href}>{item.name}</a></li>
+              ))}
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href={`${prefix}#faq`} class="nav-link">
+              常見問題
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.2 C35,5 68,1.8 99,3.6" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="/international-patients" class="nav-link">
+              English
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,4 C30,1.8 70,4.5 99,2.6" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <a
+          href={SITE.bookingUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta"
+        >
+          立即預約
+        </a>
+      </nav>
+    ) : (
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link">
+              中文首頁
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,4 C28,1.8 68,5 99,2.4" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#doctor" class="nav-link">
+              Doctor
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.5 C34,5.2 72,1.5 99,3.8" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#hours" class="nav-link">
+              Clinic Hours
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.8 C30,1.6 70,4.8 99,2.8" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#treatments" class="nav-link">
+              Treatments
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,4.2 C25,2 75,4.8 99,2.2" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#faq" class="nav-link">
+              FAQ
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.2 C35,5 68,1.8 99,3.6" />
+              </svg>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#location" class="nav-link">
+              Location
+              <svg class="nav-hand-line" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1,3.6 C28,1.8 72,4.4 99,2.5" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <a
+          href={SITE.lineUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-cta"
+        >
+          LINE
+        </a>
+      </nav>
+    )}
+
+    <div class="nav-mobile-actions">
+      <a
+        href={SITE.lineUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-line-btn"
+      >
+        {lang === 'zh' ? 'LINE掛號' : 'LINE'}
+      </a>
+      <button
+        type="button"
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label={lang === 'zh' ? '開啟選單' : 'Open menu'}
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-drawer" id="mobileDrawer" aria-label={lang === 'zh' ? '手機版選單' : 'Mobile menu'}>
+  {lang === 'zh' ? (
+    <>
+      <ul class="mobile-drawer-list">
+        <li><a href={`${prefix}#about`}>關於森美</a></li>
+        <li><a href={`${prefix}#schedule`}>診療時間</a></li>
+        <li><a href={`${prefix}#doctor`}>醫師介紹</a></li>
+        <li><a href={`${prefix}#doctor-lee`} class="is-sub">－ 李俊儀醫師</a></li>
+        <li><a href={`${prefix}#doctor-dong`} class="is-sub">－ 董芯羽醫師</a></li>
+        <li><a href={`${prefix}#treatments`}>診療項目</a></li>
+        {TREATMENTS.map((item) => (
+          <li><a href={item.href} class="is-sub">－ {item.name}</a></li>
+        ))}
+        <li><a href={`${prefix}#faq`}>常見問題</a></li>
+        <li><a href="/international-patients">English</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+          立即線上預約 →
+        </a>
+        <a href={SITE.phoneHref} class="btn-outline">
+          電話預約 {SITE.phoneDisplay}
+        </a>
+      </div>
+    </>
+  ) : (
+    <>
+      <ul class="mobile-drawer-list">
+        <li><a href="/">中文首頁</a></li>
+        <li><a href="#doctor">Doctor</a></li>
+        <li><a href="#hours">Clinic Hours</a></li>
+        <li><a href="#treatments">Treatments</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+      <div class="mobile-drawer-cta">
+        <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Message us on LINE →
+        </a>
+        <a href={`mailto:${SITE.email}`} class="btn-outline">
+          {SITE.email}
+        </a>
+      </div>
+    </>
+  )}
+</nav>
+
+<script>
+  const btn = document.getElementById('hamburgerBtn');
+  const drawer = document.getElementById('mobileDrawer');
+  if (btn && drawer) {
+    const toggle = (open?: boolean) => {
+      const next = typeof open === 'boolean' ? open : !drawer.classList.contains('is-open');
+      drawer.classList.toggle('is-open', next);
+      btn.setAttribute('aria-expanded', String(next));
+      document.body.style.overflow = next ? 'hidden' : '';
+    };
+    btn.addEventListener('click', () => toggle());
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => toggle(false));
+    });
+  }
+</script>

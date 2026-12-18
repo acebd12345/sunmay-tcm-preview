@@ -1,0 +1,469 @@
+/* ==========================================================================
+   ENGLISH / INTERNATIONAL PATIENTS PAGE
+   Strictly scoped under .theme-en
+   ========================================================================== */
+
+body.theme-en {
+  background-color: var(--bg-ivory);
+  color: var(--color-prose);
+}
+
+.theme-en .site-header--ruled {
+  background-color: rgba(250, 250, 247, 0.97);
+  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+  height: 76px;
+}
+
+.theme-en .nav-cta {
+  box-shadow: none;
+}
+
+/* ---------- HERO ---------- */
+.theme-en .en-hero {
+  background-color: var(--bg-ivory);
+  padding-top: clamp(2rem, 4.5vw, 3.75rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4.25rem);
+}
+
+.theme-en .en-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.theme-en .en-location-line {
+  font-size: 0.88rem;
+  color: var(--color-gold-text);
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+}
+
+.theme-en .en-title {
+  font-family: var(--font-en);
+  font-size: clamp(2.35rem, 4.2vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--color-forest);
+  margin-bottom: 1rem;
+}
+
+.theme-en .en-title span {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 0.48em;
+  letter-spacing: 0.08em;
+  color: var(--color-gold-text);
+  margin-top: 0.35rem;
+}
+
+.theme-en .en-lead {
+  font-size: 1.02rem;
+  line-height: 1.82;
+  color: var(--color-prose);
+  max-width: 36rem;
+  margin-bottom: 0.85rem;
+}
+
+.theme-en .en-sublead {
+  font-size: 0.95rem;
+  line-height: 1.85;
+  color: var(--color-body-deep);
+  max-width: 36rem;
+  margin-bottom: 1.6rem;
+}
+
+.theme-en .en-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.35rem;
+}
+
+.theme-en .en-tel-link {
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 0.98rem;
+  line-height: 1.25;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line-gold-strong);
+  padding-bottom: 2px;
+}
+
+.theme-en .en-email-link {
+  font-size: 0.92rem;
+  color: var(--color-green);
+  border-bottom: 1px solid var(--line-gold-strong);
+  padding-bottom: 2px;
+  white-space: nowrap;
+}
+
+.theme-en .en-hero-art img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-inline: auto;
+}
+
+/* ---------- BANDS ---------- */
+.theme-en .en-band {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+  background-color: var(--bg-ivory);
+}
+
+.theme-en .en-band--linen {
+  background-color: #f4f2ea;
+}
+
+.theme-en .en-band--sage {
+  background-color: #eef1e8;
+}
+
+.theme-en .en-h2 {
+  font-family: var(--font-en);
+  font-size: clamp(1.85rem, 3vw, 2.55rem);
+  font-weight: 400;
+  line-height: 1.22;
+  color: var(--color-forest);
+  margin-bottom: clamp(1.75rem, 3.2vw, 2.65rem);
+}
+
+/* ---------- WHY CHOOSE US ---------- */
+.theme-en .en-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.5rem) clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.theme-en .en-reason-item {
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(45, 82, 53, 0.2);
+}
+
+.theme-en .en-reason-item h3 {
+  font-family: var(--font-en);
+  font-size: 1.24rem;
+  font-weight: 500;
+  color: var(--color-forest);
+  margin-bottom: 0.45rem;
+}
+
+.theme-en .en-reason-item p {
+  font-size: 0.93rem;
+  line-height: 1.8;
+  color: var(--color-prose);
+}
+
+.theme-en .en-reasons-links {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+}
+
+.theme-en .en-text-link {
+  color: var(--color-green);
+  font-size: 0.94rem;
+  border-bottom: 1px solid var(--line-gold-strong);
+  padding-bottom: 2px;
+}
+
+/* ---------- MEET DR. TUNG & CLINIC HOURS TABLE ---------- */
+.theme-en .en-doc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.theme-en .en-doc-photo {
+  border-radius: 180px 180px 4px 4px;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.8;
+}
+
+.theme-en .en-doc-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.theme-en .en-doc-role {
+  font-size: 0.9rem;
+  color: var(--color-gold-text);
+  margin-top: -1.35rem;
+  margin-bottom: 1.25rem;
+}
+
+.theme-en .en-doc-prose {
+  display: grid;
+  gap: 0.9rem;
+  line-height: 1.85;
+  font-size: 0.96rem;
+  margin-bottom: 1.25rem;
+}
+
+.theme-en .en-creds {
+  margin-bottom: 1.75rem;
+  border-top: 1px solid rgba(45, 82, 53, 0.16);
+}
+
+.theme-en .en-creds summary {
+  padding-block: 0.7rem;
+  cursor: pointer;
+  color: var(--color-green);
+  font-size: 0.92rem;
+  list-style: none;
+}
+
+.theme-en .en-creds summary::-webkit-details-marker {
+  display: none;
+}
+
+.theme-en .en-creds ul {
+  list-style: none;
+  display: grid;
+  gap: 0.35rem;
+  padding-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--color-prose);
+}
+
+.theme-en .en-hours-block {
+  padding-top: 1.65rem;
+  border-top: 1px solid var(--color-forest);
+}
+
+.theme-en .en-hours-block h3 {
+  font-family: var(--font-en);
+  font-size: 1.35rem;
+  color: var(--color-forest);
+  margin-bottom: 0.85rem;
+}
+
+.theme-en .en-hours-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0.75rem;
+}
+
+.theme-en .en-hours-table th,
+.theme-en .en-hours-table td {
+  text-align: left;
+  padding: 0.6rem 0.75rem 0.6rem 0;
+  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+  font-size: 0.92rem;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.theme-en .en-hours-table th {
+  font-family: var(--font-en);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--color-forest);
+  width: 118px;
+}
+
+.theme-en .en-hours-note {
+  font-size: 0.85rem;
+  color: var(--color-body-deep);
+}
+
+/* ---------- TREATMENTS ---------- */
+.theme-en .en-tr-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  margin-bottom: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.theme-en .en-tr-intro img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.theme-en .en-tr-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 3.5vw, 3rem) clamp(1.5rem, 2.8vw, 2.5rem);
+}
+
+.theme-en .en-tr-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-en .en-tr-art {
+  width: 100%;
+  max-width: 210px;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 0.75rem;
+}
+
+.theme-en .en-tr-art img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.theme-en .en-tr-card h3 {
+  font-family: var(--font-en);
+  font-size: 1.28rem;
+  font-weight: 500;
+  color: var(--color-forest);
+  margin-bottom: 0.45rem;
+}
+
+.theme-en .en-tr-card p {
+  font-size: 0.91rem;
+  line-height: 1.8;
+  color: var(--color-prose);
+  margin-bottom: 0.75rem;
+}
+
+.theme-en .en-tr-card .en-text-link {
+  margin-top: auto;
+  align-self: flex-start;
+  font-size: 0.86rem;
+}
+
+/* ---------- INSURANCE & FAQ ---------- */
+.theme-en .en-policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+}
+
+.theme-en .en-policy-col h3 {
+  font-family: var(--font-en);
+  font-size: 1.3rem;
+  color: var(--color-forest);
+  margin-bottom: 0.6rem;
+}
+
+.theme-en .en-policy-col p {
+  font-size: 0.94rem;
+  line-height: 1.85;
+  color: var(--color-prose);
+}
+
+.theme-en .en-faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.theme-en .en-faq-sticky {
+  position: sticky;
+  top: 96px;
+}
+
+.theme-en .en-faq-item {
+  border-top: 1px solid var(--line-gold);
+}
+
+.theme-en .en-faq-item:last-child {
+  border-bottom: 1px solid var(--line-gold);
+}
+
+.theme-en .en-faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.15rem;
+  cursor: pointer;
+  font-family: var(--font-en);
+  font-size: 1.18rem;
+  color: var(--color-charcoal);
+  list-style: none;
+}
+
+.theme-en .en-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.theme-en .en-faq-ans {
+  padding-bottom: 1.15rem;
+  font-size: 0.94rem;
+  line-height: 1.85;
+  color: var(--color-prose);
+}
+
+/* ---------- LOCATION & VISIT ---------- */
+.theme-en .en-loc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 4.5vw, 3.75rem);
+  align-items: stretch;
+}
+
+.theme-en .en-loc-rows {
+  margin-bottom: 1.6rem;
+}
+
+.theme-en .en-loc-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-block: 0.85rem;
+  border-bottom: 1px solid rgba(45, 82, 53, 0.16);
+  font-size: 0.93rem;
+}
+
+.theme-en .en-loc-label {
+  font-family: var(--font-en);
+  font-size: 1.02rem;
+  color: var(--color-forest);
+}
+
+.theme-en .en-loc-map {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 1px solid rgba(45, 82, 53, 0.18);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.theme-en .en-loc-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 960px) {
+  .theme-en .en-hero-grid,
+  .theme-en .en-reasons-grid,
+  .theme-en .en-doc-grid,
+  .theme-en .en-tr-intro,
+  .theme-en .en-tr-grid,
+  .theme-en .en-policy-grid,
+  .theme-en .en-faq-grid,
+  .theme-en .en-loc-grid {
+    grid-template-columns: 1fr;
+  }
+  .theme-en .en-faq-sticky {
+    position: static;
+  }
+  .theme-en .en-loc-map {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 640px) {
+  .theme-en .en-tr-grid {
+    grid-template-columns: 1fr;
+  }
+  .theme-en .en-hours-table th {
+    width: 92px;
+  }
+}

@@ -1,0 +1,131 @@
+---
+import '../styles/tokens.css';
+import '../styles/global.css';
+import '../styles/editorial.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ConceptSwitcher from '../components/ConceptSwitcher.astro';
+import { SITE } from '../data/site';
+
+interface AlternateLink {
+  rel: string;
+  href: string | null;
+  hreflang?: string | null;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  keywords?: string;
+  canonical?: string;
+  lang?: 'zh-TW' | 'en';
+  ogTitle?: string;
+  ogDescription?: string;
+  ogUrl?: string;
+  ogLocale?: string;
+  alternates?: AlternateLink[];
+  jsonLds?: unknown[];
+  isHome?: boolean;
+  msvalidate?: string;
+  bodyClass?: string;
+  headerStyle?: 'default' | 'overlay' | 'ruled';
+  footerCtaVariant?: 'mortar' | 'hillside' | 'monograph' | 'none';
+  activeConcept?: 'hub' | 'a' | 'b' | 'c';
+  hideHeader?: boolean;
+}
+
+const {
+  title,
+  description,
+  keywords,
+  canonical = `${SITE.domain}/`,
+  lang = 'zh-TW',
+  ogTitle = title,
+  ogDescription = description,
+  ogUrl = canonical,
+  ogLocale = lang === 'en' ? 'en_US' : 'zh_TW',
+  alternates = [
+    { rel: 'alternate', href: `${SITE.domain}/`, hreflang: 'zh-TW' },
+    { rel: 'alternate', href: `${SITE.domain}/international-patients`, hreflang: 'en' },
+    { rel: 'alternate', href: `${SITE.domain}/`, hreflang: 'x-default' },
+  ],
+  jsonLds = [],
+  isHome = false,
+  msvalidate,
+  bodyClass = '',
+  headerStyle = 'default',
+  footerCtaVariant = 'mortar',
+  activeConcept,
+  hideHeader = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <meta name="author" content={SITE.englishName} />
+    <meta name="geo.region" content="TW-TPE" />
+    <meta name="geo.placename" content={lang === 'en' ? "Da'an District, Taipei" : '台北市大安區'} />
+    <meta name="ICBM" content="25.033, 121.545" />
+    {msvalidate && <meta name="msvalidate.01" content={msvalidate} />}
+
+    <link rel="icon" type="image/png" href={SITE.images.favicon} />
+    <link rel="apple-touch-icon" href={SITE.images.favicon} />
+    <link rel="canonical" href={canonical} />
+    {alternates.map((alt) => (
+      alt.href ? (
+        <link rel={alt.rel} href={alt.href} hreflang={alt.hreflang || undefined} />
+      ) : null
+    ))}
+
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={ogUrl} />
+    <meta property="og:image" content={SITE.images.ogImage} />
+    <meta property="og:site_name" content={SITE.englishName} />
+    <meta property="og:locale" content={ogLocale} />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={ogTitle} />
+    <meta name="twitter:description" content={ogDescription} />
+    <meta name="twitter:image" content={SITE.images.ogImage} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <slot name="head" />
+
+    {jsonLds.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body id="top" class={bodyClass}>
+    {!hideHeader && (
+      <Header
+        isHome={isHome}
+        lang={lang === 'en' ? 'en' : 'zh'}
+        headerStyle={headerStyle}
+      />
+    )}
+    <slot />
+    <Footer
+      isHome={isHome}
+      lang={lang === 'en' ? 'en' : 'zh'}
+      ctaVariant={footerCtaVariant}
+    />
+    {activeConcept && <ConceptSwitcher active={activeConcept} />}
+    <script>
+      import '../scripts/motion.ts';
+    </script>
+  </body>
+</html>

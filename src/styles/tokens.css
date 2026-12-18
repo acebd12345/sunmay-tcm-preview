@@ -1,0 +1,54 @@
+:root {
+  /* Core Brand Colors (Strictly Verified from sunmay266.com) */
+  --bg-ivory: #FAFAF7;
+  --bg-ivory-soft: #F4F2EA;
+  --bg-paper-wash: #F2EFE6;
+  --color-forest: #2D5235;
+  --color-green: #407248;
+  --color-gold: #ADA28D;
+  --color-gold-text: #8A7B61;
+  --color-nav: #4A4840;
+  --color-body: #7A7770;
+  --color-prose: #58554E;
+  --color-body-deep: #5B5851;
+  --color-charcoal: #1A1A18;
+
+  /* Illustration Accent Palette (Desaturated Earthy Balance) */
+  --accent-sage: #91A58A;
+  --accent-terracotta: #C97D5D;
+  --accent-apricot: #E5B49A;
+  --accent-dusty-blue: #78919B;
+  --accent-mustard: #C6A15D;
+
+  /* Hairlines & Organic Washes */
+  --line-gold: rgba(173, 162, 141, 0.34);
+  --line-gold-strong: rgba(173, 162, 141, 0.58);
+  --line-forest: rgba(45, 82, 53, 0.16);
+  --wash-apricot: rgba(229, 180, 154, 0.18);
+  --wash-sage: rgba(145, 165, 138, 0.14);
+
+  /* Typography */
+  --font-serif: 'Noto Serif TC', 'Cormorant Garamond', 'PingFang TC', 'Heiti TC', serif;
+  --font-sans: 'Noto Sans TC', 'PingFang TC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-en: 'Cormorant Garamond', Georgia, serif;
+
+  /* Type Scale (Elevated Editorial Hierarchy) */
+  --text-hero: clamp(3.15rem, 5.2vw, 5.1rem);
+  --text-h2: clamp(1.9rem, 2.75vw, 2.75rem);
+  --text-h3: clamp(1.2rem, 1.55vw, 1.48rem);
+  --text-subtitle: clamp(1.14rem, 1.5vw, 1.45rem);
+  --text-body: clamp(0.96rem, 1.02vw, 1.05rem);
+  --text-nav: 0.9375rem;
+  --text-eyebrow: 0.8125rem;
+
+  /* Layout & Spacing (Balanced Rhythm — Compact Mobile, Airy Desktop) */
+  --max-width: 1360px;
+  --gutter-x: clamp(20px, 7vw, 104px);
+  --section-py: clamp(56px, 6.8vw, 104px);
+  --header-h: 82px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 240ms;
+  --dur-med: 480ms;
+}

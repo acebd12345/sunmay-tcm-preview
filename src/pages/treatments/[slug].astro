@@ -1,0 +1,229 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import treatmentsData from '../../data/treatments.json';
+import { SITE, TREATMENTS } from '../../data/site';
+
+export function getStaticPaths() {
+  return treatmentsData.map((t) => ({
+    params: { slug: t.slug },
+    props: { treatment: t },
+  }));
+}
+
+const { treatment } = Astro.props;
+const summary = TREATMENTS.find((x) => x.slug === treatment.slug);
+const illustrationSrc =
+  summary?.illustration || `/images/illustrations/treatment-${treatment.slug}.webp`;
+
+const meta = treatment.meta;
+---
+
+<BaseLayout
+  title={meta.title}
+  description={meta.metas.description || ''}
+  keywords={meta.metas.keywords || ''}
+  canonical={`${SITE.domain}/treatments/${treatment.slug}`}
+  lang="zh-TW"
+  ogTitle={meta.metas['og:title'] || meta.title}
+  ogDescription={meta.metas['og:description'] || meta.metas.description}
+  ogUrl={meta.metas['og:url'] || `${SITE.domain}/treatments/${treatment.slug}`}
+  ogLocale="zh_TW"
+  alternates={meta.links}
+  jsonLds={meta.jsonlds}
+  isHome={false}
+>
+  <main id="main-content">
+    <div class="container breadcrumbs" aria-label="麵包屑導覽">
+      <a href="/">首頁</a>
+      <span aria-hidden="true"> › </span>
+      <a href="/#treatments">診療項目</a>
+      <span aria-hidden="true"> › </span>
+      <span>{treatment.hero.title}</span>
+    </div>
+
+    <header class="subpage-hero">
+      <div class="container subpage-hero-grid">
+        <div>
+          {treatment.hero.eyebrow && (
+            <span class="eyebrow">{treatment.hero.eyebrow}</span>
+          )}
+          <h1 class="subpage-title">{treatment.hero.title}</h1>
+          {treatment.hero.subtitle && (
+            <p class="subpage-subtitle">{treatment.hero.subtitle}</p>
+          )}
+          <div class="hero-actions">
+            <a
+              href={SITE.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              立即線上預約 →
+            </a>
+            <a
+              href={SITE.lineUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              LINE 諮詢 {SITE.lineHandle}
+            </a>
+          </div>
+        </div>
+
+        <div class="subpage-hero-art">
+          <img
+            src={illustrationSrc}
+            alt={`${treatment.hero.title} 手繪編輯插畫`}
+            class="art-blend"
+            width="960"
+            height="720"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      {treatment.sections.map((sec) => {
+        const isCta = sec.classes.includes('cta') || (sec.cta && sec.cta.length > 0);
+        if (isCta) {
+          return (
+            <section class="treatment-section" data-reveal>
+              <div class="cta-band">
+                {sec.heading && <h2>{sec.heading}</h2>}
+                {sec.paragraphs.map((p) => (
+                  <p class="treatment-prose">{p}</p>
+                ))}
+                <div class="cta-band-actions">
+                  {sec.cta?.map((btn, i) => (
+                    <a
+                      href={btn.href}
+                      target={btn.href.startsWith('http') ? '_blank' : undefined}
+                      rel={btn.href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                      class={i === 0 ? 'btn-primary' : 'btn-outline'}
+                    >
+                      {btn.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </section>
+          );
+        }
+
+        return (
+          <section class="treatment-section" data-reveal>
+            {sec.heading && <h2>{sec.heading}</h2>}
+
+            {sec.paragraphs.length > 0 && (
+              <div class="treatment-prose">
+                {sec.paragraphs.map((p) => (
+                  <p>{p}</p>
+                ))}
+              </div>
+            )}
+
+            {sec.figures.map((fig) => (
+              <figure class="treatment-figure">
+                <img src={fig.src} alt={fig.alt} loading="lazy" />
+                {fig.caption && <figcaption>{fig.caption}</figcaption>}
+              </figure>
+            ))}
+
+            {sec.suitableItems.length > 0 && (
+              <ul class="suitable-list">
+                {sec.suitableItems.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            )}
+
+            {sec.timingCards.length > 0 && (
+              <div class="comparison-grid">
+                {sec.timingCards.map((card) => (
+                  <div class="comparison-col">
+                    {card.title && <h3>{card.title}</h3>}
+                    {card.paragraphs.map((p) => (
+                      <p>{p}</p>
+                    ))}
+                    {card.items.length > 0 && (
+                      <ul>
+                        {card.items.map((it) => (
+                          <li>{it}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {sec.features.length > 0 && (
+              <div class="features-editorial">
+                {sec.features.map((f) => (
+                  <div class="feature-item">
+                    {f.title && <h3>{f.title}</h3>}
+                    <p>{f.description}</p>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {sec.processSteps.length > 0 && (
+              <ol class="process-editorial">
+                {sec.processSteps.map((step) => (
+                  <li>
+                    <div>
+                      {step.title && <strong>{step.title}</strong>}
+                      <span>{step.description}</span>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            )}
+
+            {sec.notes.length > 0 && (
+              <ul class="notes-list">
+                {sec.notes.map((n) => (
+                  <li>{n}</li>
+                ))}
+              </ul>
+            )}
+
+            {sec.faqs.length > 0 && (
+              <div class="faq-list">
+                {sec.faqs.map((fq) => (
+                  <details class="faq-item">
+                    <summary>
+                      <span>{fq.question}</span>
+                      <span class="faq-plus" aria-hidden="true"></span>
+                    </summary>
+                    <div class="faq-answer">
+                      <p>{fq.answer}</p>
+                    </div>
+                  </details>
+                ))}
+              </div>
+            )}
+
+            {sec.disclaimer && (
+              <p class="disclaimer-note">{sec.disclaimer}</p>
+            )}
+
+            {sec.related.length > 0 && (
+              <div class="related-editorial">
+                {sec.related.map((rel) => (
+                  <a href={rel.href} class="related-item">
+                    <h3>{rel.title}</h3>
+                    {rel.description && <p>{rel.description}</p>}
+                  </a>
+                ))}
+              </div>
+            )}
+          </section>
+        );
+      })}
+    </div>
+  </main>
+</BaseLayout>

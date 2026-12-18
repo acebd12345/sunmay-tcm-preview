@@ -1,0 +1,570 @@
+/* ==========================================================================
+   CONCEPT C — THE CONTEMPORARY MATERIA MEDICA（當代數據本草圖誌）
+   De-AI refactored via impeccable & humanizer-zh:
+   Zero eyebrow banners, zero grid cages, tonal ground shifts, plain clarity
+   ========================================================================== */
+
+body.theme-c {
+  background-color: var(--bg-ivory);
+  color: var(--color-prose);
+}
+
+.theme-c .site-header--ruled {
+  background-color: rgba(250, 250, 247, 0.97);
+  border-bottom: 1px solid rgba(45, 82, 53, 0.12);
+  height: 76px;
+}
+
+.theme-c .nav-cta {
+  box-shadow: none;
+}
+
+/* ---------- HERO ---------- */
+.theme-c .hero-c {
+  background-color: var(--bg-ivory);
+  padding-top: clamp(2rem, 4.5vw, 4rem);
+  padding-bottom: clamp(2.25rem, 4.5vw, 4rem);
+}
+
+.theme-c .hero-c-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.84fr) minmax(0, 1.16fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.theme-c .hero-c-coords {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+  letter-spacing: 0.12em;
+  color: var(--color-body-deep);
+  margin-bottom: 1rem;
+}
+
+.theme-c .hero-c-eyebrow-mobile {
+  display: none;
+  font-size: 0.84rem;
+  letter-spacing: 0.14em;
+  color: var(--color-body-deep);
+  margin-bottom: 0.55rem;
+}
+
+.theme-c .hero-c-pulse-svg {
+  width: 54px;
+  height: 16px;
+  color: var(--accent-dusty-blue);
+}
+
+.theme-c .hero-c-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--color-forest);
+  font-size: clamp(4rem, 7.2vw, 6.2rem);
+  letter-spacing: 0.12em;
+  line-height: 1.05;
+  margin-bottom: 1.15rem;
+}
+
+.theme-c .hero-c-motto {
+  font-family: var(--font-serif);
+  font-size: clamp(1.18rem, 1.75vw, 1.48rem);
+  letter-spacing: 0.08em;
+  color: var(--color-gold-text);
+  margin-bottom: 0.7rem;
+}
+
+.theme-c .hero-c-sub {
+  font-size: 0.96rem;
+  line-height: 1.85;
+  color: var(--color-prose);
+  max-width: 31rem;
+  margin-bottom: 1.65rem;
+}
+
+.theme-c .hero-c-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.4rem;
+}
+
+.theme-c .hero-c-tel {
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 1.02rem;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+}
+
+.theme-c .hero-c-line {
+  font-size: 0.88rem;
+  color: var(--color-green);
+  border-bottom: 1px solid var(--line-gold-strong);
+  padding-bottom: 2px;
+  white-space: nowrap;
+}
+
+.theme-c .hero-c-medallion {
+  width: 100%;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.theme-c .hero-c-medallion img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- CLEAN UNBOXED CLINIC INFO BAR ---------- */
+.theme-c .c-info-bar {
+  background-color: #f3f1e9;
+  padding-block: 1.25rem;
+}
+
+.theme-c .c-info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem 2rem;
+}
+
+.theme-c .c-info-label {
+  font-family: var(--font-serif);
+  font-size: 0.84rem;
+  color: var(--color-forest);
+  margin-bottom: 0.2rem;
+}
+
+.theme-c .c-info-text {
+  font-size: 0.88rem;
+  color: var(--color-prose);
+  line-height: 1.55;
+}
+
+.theme-c .c-info-action {
+  color: var(--color-green);
+  font-size: 0.84rem;
+  white-space: nowrap;
+  margin-left: 0.35rem;
+  border-bottom: 1px solid var(--line-gold-strong);
+}
+
+/* ---------- SECTION BANDS (Tonal Shifts instead of repetitive hairlines) ---------- */
+.theme-c .c-band {
+  padding-block: clamp(3.75rem, 6.5vw, 6rem);
+  background-color: var(--bg-ivory);
+}
+
+.theme-c .c-band--linen {
+  background-color: #f4f2ea;
+}
+
+.theme-c .c-band--sage {
+  background-color: #eef1e8;
+}
+
+.theme-c .c-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 2.75vw, 2.45rem);
+  font-weight: 400;
+  color: var(--color-forest);
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  margin-bottom: clamp(1.85rem, 3.5vw, 2.75rem);
+}
+
+/* ---------- ABOUT & DIAGNOSTICS ---------- */
+.theme-c .c-philo-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.theme-c .c-philo-quote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.24rem, 1.8vw, 1.52rem);
+  line-height: 1.8;
+  color: var(--color-forest);
+  margin-bottom: 1.15rem;
+}
+
+.theme-c .c-philo-prose {
+  display: grid;
+  gap: 0.9rem;
+  line-height: 1.92;
+  margin-bottom: 1.75rem;
+}
+
+.theme-c .c-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid rgba(45, 82, 53, 0.16);
+}
+
+.theme-c .c-metric-title {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  color: var(--color-forest);
+  margin-bottom: 0.25rem;
+}
+
+.theme-c .c-metric-sub {
+  font-size: 0.82rem;
+  color: var(--color-body-deep);
+}
+
+.theme-c .c-philo-plates {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.theme-c .c-philo-plates img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.theme-c .c-philo-plates figure:first-child img {
+  aspect-ratio: 4 / 3.2;
+}
+
+.theme-c .c-philo-plates figure:last-child img {
+  aspect-ratio: 3 / 4;
+}
+
+.theme-c .c-philo-plates figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--color-body-deep);
+}
+
+/* ---------- UNBOXED OPEN-PAPER BOTANICAL TREATMENTS ---------- */
+.theme-c .c-tr-open {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.75rem) clamp(1.25rem, 2.2vw, 2rem);
+}
+
+.theme-c .c-tr-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 240ms var(--ease-editorial);
+}
+
+.theme-c .c-tr-item:hover {
+  transform: translateY(-4px);
+}
+
+.theme-c .c-tr-art {
+  width: 100%;
+  max-width: 184px;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 0.65rem;
+}
+
+.theme-c .c-tr-art img {
+  width: 90%;
+  height: 90%;
+  margin: 5%;
+  object-fit: contain;
+}
+
+.theme-c .c-tr-name {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--color-forest);
+  margin-bottom: 0.3rem;
+}
+
+.theme-c .c-tr-desc {
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--color-body-deep);
+}
+
+/* ---------- PHYSICIANS (Calm Editorial Portraits, Zero Inner Box Frame) ---------- */
+.theme-c .c-doc-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(1.75rem, 4.5vw, 4rem);
+  padding-block: clamp(1.75rem, 3vw, 2.75rem);
+  align-items: start;
+}
+
+.theme-c .c-doc-row + .c-doc-row {
+  border-top: 1px solid rgba(45, 82, 53, 0.14);
+}
+
+.theme-c .c-doc-plate img {
+  width: 100%;
+  aspect-ratio: 4 / 4.8;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 3px;
+}
+
+.theme-c .c-doc-name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.1vw, 1.85rem);
+  font-weight: 400;
+  color: var(--color-forest);
+  margin-bottom: 0.25rem;
+}
+
+.theme-c .c-doc-sub {
+  font-size: 0.88rem;
+  color: var(--color-gold-text);
+  margin-bottom: 1rem;
+}
+
+.theme-c .c-doc-quote {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.75;
+  color: var(--color-charcoal);
+  margin-bottom: 1rem;
+}
+
+.theme-c .c-doc-summary {
+  font-size: 0.94rem;
+  line-height: 1.9;
+  color: var(--color-prose);
+  margin-bottom: 0.85rem;
+}
+
+.theme-c .c-doc-focus {
+  font-size: 0.86rem;
+  color: var(--color-body-deep);
+  margin-bottom: 1.15rem;
+}
+
+/* ---------- SCHEDULE ---------- */
+.theme-c .c-sched-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.theme-c .c-sched-table th,
+.theme-c .c-sched-table td {
+  padding: 1rem 0.65rem;
+  text-align: center;
+  border-bottom: 1px solid rgba(45, 82, 53, 0.14);
+}
+
+.theme-c .c-sched-table thead th {
+  border-top: 1px solid var(--color-forest);
+  font-family: var(--font-serif);
+  font-weight: 500;
+  color: var(--color-forest);
+}
+
+.theme-c .c-sched-table .col-time {
+  text-align: left;
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 0.96rem;
+  padding-left: 0;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+}
+
+/* ---------- ARCHITECTURAL SPACE VIEWER ---------- */
+.theme-c .c-plate-viewer {
+  display: grid;
+  gap: 1rem;
+}
+
+.theme-c .c-plate-main {
+  width: 100%;
+  aspect-ratio: 16 / 9.2;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.theme-c .c-plate-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.theme-c .c-plate-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.88rem;
+}
+
+.theme-c .c-plate-counter {
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 0.84rem;
+  letter-spacing: 0.14em;
+  color: var(--color-gold-text);
+  white-space: nowrap;
+}
+
+.theme-c .c-plate-thumbs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.theme-c .c-plate-thumb {
+  border: 2px solid transparent;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.58;
+  border-radius: 2px;
+  overflow: hidden;
+  transition: opacity 200ms ease, border-color 200ms ease;
+}
+
+.theme-c .c-plate-thumb.is-active,
+.theme-c .c-plate-thumb:hover {
+  opacity: 1;
+  border-color: var(--color-forest);
+}
+
+.theme-c .c-plate-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* ---------- TESTIMONIALS (Open Flow, Zero Grid Cage) ---------- */
+.theme-c .c-testi-open {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 2.75rem;
+}
+
+.theme-c .c-testi-item {
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(45, 82, 53, 0.18);
+}
+
+.theme-c .c-testi-item.is-extra {
+  display: none;
+}
+
+.theme-c .c-testi-open.is-expanded .c-testi-item.is-extra {
+  display: block;
+}
+
+/* ---------- FAQ (Clean Typography, Zero Artificial Numerals) ---------- */
+.theme-c .c-faq-list {
+  max-width: 54rem;
+}
+
+.theme-c .c-faq-row {
+  border-top: 1px solid rgba(45, 82, 53, 0.16);
+}
+
+.theme-c .c-faq-row:last-child {
+  border-bottom: 1px solid rgba(45, 82, 53, 0.16);
+}
+
+.theme-c .c-faq-row summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.15rem;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  color: var(--color-charcoal);
+  list-style: none;
+}
+
+.theme-c .c-faq-row summary::-webkit-details-marker {
+  display: none;
+}
+
+.theme-c .c-faq-ans {
+  padding: 0 0 1.2rem;
+  font-size: 0.93rem;
+  line-height: 1.9;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+  .theme-c .c-info-grid,
+  .theme-c .c-tr-open {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .theme-c .c-philo-spread {
+    grid-template-columns: 1fr;
+  }
+  .theme-c .c-testi-open {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .theme-c .hero-c {
+    padding-top: 1.65rem;
+    padding-bottom: 2rem;
+  }
+  .theme-c .hero-c-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .theme-c .hero-c-coords,
+  .theme-c .hero-c-br,
+  .theme-c .hero-c-sub,
+  .theme-c .hero-c-line {
+    display: none;
+  }
+  .theme-c .hero-c-eyebrow-mobile {
+    display: block;
+  }
+  .theme-c .hero-c-title {
+    font-size: clamp(2.45rem, 10vw, 3.1rem);
+    letter-spacing: 0.16em;
+    margin-bottom: 0.5rem;
+  }
+  .theme-c .hero-c-motto {
+    font-size: 1.05rem;
+    margin-bottom: 1.1rem;
+  }
+  .theme-c .hero-c-info-grid,
+  .theme-c .c-info-grid,
+  .theme-c .c-philo-plates,
+  .theme-c .c-metrics-row,
+  .theme-c .c-doc-row,
+  .theme-c .c-testi-open {
+    grid-template-columns: 1fr;
+  }
+  .theme-c .c-tr-open {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem 0.9rem;
+  }
+  .theme-c .c-sched-desktop {
+    display: none;
+  }
+  .theme-c .schedule-mobile {
+    display: block;
+  }
+  .theme-c #location .a-loc-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .theme-c #location .map-frame-wrap {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 16 / 10;
+  }
+}

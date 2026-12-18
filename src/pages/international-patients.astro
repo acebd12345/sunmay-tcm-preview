@@ -1,0 +1,357 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/international.css';
+import intlData from '../data/international.json';
+import { SITE } from '../data/site';
+
+const meta = intlData.meta;
+const chooseCards = intlData.sections[0]?.cards || [];
+const doctorCreds = intlData.sections[1]?.items || [];
+
+// Exact FAQ items from international-patients JSON-LD so there is zero Cloudflare email obfuscation
+const faqGraph = meta.jsonlds[0]?.['@graph']?.find((n: any) => n['@type'] === 'FAQPage');
+const faqs: { question: string; answer: string }[] = (faqGraph?.mainEntity || []).map((q: any) => ({
+  question: q.name,
+  answer: q.acceptedAnswer?.text || '',
+}));
+
+const popularTreatments = [
+  {
+    name: 'Facial Acupuncture 美顏針',
+    desc: 'Ultra-fine needles stimulate facial meridians and muscles to naturally lift contours, soften fine lines, and improve circulation — no injections, no downtime. Performed by Dr. Tung, a FACE-certified facial acupuncture physician.',
+    href: '/treatments/facial-acupuncture',
+    linkLabel: 'View treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-facial-acupuncture.webp',
+  },
+  {
+    name: 'TCM Weight Loss 中醫減重',
+    desc: "Weekly ACCUNIQ body composition tracking guides a fully personalized plan — herbal tablets, capsules, or decoctions paired with long-lasting embedding therapy — to correct the underlying imbalances behind weight gain and burn fat precisely, building a body that's naturally harder to regain weight.",
+    href: '/treatments/weight-loss',
+    linkLabel: 'View treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-weight-loss.webp',
+  },
+  {
+    name: 'Body Sculpting Embedding Therapy 體雕埋線・穴位埋線',
+    desc: 'Medical-grade absorbable threads are implanted at targeted acupoints to boost local circulation and metabolize fat in stubborn areas — abdomen, thighs, upper arms, and upper back. Our long-lasting multi-strand threads absorb over about 30 days (versus 7-10 days for traditional catgut), for a stronger sculpting effect.',
+    href: '/treatments/embedding',
+    linkLabel: 'View treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-embedding.webp',
+  },
+  {
+    name: "Fu's Subcutaneous Needling (FSN) 浮針療法",
+    desc: 'A low-pain, minimally invasive technique that releases superficial fascial tension — effective for stiff neck, plantar fasciitis, tennis elbow, and migraines. Fast-acting, usually 3-6 sessions, well suited to needle-shy patients.',
+    href: '/treatments/fu-needling',
+    linkLabel: 'View treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-fu-needling.webp',
+  },
+  {
+    name: 'Traditional Acupuncture 傳統針灸・舌診脈診',
+    desc: 'Every treatment starts with tongue and pulse diagnosis to assess your body’s underlying patterns, followed by precise needling based on traditional meridian theory and modern anatomical targeting. Effective for chronic pain, poor sleep, and stress-related tension. A needle-free laser acupuncture option is also available for those who prefer it.',
+    href: '/treatments/acupuncture',
+    linkLabel: 'View treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-acupuncture.webp',
+  },
+  {
+    name: 'Internal Medicine & Wellness Care 內科調理・婦科調理',
+    desc: 'Personalized herbal medicine and acupuncture to address whole-body imbalances — including insomnia, eczema, fatigue, recurring colds, excess internal heat ("heatiness"), and menstrual/gynecological regulation.',
+    href: '/treatments/gynecology',
+    linkLabel: 'View gynecology treatment details (Chinese) →',
+    art: '/images/illustrations/treatment-gynecology.webp',
+  },
+];
+
+const enMapUrl = `${SITE.mapsEmbedUrl}&hl=en`;
+---
+
+<BaseLayout
+  title={meta.title}
+  description={meta.metas.description || ''}
+  keywords={meta.metas.keywords || ''}
+  canonical={`${SITE.domain}/international-patients`}
+  lang="en"
+  ogTitle={meta.metas['og:title'] || meta.title}
+  ogDescription={meta.metas['og:description'] || meta.metas.description}
+  ogUrl={meta.metas['og:url'] || `${SITE.domain}/international-patients`}
+  ogLocale="en_US"
+  alternates={meta.links}
+  jsonLds={meta.jsonlds}
+  isHome={false}
+  bodyClass="theme-en"
+  headerStyle="ruled"
+  footerCtaVariant="none"
+>
+  <main id="main-content">
+    <!-- I. HERO -->
+    <section class="en-hero">
+      <div class="container en-hero-grid">
+        <div>
+          <p class="en-location-line">Da'an District, Taipei · Near Xinyi Anhe MRT</p>
+          <h1 class="en-title">
+            Welcome to Sunmay TCM Clinic
+            <span>森美中醫診所 · International Patients</span>
+          </h1>
+          <p class="en-lead">
+            Sunmay offers acupuncture in Taipei along with English-friendly Traditional Chinese Medicine care right behind Cathay General Hospital.
+          </p>
+          <p class="en-sublead">
+            Whether you're visiting Taipei for a short trip or living and working here as an expat, our services cover acupuncture, pain management, facial acupuncture, and wellness care. We gladly plan care around your travel dates or routine.
+          </p>
+          <div class="en-hero-actions">
+            <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Message us on LINE →
+            </a>
+            <a href="tel:+886227010768" class="en-tel-link">{SITE.phoneIntl}</a>
+            <a href={`mailto:${SITE.email}`} class="en-email-link">{SITE.email}</a>
+          </div>
+        </div>
+
+        <div class="en-hero-art">
+          <img
+            src="/images/illustrations/hero-mobile.webp"
+            alt="Hand-drawn editorial illustration of TCM pulse diagnosis at Sunmay Clinic"
+            width="744"
+            height="560"
+            loading="eager"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- II. WHY INTERNATIONAL PATIENTS CHOOSE US -->
+    <section class="en-band en-band--linen">
+      <div class="container">
+        <h2 class="en-h2">Why International Patients Choose Us</h2>
+
+        <div class="en-reasons-grid">
+          {chooseCards.map((c) => (
+            <div class="en-reason-item">
+              <h3>{c.title}</h3>
+              {c.paragraphs.map((p) => (
+                <p>{p}</p>
+              ))}
+            </div>
+          ))}
+        </div>
+
+        <div class="en-reasons-links">
+          <a href="https://en.outbody.life/" target="_blank" rel="noopener noreferrer" class="en-text-link">
+            Learn more about OutBody 3D Posture Scan →
+          </a>
+          <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" class="en-text-link">
+            Confirm availability for your travel dates on LINE →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- III. MEET DR. TUNG & CLINIC HOURS -->
+    <section id="doctor" class="en-band">
+      <div class="container en-doc-grid">
+        <div class="en-doc-photo">
+          <img
+            src="/images/official/img_dong_01.jpg"
+            alt="Dr. Tung, English-speaking TCM physician at Sunmay TCM Clinic"
+            width="600"
+            height="900"
+            loading="lazy"
+          />
+        </div>
+
+        <div>
+          <h2 class="en-h2">Meet Dr. Tung (董芯羽醫師)</h2>
+          <p class="en-doc-role">English-Speaking Attending TCM Physician</p>
+
+          <div class="en-doc-prose">
+            <p>
+              Dr. Tung graduated from the Department of Chinese Medicine at China Medical University, with a minor in Sports Medicine. Her practice focuses on internal medicine, women's and pediatric health, musculoskeletal pain, and sports medicine.
+            </p>
+            <p>
+              Rather than treating symptoms alone, Dr. Tung takes a whole-person approach, looking at factors such as lifestyle, posture, movement patterns, and physical function to better understand what may be contributing to a patient's condition.
+            </p>
+            <p>
+              In women's and pediatric care, she focuses on menstrual irregularities, PMS, fertility concerns, and pediatric growth. For musculoskeletal and pain conditions, she treats myofascial pain, degenerative joint problems, and facial palsy, incorporating posture and range-of-motion assessment.
+            </p>
+            <p>
+              Dr. Tung also provides aesthetic acupuncture treatments, including facial acupuncture and micro-needling, as well as thread-embedding acupuncture for weight management and body contouring.
+            </p>
+          </div>
+
+          <details class="en-creds">
+            <summary>Academic Background & Medical Associations ▾</summary>
+            <ul>
+              {doctorCreds.map((c) => (
+                <li>{c}</li>
+              ))}
+            </ul>
+          </details>
+
+          <div id="hours" class="en-hours-block">
+            <h3>Dr. Tung's Clinic Hours (Taipei Time)</h3>
+            <table class="en-hours-table">
+              <tbody>
+                <tr>
+                  <th>Tuesday</th>
+                  <td>14:00 – 17:30 &amp; 18:00 – 21:00</td>
+                </tr>
+                <tr>
+                  <th>Wednesday</th>
+                  <td>10:00 – 13:30 &amp; 14:00 – 17:30</td>
+                </tr>
+                <tr>
+                  <th>Thursday</th>
+                  <td>10:00 – 13:30</td>
+                </tr>
+                <tr>
+                  <th>Saturday</th>
+                  <td>13:30 – 17:00</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="en-hours-note">
+              Check-in closes 15 minutes before each session ends. Hours may be adjusted — please confirm via LINE before planning your visit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IV. TREATMENTS POPULAR WITH INTERNATIONAL VISITORS -->
+    <section id="treatments" class="en-band en-band--linen">
+      <div class="container">
+        <div class="en-tr-intro">
+          <div>
+            <h2 class="en-h2" style="margin-bottom: 1rem;">
+              Treatments Popular with International Visitors
+            </h2>
+            <p style="line-height: 1.85; color: var(--color-prose); max-width: 34rem;">
+              From acute myofascial relief in 1–3 sessions to facial acupuncture and multi-week herbal care tailored around your stay in Taipei.
+            </p>
+          </div>
+          <img
+            src="/images/official/img_jpeg_17.jpg"
+            alt="Sunmay TCM Clinic circular wooden seating and indoor tree in Taipei"
+            width="1000"
+            height="750"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="en-tr-grid">
+          {popularTreatments.map((t) => (
+            <article class="en-tr-card">
+              <a href={t.href} class="en-tr-art">
+                <img src={t.art} alt={t.name} width="360" height="360" loading="lazy" />
+              </a>
+              <h3><a href={t.href}>{t.name}</a></h3>
+              <p>{t.desc}</p>
+              <a href={t.href} class="en-text-link">{t.linkLabel}</a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- V. INSURANCE, RECEIPTS & PAYMENT -->
+    <section class="en-band en-band--sage">
+      <div class="container en-policy-grid">
+        <div class="en-policy-col">
+          <h3>Insurance & Receipts</h3>
+          <p>
+            For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — please confirm your insurer's documentation requirements with us before your visit.
+          </p>
+        </div>
+        <div class="en-policy-col">
+          <h3>Payment & Herbal Travel Supply</h3>
+          <p>
+            We accept <strong>cash (NTD) only</strong> for self-pay treatments (no credit cards or bank transfers). Depending on your condition, Dr. Tung can prescribe herbal formulas from one week up to three months, with supporting documentation for airport/customs upon request.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VI. FAQ -->
+    <section id="faq" class="en-band">
+      <div class="container en-faq-grid">
+        <div class="en-faq-sticky">
+          <h2 class="en-h2">Frequently Asked Questions</h2>
+          <p style="font-size: 0.88rem; line-height: 1.8; color: var(--color-body-deep);">
+            ※ Treatment outcomes vary by individual condition. This page is for general information and does not replace professional medical diagnosis.
+          </p>
+        </div>
+
+        <div>
+          {faqs.map((fq, idx) => (
+            <details class="en-faq-item" open={idx === 0}>
+              <summary>
+                <span>{fq.question}</span>
+                <span style="color: var(--color-forest); font-size: 1.2rem;">+</span>
+              </summary>
+              <div class="en-faq-ans">
+                <p>{fq.answer}</p>
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- VII. PLAN YOUR VISIT & LOCATION -->
+    <section id="location" class="en-band en-band--linen">
+      <div class="container en-loc-grid">
+        <div>
+          <h2 class="en-h2">Plan Your Visit</h2>
+
+          <div class="en-loc-rows">
+            <div class="en-loc-row">
+              <span class="en-loc-label">Address</span>
+              <span>
+                <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
+                  {SITE.addressEn}<br />
+                  <small style="color: var(--color-body-deep);">Behind Cathay General Hospital · Near Xinyi Anhe MRT</small>
+                </a>
+              </span>
+            </div>
+            <div class="en-loc-row">
+              <span class="en-loc-label">LINE</span>
+              <span>
+                <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" style="color: var(--color-green);">
+                  {SITE.lineHandle} <span style="white-space: nowrap;">(Message to book ↗)</span>
+                </a>
+              </span>
+            </div>
+            <div class="en-loc-row">
+              <span class="en-loc-label">Phone</span>
+              <span style="font-variant-numeric: lining-nums tabular-nums;">
+                <a href="tel:+886227010768">{SITE.phoneIntl}</a>
+              </span>
+            </div>
+            <div class="en-loc-row">
+              <span class="en-loc-label">Email</span>
+              <span>
+                <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+              </span>
+            </div>
+          </div>
+
+          <div class="en-hero-actions">
+            <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+              Message us on LINE →
+            </a>
+            <a href={`mailto:${SITE.email}`} class="btn-outline">
+              Email Clinic
+            </a>
+          </div>
+        </div>
+
+        <div class="en-loc-map">
+          <iframe
+            src={enMapUrl}
+            title="Sunmay TCM Clinic Google Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>

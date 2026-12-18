@@ -1,0 +1,639 @@
+/* ==========================================================================
+   CONCEPT B — THE LIVING HERBAL LANDSCAPE（草本山景・故事長卷）
+   De-AI refactored via impeccable & humanizer-zh
+   ========================================================================== */
+
+body.theme-b {
+  background-color: var(--bg-ivory);
+  color: var(--color-prose);
+}
+
+.theme-b .site-header--default {
+  background-color: rgba(250, 250, 247, 0.96);
+  border-bottom: 1px solid rgba(173, 162, 141, 0.2);
+  height: 74px;
+}
+
+.theme-b .nav-cta {
+  box-shadow: none;
+}
+
+/* ---------- HERO ---------- */
+.theme-b .hero-b {
+  position: relative;
+  background-color: var(--bg-ivory);
+  overflow: hidden;
+}
+
+.theme-b .hero-b-canvas {
+  position: relative;
+  width: 100%;
+  max-width: 1680px;
+  margin-inline: auto;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100svh - 74px);
+  min-height: 550px;
+}
+
+.theme-b .hero-b-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.theme-b .hero-b-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+.theme-b .hero-b-bg--mobile {
+  display: none;
+}
+
+.theme-b .hero-b-overlay {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: clamp(2.8rem, 6.2vw, 5.2rem);
+  padding-inline: 1.5rem;
+  text-align: center;
+}
+
+.theme-b .hero-b-eyebrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.2em;
+  color: var(--color-body-deep);
+  margin-bottom: 0.45rem;
+}
+
+.theme-b .hero-b-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.75rem, 4.9vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  padding-left: 0.2em;
+  line-height: 1.12;
+  color: var(--color-forest);
+  margin-bottom: 0.5rem;
+}
+
+.theme-b .hero-b-motto {
+  font-family: var(--font-serif);
+  font-size: clamp(1.04rem, 1.45vw, 1.32rem);
+  letter-spacing: 0.1em;
+  color: var(--color-gold-text);
+  margin-bottom: 1.15rem;
+}
+
+.theme-b .hero-b-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.theme-b .hero-b-tel {
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 1.02rem;
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  color: var(--color-nav);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line-gold-strong);
+  padding-bottom: 3px;
+}
+
+.theme-b .hero-b-actions .btn-primary {
+  border-radius: 999px;
+  padding-inline: 1.9rem;
+}
+
+.theme-b .hero-b-scroll {
+  margin-top: auto;
+  margin-bottom: 1.15rem;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  color: var(--color-forest);
+  text-shadow: 0 1px 8px rgba(250, 250, 247, 0.94);
+  transition: transform 200ms ease;
+}
+
+.theme-b .hero-b-scroll:hover {
+  transform: translateY(3px);
+}
+
+/* ---------- CONTOUR WAVES & SURFACES ---------- */
+.theme-b .b-wave {
+  display: block;
+  width: 100%;
+  height: clamp(28px, 3.8vw, 54px);
+}
+
+.theme-b .b-band-sage {
+  background-color: #f1f3eb;
+  padding-block: clamp(2.75rem, 5vw, 4.5rem);
+}
+
+.theme-b .b-band-oat {
+  background-color: #f4f1e8;
+  padding-block: clamp(3.25rem, 5.5vw, 5rem);
+}
+
+.theme-b .b-band-ivory {
+  background-color: var(--bg-ivory);
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.theme-b .b-h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.55vw, 2.35rem);
+  font-weight: 400;
+  color: var(--color-forest);
+  letter-spacing: 0.08em;
+  line-height: 1.32;
+}
+
+/* ---------- ABOUT & CARE PROCESS ---------- */
+.theme-b .b-about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.5rem);
+}
+
+.theme-b .b-about-prose {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 1.15rem;
+  line-height: 1.9;
+  color: var(--color-prose);
+}
+
+.theme-b .b-about-photos {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 1rem;
+  align-items: end;
+}
+
+.theme-b .b-about-photos img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.theme-b .b-about-photos img:first-child {
+  aspect-ratio: 4 / 4.6;
+}
+
+.theme-b .b-about-photos img:last-child {
+  aspect-ratio: 3 / 4;
+}
+
+.theme-b .b-journey-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.5vw, 2rem);
+  padding-top: 1.85rem;
+  border-top: 1px solid rgba(45, 82, 53, 0.16);
+}
+
+.theme-b .b-step-title {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--color-forest);
+  margin-bottom: 0.35rem;
+}
+
+.theme-b .b-step-desc {
+  font-size: 0.88rem;
+  line-height: 1.78;
+  color: var(--color-body-deep);
+}
+
+/* ---------- SCHEDULE ---------- */
+.theme-b .b-sched-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.theme-b .b-sched-surface {
+  background-color: #f4f1e8;
+  padding: clamp(1.25rem, 2.8vw, 2rem);
+  border-radius: 3px;
+}
+
+.theme-b .b-sched-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.theme-b .b-sched-table th,
+.theme-b .b-sched-table td {
+  padding: 0.88rem 0.5rem;
+  text-align: center;
+  border-bottom: 1px solid var(--line-gold);
+}
+
+.theme-b .b-sched-table thead th {
+  font-family: var(--font-serif);
+  color: var(--color-forest);
+  font-weight: 500;
+  border-top: 1px solid var(--color-forest);
+}
+
+.theme-b .b-sched-table .col-time {
+  text-align: left;
+  font-family: var(--font-sans);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-size: 0.95rem;
+  color: var(--color-charcoal);
+  padding-left: 0;
+  white-space: nowrap;
+}
+
+/* ---------- TREATMENTS ---------- */
+.theme-b .b-chapters {
+  display: grid;
+  gap: clamp(2.5rem, 4.5vw, 3.75rem);
+  margin-top: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.theme-b .b-chapter-head {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--color-forest);
+  margin-bottom: 1.5rem;
+}
+
+.theme-b .b-chapter-title {
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  color: var(--color-forest);
+  letter-spacing: 0.08em;
+}
+
+.theme-b .b-chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem 1.75rem;
+}
+
+.theme-b .b-chapter-grid[data-cols="5"] {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.theme-b .b-chapter-grid[data-cols="4"] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.theme-b .b-chapter-grid[data-cols="3"] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 72rem;
+}
+
+.theme-b .b-tr-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 240ms var(--ease-editorial);
+}
+
+.theme-b .b-tr-item:hover {
+  transform: translateY(-3px);
+}
+
+.theme-b .b-tr-art {
+  width: 100%;
+  max-width: 170px;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 0.55rem;
+}
+
+.theme-b .b-tr-art img {
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+}
+
+.theme-b .b-tr-name {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  color: var(--color-forest);
+  margin-bottom: 0.25rem;
+}
+
+.theme-b .b-tr-desc {
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--color-body-deep);
+}
+
+/* ---------- PHYSICIANS ---------- */
+.theme-b .b-doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 4.5vw, 4rem);
+  margin-top: clamp(1.75rem, 3vw, 2.5rem);
+}
+
+.theme-b .b-doc-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.theme-b .b-doc-portrait {
+  aspect-ratio: 4 / 4.4;
+  border-radius: 180px 180px 4px 4px;
+  overflow: hidden;
+  margin-bottom: 1.25rem;
+}
+
+.theme-b .b-doc-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.theme-b .b-doc-name {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  color: var(--color-forest);
+  margin-bottom: 0.2rem;
+}
+
+.theme-b .b-doc-sub {
+  font-size: 0.86rem;
+  color: var(--color-gold-text);
+  margin-bottom: 0.85rem;
+}
+
+.theme-b .b-doc-quote {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: var(--color-charcoal);
+  margin-bottom: 0.75rem;
+}
+
+.theme-b .b-doc-focus {
+  font-size: 0.86rem;
+  color: var(--color-body-deep);
+  margin-bottom: 0.9rem;
+}
+
+/* ---------- ENVIRONMENT FILMSTRIP ---------- */
+.theme-b .b-env-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.65rem;
+}
+
+.theme-b .b-filmstrip {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.75rem;
+  scrollbar-width: thin;
+}
+
+.theme-b .b-film-slide {
+  flex: 0 0 min(78vw, 540px);
+  scroll-snap-align: start;
+}
+
+.theme-b .b-film-slide img {
+  width: 100%;
+  aspect-ratio: 16 / 10.5;
+  object-fit: cover;
+  border-radius: 3px;
+  margin-bottom: 0.55rem;
+}
+
+.theme-b .b-film-caption {
+  font-size: 0.88rem;
+  color: var(--color-prose);
+}
+
+/* ---------- TESTIMONIALS ---------- */
+.theme-b .b-testi-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.theme-b .b-topic-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.theme-b .b-chip {
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--line-gold-strong);
+  background: transparent;
+  color: var(--color-nav);
+  font-size: 0.82rem;
+  border-radius: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.theme-b .b-chip.is-active {
+  background-color: var(--color-forest);
+  border-color: var(--color-forest);
+  color: #fafaf7;
+}
+
+.theme-b .b-testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.theme-b .b-testi-card {
+  border-top: 1px solid var(--line-gold-strong);
+  padding-top: 1.1rem;
+}
+
+.theme-b .b-testi-card[hidden] {
+  display: none;
+}
+
+.theme-b .b-testi-quote {
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--color-prose);
+  margin-bottom: 0.65rem;
+}
+
+.theme-b .b-testi-meta {
+  font-size: 0.82rem;
+  color: var(--color-gold-text);
+}
+
+/* ---------- FAQ ---------- */
+.theme-b .b-faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: start;
+}
+
+.theme-b .b-faq-sticky {
+  position: sticky;
+  top: 96px;
+}
+
+.theme-b .b-faq-help {
+  margin-top: 1.15rem;
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--color-body-deep);
+}
+
+.theme-b .b-faq-help a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--color-green);
+  border-bottom: 1px solid var(--line-gold-strong);
+}
+
+.theme-b .b-faq-item {
+  border-top: 1px solid var(--line-gold);
+}
+
+.theme-b .b-faq-item:last-child {
+  border-bottom: 1px solid var(--line-gold);
+}
+
+.theme-b .b-faq-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.1rem;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  color: var(--color-charcoal);
+  list-style: none;
+}
+
+.theme-b .b-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.theme-b .b-faq-answer {
+  padding-bottom: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.88;
+}
+
+/* ---------- LOCATION ---------- */
+.theme-b .b-loc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: stretch;
+}
+
+.theme-b .map-frame-wrap {
+  height: 100%;
+  min-height: 380px;
+}
+
+@media (max-width: 960px) {
+  .theme-b .map-frame-wrap {
+    height: auto;
+    min-height: 0;
+  }
+  .theme-b .b-about-grid,
+  .theme-b .b-sched-layout,
+  .theme-b .b-doc-grid,
+  .theme-b .b-faq-grid,
+  .theme-b .b-loc-grid {
+    grid-template-columns: 1fr;
+  }
+  .theme-b .b-faq-sticky {
+    position: static;
+  }
+  .theme-b .b-testi-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .theme-b .b-chapter-grid[data-cols="5"],
+  .theme-b .b-chapter-grid[data-cols="4"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .theme-b .hero-b-canvas {
+    aspect-ratio: 9 / 16;
+    max-height: none;
+    min-height: 0;
+  }
+  .theme-b .hero-b-bg--desktop {
+    display: none;
+  }
+  .theme-b .hero-b-bg--mobile {
+    display: block;
+  }
+  .theme-b .hero-b-bg img {
+    object-position: center bottom;
+  }
+  .theme-b .hero-b-overlay {
+    padding-top: 13%;
+    padding-inline: 1.25rem;
+  }
+  .theme-b .hero-b-title {
+    font-size: clamp(2.15rem, 8.8vw, 2.75rem);
+    letter-spacing: 0.16em;
+    padding-left: 0.16em;
+    margin-bottom: 0.35rem;
+  }
+  .theme-b .hero-b-motto {
+    font-size: 0.98rem;
+    margin-bottom: 0.9rem;
+  }
+  .theme-b .hero-b-scroll {
+    margin-bottom: 0.7rem;
+  }
+  .theme-b .b-journey-steps,
+  .theme-b .b-testi-grid {
+    grid-template-columns: 1fr;
+  }
+  .theme-b .b-chapter-grid,
+  .theme-b .b-chapter-grid[data-cols="5"],
+  .theme-b .b-chapter-grid[data-cols="4"],
+  .theme-b .b-chapter-grid[data-cols="3"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.15rem 0.75rem;
+  }
+  .theme-b .b-sched-desktop {
+    display: none;
+  }
+  .theme-b .schedule-mobile {
+    display: block;
+  }
+}

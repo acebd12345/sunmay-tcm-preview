@@ -1,0 +1,295 @@
+{
+  "slug": "international-patients",
+  "url": "https://www.sunmay266.com/international-patients",
+  "meta": {
+    "title": "Acupuncture in Taipei | Sunmay TCM Clinic | International Patients Welcome",
+    "metas": {
+      "viewport": "width=device-width, initial-scale=1.0",
+      "description": "Looking for acupuncture in Taipei? Sunmay is an English-friendly TCM clinic in Taipei's Da'an District offering traditional acupuncture with tongue and pulse diagnosis, English consultations with Dr. Tung, medical receipts for overseas insurance claims, and treatments including facial acupuncture, acupotomy, and wellness care.",
+      "keywords": "acupuncture in Taipei,Taipei acupuncture,acupuncture Taipei,TCM clinic Taipei for foreigners,acupuncture Taipei English speaking doctor,Taipei traditional Chinese medicine insurance receipt,medical tourism Taiwan TCM,Taipei acupotomy,facial acupuncture Taipei,international patients Taipei clinic",
+      "og:title": "Acupuncture in Taipei | Sunmay TCM Clinic",
+      "og:description": "English-friendly TCM clinic offering acupuncture in Taipei, with tongue and pulse diagnosis, English consultations with Dr. Tung, insurance documentation support, and treatments including facial acupuncture and acupotomy.",
+      "og:type": "website",
+      "og:url": "https://www.sunmay266.com/international-patients",
+      "og:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+      "og:site_name": "Sunmay TCM Clinic",
+      "og:locale": "en_US",
+      "twitter:card": "summary",
+      "twitter:title": "Acupuncture in Taipei | Sunmay TCM Clinic",
+      "twitter:description": "English-friendly TCM clinic offering acupuncture in Taipei, with tongue and pulse diagnosis, English consultations with Dr. Tung, insurance documentation support, and treatments including facial acupuncture and acupotomy.",
+      "twitter:image": "https://www.sunmay266.com/images/Logo_1080x1080.png",
+      "author": "Sunmay TCM Clinic",
+      "geo.region": "TW-TPE",
+      "geo.placename": "Da'an District, Taipei"
+    },
+    "links": [
+      {
+        "rel": "canonical",
+        "href": "https://www.sunmay266.com/international-patients",
+        "hreflang": null,
+        "type": null
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.sunmay266.com/",
+        "hreflang": "zh-TW",
+        "type": null
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.sunmay266.com/international-patients",
+        "hreflang": "en",
+        "type": null
+      },
+      {
+        "rel": "alternate",
+        "href": "https://www.sunmay266.com/",
+        "hreflang": "x-default",
+        "type": null
+      },
+      {
+        "rel": "icon",
+        "href": "/images/Logo%281080x1080%29only.png",
+        "hreflang": null,
+        "type": "image/png"
+      }
+    ],
+    "jsonlds": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.sunmay266.com/international-patients#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://www.sunmay266.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "International Patients",
+                "item": "https://www.sunmay266.com/international-patients"
+              }
+            ]
+          },
+          {
+            "@type": [
+              "WebPage",
+              "MedicalWebPage"
+            ],
+            "@id": "https://www.sunmay266.com/international-patients#webpage",
+            "url": "https://www.sunmay266.com/international-patients",
+            "name": "Acupuncture in Taipei | Sunmay TCM Clinic",
+            "description": "Looking for acupuncture in Taipei? Sunmay is an English-friendly TCM clinic in Taipei's Da'an District offering traditional acupuncture with tongue and pulse diagnosis, English consultations with Dr. Tung, insurance documentation support, and treatments including facial acupuncture and acupotomy.",
+            "isPartOf": {
+              "@id": "https://www.sunmay266.com/#website"
+            },
+            "about": {
+              "@id": "https://www.sunmay266.com/#clinic"
+            },
+            "reviewedBy": {
+              "@id": "https://www.sunmay266.com/#physician-2"
+            },
+            "breadcrumb": {
+              "@id": "https://www.sunmay266.com/international-patients#breadcrumb"
+            },
+            "inLanguage": "en",
+            "dateModified": "2026-10-05"
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.sunmay266.com/international-patients#faq",
+            "isPartOf": {
+              "@id": "https://www.sunmay266.com/international-patients#webpage"
+            },
+            "inLanguage": "en",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do you accept international or tourist patients?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We welcome both short-term visitors to Taipei and international residents living and working here, including patients seeking self-pay treatments such as facial acupuncture, acupotomy, Fu's subcutaneous needling, and TCM weight loss. We recommend booking in advance via LINE, or by emailing sunmay1520@gmail.com, so we can prepare for your visit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I get a receipt or medical certificate for my overseas insurance claim?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — we recommend confirming your insurer's required format with us before your visit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do the doctors speak English?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "English consultations are available with our English-speaking TCM doctor, Dr. Tung."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are Dr. Tung's clinic hours?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Dr. Tung sees patients: Tuesday 14:00-17:30 and 18:00-21:00 (with a break in between), Wednesday 10:00-13:30 and 14:00-17:30 (with a break in between), Thursday 10:00-13:30, and Saturday 13:30-17:00 (Taipei time). Check-in closes 15 minutes before each session ends, and hours may be adjusted, so we recommend booking in advance via LINE to confirm availability for your travel dates."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I complete a treatment course during a short trip to Taipei?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on the treatment. Acupotomy and Fu's subcutaneous needling often show noticeable results within 1-3 sessions, and facial acupuncture can be scheduled across consecutive visits. TCM weight loss is a longer-term program with weekly progress tracking, so it's best suited to patients living and working in Taipei rather than a single short trip. Our doctors will assess your condition and suggest a visit schedule that fits your travel dates. If you live and work in Taipei, we're also happy to plan ongoing care around your regular schedule rather than a single trip."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can herbal formulas be made vegetarian?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Many of our herbal prescriptions can be adjusted to avoid animal-derived ingredients. Just let us know your dietary preference when you book or during your consultation, and our doctors will plan your formula accordingly."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I get a longer supply of herbal medicine to take home with me?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Depending on your condition, Dr. Tung can prescribe herbal medicine for anywhere from one week up to three months, so you can continue your treatment after you return home. If you need supporting documentation for customs or airport requirements when traveling with your medication, just let us know in advance and we can prepare it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I book an appointment as an international patient?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The easiest way is to message our LINE official account (@068ohdvi) with your preferred dates, the treatment you're interested in, and any insurance documentation needs. You can also email us at sunmay1520@gmail.com or call +886-2-2701-0768."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What payment methods do you accept?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We accept cash (NTD) only for self-pay treatments. We do not accept credit cards or bank transfers. Please note that insurance reimbursement is processed by your own insurance provider after your visit, not directly by our clinic."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "id": "",
+      "classes": "",
+      "h1": [],
+      "h2": [
+        "Why International Patients Choose Us"
+      ],
+      "h3": [
+        "English consultations with Dr. Tung",
+        "Insurance documentation support",
+        "Flexible, whether you're visiting or based here",
+        "Vegetarian-friendly herbal formulas",
+        "Modern diagnostic technology",
+        "A calm, welcoming space"
+      ],
+      "images": [],
+      "rawText": "Why International Patients Choose Us English consultations with Dr. Tung English consultations are available with our English-speaking TCM doctor, Dr. Tung. Insurance documentation support For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider. Flexible, whether you're visiting or based here Acupotomy and Fu's needling often show noticeable improvement within 1-3 visits, which works well for a short trip. Longer programs like TCM weight loss work best for patients living and working in Taipei, with care planned around your regular schedule. Vegetarian-friendly herbal formulas Many of our herbal prescriptions can be adjusted to avoid animal-derived ingredients. Just let us know your dietary preference, and our doctors will plan accordingly. Modern diagnostic technology We use body composition analysis and AI-assisted posture scanning (OutBody) to track progress with objective data, alongside traditional TCM assessment. Learn more about OutBody → A calm, welcoming space Our clinic is designed to feel like a retreat, not a waiting room — natural wood tones, lush greenery throughout, and complimentary coffee while you wait. Many visitors tell us it's one of the most relaxing stops on their trip to Taipei. Ready to check availability for your travel dates? Message us directly on LINE. Add us on LINE",
+      "html": "<section aria-labelledby=\"why-title\">\n<h2 id=\"why-title\">Why International Patients Choose Us</h2>\n<div class=\"features\">\n<div class=\"feature\">\n<h3>English consultations with Dr. Tung</h3>\n<p>English consultations are available with our English-speaking TCM doctor, Dr. Tung.</p>\n</div>\n<div class=\"feature\">\n<h3>Insurance documentation support</h3>\n<p>For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider.</p>\n</div>\n<div class=\"feature\">\n<h3>Flexible, whether you're visiting or based here</h3>\n<p>Acupotomy and Fu's needling often show noticeable improvement within 1-3 visits, which works well for a short trip. Longer programs like TCM weight loss work best for patients living and working in Taipei, with care planned around your regular schedule.</p>\n</div>\n<div class=\"feature\">\n<h3>Vegetarian-friendly herbal formulas</h3>\n<p>Many of our herbal prescriptions can be adjusted to avoid animal-derived ingredients. Just let us know your dietary preference, and our doctors will plan accordingly.</p>\n</div>\n<div class=\"feature\">\n<h3>Modern diagnostic technology</h3>\n<p>We use body composition analysis and AI-assisted posture scanning (OutBody) to track progress with objective data, alongside traditional TCM assessment.</p>\n<a class=\"more-link\" href=\"https://en.outbody.life/\" rel=\"noopener\" target=\"_blank\">Learn more about OutBody →</a>\n</div>\n<div class=\"feature\">\n<h3>A calm, welcoming space</h3>\n<p>Our clinic is designed to feel like a retreat, not a waiting room — natural wood tones, lush greenery throughout, and complimentary coffee while you wait. Many visitors tell us it's one of the most relaxing stops on their trip to Taipei.</p>\n</div>\n</div>\n<div class=\"mini-cta\">\n<p>Ready to check availability for your travel dates? Message us directly on LINE.</p>\n<a class=\"line-btn\" href=\"https://line.me/R/ti/p/@068ohdvi\" onclick=\"gtag('event','click_line',{'event_category':'contact','event_label':'LINE-international-why'});\" rel=\"noopener\" target=\"_blank\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"></path></svg> Add us on LINE</a>\n</div>\n</section>"
+    },
+    {
+      "index": 1,
+      "id": "doctor",
+      "classes": "",
+      "h1": [],
+      "h2": [
+        "Meet Dr. Tung"
+      ],
+      "h3": [],
+      "images": [
+        {
+          "src": "https://www.sunmay266.com/images/img_dong_01.jpg",
+          "localPath": "/images/official/img_dong_01.jpg",
+          "alt": "Dr. Tung, TCM physician at Sunmay TCM Clinic"
+        }
+      ],
+      "rawText": "Meet Dr. Tung 董芯羽 · Dr. Tung TCM PHYSICIAN · SUNMAY TCM CLINIC Dr. Tung graduated from the Department of Chinese Medicine at China Medical University, with a minor in Sports Medicine. Her practice focuses on internal medicine, women's and pediatric health, musculoskeletal pain, and sports medicine. Rather than treating symptoms alone, Dr. Tung takes a whole-person approach, looking at factors such as lifestyle, posture, movement patterns, and physical function to better understand what may be contributing to a patient's condition. In women's and pediatric care, she focuses on menstrual irregularities, PMS, fertility and preparing concerns, and pediatric growth and development. Learn more on our gynecology treatment page (Chinese only). For musculoskeletal and pain conditions, Dr. Tung treats myofascial pain, degenerative joint problems, and facial palsy. With her background in sports medicine, she also incorporates posture, movement, and range-of-motion assessment into her clinical evaluation as needed. Dr. Tung also provides aesthetic acupuncture treatments, including facial acupuncture and micro-needling for facial and skin concerns, as well as thread-embedding acupuncture for weight management and body contouring (Chinese only). Her approach focuses on supporting a natural appearance and overall well-being through individualized treatment. Department of Chinese Medicine, China Medical University Minor in Sports Medicine, China Medical University FACE Certified Facial Acupuncture Physician Member, Taiwan Society of TCM Gynecology Member, Taiwan Association of Sports Medicine Member, Taiwan Acupotomy Medical Association Member, Taiwan Fu's Subcutaneous Needling Medical Association Dr. Tung's Clinic Hours (Taipei time) Tue 14:00–17:30 break 18:00–21:00 Wed 10:00–13:30 break 14:00–17:30 Thu 10:00–13:30 Sat 13:30–17:00 Check-in closes 15 min before each session ends · Hours may be adjusted — confirm via LINE before planning your visit.",
+      "html": "<section aria-labelledby=\"doctor-title\" id=\"doctor\">\n<h2 id=\"doctor-title\">Meet Dr. Tung</h2>\n<div class=\"doctor-wrap\">\n<div class=\"doctor-photo-col\">\n<img alt=\"Dr. Tung, TCM physician at Sunmay TCM Clinic\" loading=\"lazy\" src=\"/images/img_dong_01.jpg\"/>\n</div>\n<div class=\"doctor-text\">\n<p class=\"doctor-name\">董芯羽 · Dr. Tung</p>\n<p class=\"doctor-tag\">TCM PHYSICIAN · SUNMAY TCM CLINIC</p>\n<p class=\"bio\">Dr. Tung graduated from the Department of Chinese Medicine at China Medical University, with a minor in Sports Medicine. Her practice focuses on internal medicine, women's and pediatric health, musculoskeletal pain, and sports medicine.</p>\n<p class=\"bio\">Rather than treating symptoms alone, Dr. Tung takes a whole-person approach, looking at factors such as lifestyle, posture, movement patterns, and physical function to better understand what may be contributing to a patient's condition.</p>\n<p class=\"bio\">In women's and pediatric care, she focuses on menstrual irregularities, PMS, fertility and preparing concerns, and pediatric growth and development. Learn more on our <a href=\"/treatments/gynecology\" style=\"color:var(--green);font-weight:600;\">gynecology treatment page</a> (Chinese only).</p>\n<p class=\"bio\">For musculoskeletal and pain conditions, Dr. Tung treats myofascial pain, degenerative joint problems, and facial palsy. With her background in sports medicine, she also incorporates posture, movement, and range-of-motion assessment into her clinical evaluation as needed.</p>\n<p class=\"bio\">Dr. Tung also provides aesthetic acupuncture treatments, including <a href=\"/treatments/facial-acupuncture\" style=\"color:var(--green);font-weight:600;\">facial acupuncture</a> and micro-needling for facial and skin concerns, as well as <a href=\"/treatments/embedding\" style=\"color:var(--green);font-weight:600;\">thread-embedding acupuncture</a> for weight management and body contouring (Chinese only). Her approach focuses on supporting a natural appearance and overall well-being through individualized treatment.</p>\n<ul class=\"doctor-creds\">\n<li>Department of Chinese Medicine, China Medical University</li>\n<li>Minor in Sports Medicine, China Medical University</li>\n<li>FACE Certified Facial Acupuncture Physician</li>\n<li>Member, Taiwan Society of TCM Gynecology</li>\n<li>Member, Taiwan Association of Sports Medicine</li>\n<li>Member, Taiwan Acupotomy Medical Association</li>\n<li>Member, Taiwan Fu's Subcutaneous Needling Medical Association</li>\n</ul>\n</div>\n</div>\n<div class=\"doctor-hours\" id=\"hours\">\n<p class=\"doctor-hours-label\">Dr. Tung's Clinic Hours <span>(Taipei time)</span></p>\n<div class=\"hours-grid\">\n<div class=\"hours-row\">\n<span class=\"hours-day\">Tue</span>\n<span class=\"hours-times\">\n<span class=\"hours-time\">14:00–17:30</span>\n<span class=\"hours-break\">break</span>\n<span class=\"hours-time\">18:00–21:00</span>\n</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Wed</span>\n<span class=\"hours-times\">\n<span class=\"hours-time\">10:00–13:30</span>\n<span class=\"hours-break\">break</span>\n<span class=\"hours-time\">14:00–17:30</span>\n</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Thu</span>\n<span class=\"hours-times\"><span class=\"hours-time\">10:00–13:30</span></span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Sat</span>\n<span class=\"hours-times\"><span class=\"hours-time\">13:30–17:00</span></span>\n</div>\n</div>\n<p class=\"hours-note\">Check-in closes 15 min before each session ends · Hours may be adjusted — confirm via LINE before planning your visit.</p>\n</div>\n</section>"
+    },
+    {
+      "index": 2,
+      "id": "treatments",
+      "classes": "",
+      "h1": [],
+      "h2": [
+        "Treatments Popular with International Visitors"
+      ],
+      "h3": [
+        "Facial Acupuncture",
+        "TCM Weight Loss",
+        "Body Sculpting Embedding Therapy",
+        "Fu's Subcutaneous Needling (FSN)",
+        "Traditional Acupuncture",
+        "Internal Medicine & Wellness Care"
+      ],
+      "images": [
+        {
+          "src": "https://www.sunmay266.com/images/img_jpeg_11.jpg",
+          "localPath": "/images/official/img_jpeg_11.jpg",
+          "alt": "Sunmay TCM Clinic lounge seating with greenery"
+        }
+      ],
+      "rawText": "Treatments Popular with International Visitors Facial Acupuncture 美顏針 Ultra-fine needles stimulate facial meridians and muscles to naturally lift contours, soften fine lines, and improve circulation — no injections, no downtime. Performed by Dr. Tung, a FACE-certified facial acupuncture physician. View treatment details (Chinese) → TCM Weight Loss 中醫減重 Weekly ACCUNIQ body composition tracking guides a fully personalized plan — herbal tablets, capsules, or decoctions paired with long-lasting embedding therapy — to correct the underlying imbalances behind weight gain and burn fat precisely, building a body that's naturally harder to regain weight. View treatment details (Chinese) → Body Sculpting Embedding Therapy 體雕埋線・穴位埋線 Medical-grade absorbable threads are implanted at targeted acupoints to boost local circulation and metabolize fat in stubborn areas — abdomen, thighs, upper arms, and upper back. Our long-lasting multi-strand threads absorb over about 30 days (versus 7-10 days for traditional catgut), for a stronger sculpting effect. View treatment details (Chinese) → Fu's Subcutaneous Needling (FSN) 浮針療法 A low-pain, minimally invasive technique that releases superficial fascial tension — effective for stiff neck, plantar fasciitis, tennis elbow, and migraines. Fast-acting, usually 3-6 sessions, well suited to needle-shy patients. View treatment details (Chinese) → Traditional Acupuncture 傳統針灸・舌診脈診 Every treatment starts with tongue and pulse diagnosis to assess your body's underlying patterns, followed by precise needling based on traditional meridian theory and modern anatomical targeting. Effective for chronic pain, poor sleep, and stress-related tension. A needle-free laser acupuncture option is also available for those who prefer it. View treatment details (Chinese) → Internal Medicine & Wellness Care 內科調理・婦科調理 Personalized herbal medicine and acupuncture to address whole-body imbalances — including insomnia, eczema, fatigue, recurring colds, excess internal heat (\"heatiness\"), and menstrual/gynecological regulation. View gynecology treatment details (Chinese) → Interested in one of these treatments? Tell us on LINE and we'll help you plan your visit. Add us on LINE",
+      "html": "<section aria-labelledby=\"treatments-title\" id=\"treatments\">\n<h2 id=\"treatments-title\">Treatments Popular with International Visitors</h2>\n<div class=\"treatment-grid\">\n<div class=\"treatment-card\">\n<h3>Facial Acupuncture</h3>\n<p class=\"zh-name\">美顏針</p>\n<p>Ultra-fine needles stimulate facial meridians and muscles to naturally lift contours, soften fine lines, and improve circulation — no injections, no downtime. Performed by Dr. Tung, a FACE-certified facial acupuncture physician.</p>\n<a class=\"more-link\" href=\"/treatments/facial-acupuncture\">View treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card\">\n<h3>TCM Weight Loss</h3>\n<p class=\"zh-name\">中醫減重</p>\n<p>Weekly ACCUNIQ body composition tracking guides a fully personalized plan — herbal tablets, capsules, or decoctions paired with long-lasting embedding therapy — to correct the underlying imbalances behind weight gain and burn fat precisely, building a body that's naturally harder to regain weight.</p>\n<a class=\"more-link\" href=\"/treatments/weight-loss\">View treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card\">\n<h3>Body Sculpting Embedding Therapy</h3>\n<p class=\"zh-name\">體雕埋線・穴位埋線</p>\n<p>Medical-grade absorbable threads are implanted at targeted acupoints to boost local circulation and metabolize fat in stubborn areas — abdomen, thighs, upper arms, and upper back. Our long-lasting multi-strand threads absorb over about 30 days (versus 7-10 days for traditional catgut), for a stronger sculpting effect.</p>\n<a class=\"more-link\" href=\"/treatments/embedding\">View treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card\">\n<h3>Fu's Subcutaneous Needling (FSN)</h3>\n<p class=\"zh-name\">浮針療法</p>\n<p>A low-pain, minimally invasive technique that releases superficial fascial tension — effective for stiff neck, plantar fasciitis, tennis elbow, and migraines. Fast-acting, usually 3-6 sessions, well suited to needle-shy patients.</p>\n<a class=\"more-link\" href=\"/treatments/fu-needling\">View treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card\">\n<h3>Traditional Acupuncture</h3>\n<p class=\"zh-name\">傳統針灸・舌診脈診</p>\n<p>Every treatment starts with tongue and pulse diagnosis to assess your body's underlying patterns, followed by precise needling based on traditional meridian theory and modern anatomical targeting. Effective for chronic pain, poor sleep, and stress-related tension. A needle-free laser acupuncture option is also available for those who prefer it.</p>\n<a class=\"more-link\" href=\"/treatments/acupuncture\">View treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card\">\n<h3>Internal Medicine &amp; Wellness Care</h3>\n<p class=\"zh-name\">內科調理・婦科調理</p>\n<p>Personalized herbal medicine and acupuncture to address whole-body imbalances — including insomnia, eczema, fatigue, recurring colds, excess internal heat (\"heatiness\"), and menstrual/gynecological regulation.</p>\n<a class=\"more-link\" href=\"/treatments/gynecology\">View gynecology treatment details (Chinese) →</a>\n</div>\n<div class=\"treatment-card treatment-card-photo\">\n<img alt=\"Sunmay TCM Clinic lounge seating with greenery\" loading=\"lazy\" src=\"/images/img_jpeg_11.jpg\"/>\n</div>\n</div>\n<div class=\"mini-cta\">\n<p>Interested in one of these treatments? Tell us on LINE and we'll help you plan your visit.</p>\n<a class=\"line-btn\" href=\"https://line.me/R/ti/p/@068ohdvi\" onclick=\"gtag('event','click_line',{'event_category':'contact','event_label':'LINE-international-treatments'});\" rel=\"noopener\" target=\"_blank\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z\"></path></svg> Add us on LINE</a>\n</div>\n</section>"
+    },
+    {
+      "index": 3,
+      "id": "",
+      "classes": "",
+      "h1": [],
+      "h2": [
+        "Insurance & Receipts"
+      ],
+      "h3": [],
+      "images": [],
+      "rawText": "Insurance & Receipts For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — we recommend confirming your insurer's documentation requirements with us before your visit.",
+      "html": "<section aria-labelledby=\"insurance-title\">\n<h2 id=\"insurance-title\">Insurance &amp; Receipts</h2>\n<div class=\"highlight-box\">\n<p>For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — we recommend confirming your insurer's documentation requirements with us before your visit.</p>\n</div>\n</section>"
+    },
+    {
+      "index": 4,
+      "id": "faq",
+      "classes": "",
+      "h1": [],
+      "h2": [
+        "Frequently Asked Questions"
+      ],
+      "h3": [],
+      "images": [],
+      "rawText": "Frequently Asked Questions Do you accept international or tourist patients? + Yes. We welcome both short-term visitors to Taipei and international residents living and working here, including patients seeking self-pay treatments such as facial acupuncture, acupotomy, Fu's subcutaneous needling, and TCM weight loss. We recommend booking in advance via LINE, or by emailing [email protected] , so we can prepare for your visit. Can I get a receipt or medical certificate for my overseas insurance claim? + Yes. For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — we recommend confirming your insurer's required format with us before your visit. Do the doctors speak English? + English consultations are available with our English-speaking TCM doctor, Dr. Tung. What are Dr. Tung's clinic hours? + Tue 14:00–17:30 break 18:00–21:00 Wed 10:00–13:30 break 14:00–17:30 Thu 10:00–13:30 Sat 13:30–17:00 Taipei time · There's a short break between morning/afternoon and afternoon/evening sessions · Check-in closes 15 min before each session ends · Hours may be adjusted — confirm via LINE before planning your visit. Can I complete a treatment course during a short trip to Taipei? + It depends on the treatment. Acupotomy and Fu's subcutaneous needling often show noticeable results within 1-3 sessions, and facial acupuncture can be scheduled across consecutive visits. TCM weight loss is a longer-term program with weekly progress tracking, so it's best suited to patients living and working in Taipei rather than a single short trip. Our doctors will assess your condition and suggest a visit schedule that fits your travel dates. If you live and work in Taipei, we're also happy to plan ongoing care around your regular schedule rather than a single trip. Can herbal formulas be made vegetarian? + Yes. Many of our herbal prescriptions can be adjusted to avoid animal-derived ingredients. Just let us know your dietary preference when you book or during your consultation, and our doctors will plan your formula accordingly. Can I get a longer supply of herbal medicine to take home with me? + Yes. Depending on your condition, Dr. Tung can prescribe herbal medicine for anywhere from one week up to three months, so you can continue your treatment after you return home. If you need supporting documentation for customs or airport requirements when traveling with your medication, just let us know in advance and we can prepare it. How do I book an appointment as an international patient? + The easiest way is to message our LINE official account (@068ohdvi) with your preferred dates, the treatment you're interested in, and any insurance documentation needs. You can also email us at [email protected] or call +886-2-2701-0768. What payment methods do you accept? + We accept cash (NTD) only for self-pay treatments. We do not accept credit cards or bank transfers. Please note that insurance reimbursement is processed by your own insurance provider after your visit, not directly by our clinic. ※ Treatment outcomes vary by individual condition. This page is for general information and does not replace professional medical diagnosis.",
+      "html": "<section aria-labelledby=\"faq-title\" id=\"faq\">\n<h2 id=\"faq-title\">Frequently Asked Questions</h2>\n<div class=\"faq-list\" role=\"list\">\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Do you accept international or tourist patients?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>Yes. We welcome both short-term visitors to Taipei and international residents living and working here, including patients seeking self-pay treatments such as facial acupuncture, acupotomy, Fu's subcutaneous needling, and TCM weight loss. We recommend booking in advance via LINE, or by emailing <a href=\"/cdn-cgi/l/email-protection#483b3d26252931797d7a78082f25292124662b2725\" style=\"color:var(--green);font-weight:600;\"><span class=\"__cf_email__\" data-cfemail=\"b2c1c7dcdfd3cb83878082f2d5dfd3dbde9cd1dddf\">[email protected]</span></a>, so we can prepare for your visit.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Can I get a receipt or medical certificate for my overseas insurance claim?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>Yes. For international patients who need documents for overseas insurance claims, we can provide medical receipts and relevant documentation upon request. Reimbursement depends on your individual insurance policy and provider — we recommend confirming your insurer's required format with us before your visit.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Do the doctors speak English?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>English consultations are available with our English-speaking TCM doctor, Dr. Tung.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          What are Dr. Tung's clinic hours?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<div class=\"faq-hours\">\n<div class=\"hours-grid\">\n<div class=\"hours-row\">\n<span class=\"hours-day\">Tue</span>\n<span class=\"hours-times\">\n<span class=\"hours-time\">14:00–17:30</span>\n<span class=\"hours-break\">break</span>\n<span class=\"hours-time\">18:00–21:00</span>\n</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Wed</span>\n<span class=\"hours-times\">\n<span class=\"hours-time\">10:00–13:30</span>\n<span class=\"hours-break\">break</span>\n<span class=\"hours-time\">14:00–17:30</span>\n</span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Thu</span>\n<span class=\"hours-times\"><span class=\"hours-time\">10:00–13:30</span></span>\n</div>\n<div class=\"hours-row\">\n<span class=\"hours-day\">Sat</span>\n<span class=\"hours-times\"><span class=\"hours-time\">13:30–17:00</span></span>\n</div>\n</div>\n<p class=\"hours-note\">Taipei time · There's a short break between morning/afternoon and afternoon/evening sessions · Check-in closes 15 min before each session ends · Hours may be adjusted — confirm via LINE before planning your visit.</p>\n</div>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Can I complete a treatment course during a short trip to Taipei?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>It depends on the treatment. Acupotomy and Fu's subcutaneous needling often show noticeable results within 1-3 sessions, and facial acupuncture can be scheduled across consecutive visits. TCM weight loss is a longer-term program with weekly progress tracking, so it's best suited to patients living and working in Taipei rather than a single short trip. Our doctors will assess your condition and suggest a visit schedule that fits your travel dates. If you live and work in Taipei, we're also happy to plan ongoing care around your regular schedule rather than a single trip.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Can herbal formulas be made vegetarian?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>Yes. Many of our herbal prescriptions can be adjusted to avoid animal-derived ingredients. Just let us know your dietary preference when you book or during your consultation, and our doctors will plan your formula accordingly.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          Can I get a longer supply of herbal medicine to take home with me?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>Yes. Depending on your condition, Dr. Tung can prescribe herbal medicine for anywhere from one week up to three months, so you can continue your treatment after you return home. If you need supporting documentation for customs or airport requirements when traveling with your medication, just let us know in advance and we can prepare it.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          How do I book an appointment as an international patient?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>The easiest way is to message our LINE official account (@068ohdvi) with your preferred dates, the treatment you're interested in, and any insurance documentation needs. You can also email us at <a href=\"/cdn-cgi/l/email-protection#592a2c37343820686c6b69193e34383035773a3634\" style=\"color:var(--green);font-weight:600;\"><span class=\"__cf_email__\" data-cfemail=\"3241475c5f534b0307000272555f535b5e1c515d5f\">[email protected]</span></a> or call +886-2-2701-0768.</p>\n</div>\n</div>\n<div class=\"faq-item\" role=\"listitem\">\n<div aria-expanded=\"false\" class=\"faq-question\" role=\"button\" tabindex=\"0\">\n          What payment methods do you accept?\n          <span aria-hidden=\"true\" class=\"faq-toggle\">+</span>\n</div>\n<div class=\"faq-answer\">\n<p>We accept cash (NTD) only for self-pay treatments. We do not accept credit cards or bank transfers. Please note that insurance reimbursement is processed by your own insurance provider after your visit, not directly by our clinic.</p>\n</div>\n</div>\n</div>\n<p class=\"disclaimer\">※ Treatment outcomes vary by individual condition. This page is for general information and does not replace professional medical diagnosis.</p>\n</section>"
+    },
+    {
+      "index": 5,
+      "id": "",
+      "classes": "cta",
+      "h1": [],
+      "h2": [
+        "Book Your Visit"
+      ],
+      "h3": [],
+      "images": [],
+      "rawText": "Book Your Visit Message us on LINE +886-2-2701-0768 [email protected]",
+      "html": "<section aria-label=\"Booking information\" class=\"cta\">\n<h2>Book Your Visit</h2>\n<div class=\"cta-buttons\">\n<a class=\"cta-line\" href=\"https://line.me/R/ti/p/@068ohdvi\" onclick=\"gtag('event','click_line',{'event_category':'contact','event_label':'LINE-international-CTA'});\" rel=\"noopener\" target=\"_blank\">Message us on LINE</a>\n<a class=\"cta-tel\" href=\"tel:+886227010768\"><svg aria-hidden=\"true\" fill=\"currentColor\" viewbox=\"0 0 24 24\"><path d=\"M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z\"></path></svg> +886-2-2701-0768</a>\n<a class=\"cta-email\" href=\"/cdn-cgi/l/email-protection#4330362d2e223a7276717303242e222a2f6d202c2e\" onclick=\"gtag('event','click_email',{'event_category':'contact','event_label':'Email-international-CTA'});\"><svg aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewbox=\"0 0 24 24\"><path d=\"M4 4h16v16H4z\"></path><path d=\"m4 6 8 7 8-7\"></path></svg> <span class=\"__cf_email__\" data-cfemail=\"deadabb0b3bfa7efebecee9eb9b3bfb7b2f0bdb1b3\">[email protected]</span></a>\n</div>\n</section>"
+    }
+  ]
+}

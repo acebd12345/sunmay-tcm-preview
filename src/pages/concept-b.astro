@@ -1,0 +1,511 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TitleWordmark from '../components/TitleWordmark.astro';
+import '../styles/concept-b.css';
+import homepageMeta from '../data/homepage-meta.json';
+import {
+  SITE,
+  TREATMENTS,
+  SCHEDULE_ROWS,
+  SCHEDULE_MOBILE_DAYS,
+  DOCTORS,
+  ENVIRONMENT_PHOTOS,
+  TESTIMONIALS,
+  HOMEPAGE_FAQS,
+} from '../data/site';
+
+const chapters = [
+  {
+    title: '筋膜疼痛與結構修復',
+    slugs: ['acupotomy', 'fu-needling', 'acupuncture', 'sports-medicine', 'stroke-rehabilitation'],
+  },
+  {
+    title: '體態管理與美顏養護',
+    slugs: ['weight-loss', 'facial-acupuncture', 'embedding', 'exosome-hair'],
+  },
+  {
+    title: '內婦兒與節氣體質調理',
+    slugs: ['gynecology', 'pediatric-growth', 'sanfu-sanjiu'],
+  },
+];
+
+const jsonLd = homepageMeta.jsonlds?.[0];
+---
+
+<BaseLayout
+  title={`方案 B｜${homepageMeta.title}`}
+  description={homepageMeta.metas.description}
+  keywords={homepageMeta.metas.keywords}
+  canonical={`${SITE.domain}/concept-b`}
+  lang="zh-TW"
+  isHome={true}
+  bodyClass="theme-b"
+  headerStyle="default"
+  footerCtaVariant="hillside"
+  activeConcept="b"
+  jsonLds={jsonLd ? [jsonLd] : []}
+>
+  <main id="main-content">
+    <!-- I. HERO: THE LIVING HERBAL LANDSCAPE -->
+    <section class="hero-b" aria-label="森美中醫草本山景主視覺">
+      <div class="hero-b-canvas">
+        <div class="hero-b-bg hero-b-bg--desktop" aria-hidden="true">
+          <img
+            src="/images/concepts/hero-b-desktop.webp"
+            alt="森美草本山景全景故事插畫"
+            width="1680"
+            height="945"
+            loading="eager"
+          />
+        </div>
+        <div class="hero-b-bg hero-b-bg--mobile" aria-hidden="true">
+          <img
+            src="/images/concepts/hero-b-mobile.webp"
+            alt="森美草本山景手機版故事插畫"
+            width="756"
+            height="1344"
+            loading="eager"
+          />
+        </div>
+
+        <div class="hero-b-overlay">
+          <p class="hero-b-eyebrow" data-hero-stagger>台北大安區 · 中醫診所</p>
+          <TitleWordmark variant="b" />
+          <p class="hero-b-motto" data-hero-stagger>用數據把脈，用溫度開方</p>
+          <div class="hero-b-actions" data-hero-stagger>
+            <a
+              href={SITE.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              線上掛號預約 →
+            </a>
+            <a href={SITE.phoneHref} class="hero-b-tel">{SITE.phoneDisplay}</a>
+          </div>
+          <a href="#about" class="hero-b-scroll">
+            <span>門診介紹</span>
+            <svg width="14" height="18" viewBox="0 0 14 18" fill="none" aria-hidden="true">
+              <path d="M7 1V16M7 16L2 11M7 16L12 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- II. CURVED HILLSIDE: ABOUT & CARE PROCESS -->
+    <svg class="b-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,34 C320,4 720,52 1080,22 C1260,8 1380,18 1440,26 L1440,54 L0,54 Z" fill="#f1f3eb" />
+    </svg>
+
+    <section id="about" class="b-band-sage">
+      <div class="container">
+        <div class="b-about-grid">
+          <div data-reveal>
+            <h2 class="b-h2">關於森美中醫</h2>
+            <div class="b-about-prose">
+              <p>
+                森，代表生機蓬勃的自然能量；美，代表身心和諧的完整健康。
+              </p>
+              <p>
+                我們以精準現代中醫，融合傳統智慧與數據醫學，為每位患者量身訂製最適切的療程。
+              </p>
+            </div>
+          </div>
+
+          <div class="b-about-photos" data-reveal>
+            <img
+              src="/images/official/img_jpeg_17.jpg"
+              alt="森美中醫診所中央大廳圓形座椅與小豆樹"
+              width="1000"
+              height="750"
+              loading="lazy"
+            />
+            <img
+              src="/images/official/img_jpeg_15.jpg"
+              alt="穿過門洞望向大廳植栽與圓燈"
+              width="1000"
+              height="750"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="b-journey-steps" data-reveal>
+          <div>
+            <h3 class="b-step-title">初診評估</h3>
+            <p class="b-step-desc">依症狀需求搭配 OutBody 體態掃描、InBody 體組成分析或超音波影像，客觀紀錄基準。</p>
+          </div>
+          <div>
+            <h3 class="b-step-title">對症施治</h3>
+            <p class="b-step-desc">由醫師判斷選用超微針刀、浮針、傳統或雷射針灸、美顏針與長效埋線療法。</p>
+          </div>
+          <div>
+            <h3 class="b-step-title">用藥與復原追蹤</h3>
+            <p class="b-step-desc">依體質與生活作息調整中藥方劑（水藥、藥粉或藥錠），搭配姿勢修正建議定期追蹤。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <svg class="b-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true" style="background-color: #fafaf7;">
+      <path d="M0,0 L1440,0 L1440,26 C1160,52 780,6 420,38 C200,52 70,32 0,20 Z" fill="#f1f3eb" />
+    </svg>
+
+    <!-- III. EARLY SCHEDULE -->
+    <section id="schedule" class="b-band-ivory">
+      <div class="container b-sched-layout">
+        <div>
+          <h2 class="b-h2" style="margin-bottom: 0.9rem;">門診時間</h2>
+          <p style="line-height: 1.88; margin-bottom: 1.35rem;">
+            週一至週六看診，週日全日休診。初診評估約需 30 分鐘，建議提前透過線上掛號或 LINE 預約。
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
+              立即線上掛號 →
+            </a>
+            <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer" class="btn-outline">
+              LINE 諮詢
+            </a>
+          </div>
+        </div>
+
+        <div class="b-sched-surface">
+          <div class="b-sched-desktop">
+            <table class="b-sched-table">
+              <thead>
+                <tr>
+                  <th class="col-time">時段</th>
+                  <th>週一</th>
+                  <th>週二</th>
+                  <th>週三</th>
+                  <th>週四</th>
+                  <th>週五</th>
+                  <th>週六</th>
+                </tr>
+              </thead>
+              <tbody>
+                {SCHEDULE_ROWS.map((row) => (
+                  <tr>
+                    <td class="col-time">{row.time}</td>
+                    {row.days.map((slot) => (
+                      <td>
+                        {slot.doc ? (
+                          <div class="slot-cell">
+                            <span class={`doc-badge doc-badge--${slot.doc}`}>
+                              {slot.label}
+                            </span>
+                            {slot.note && <span class="slot-sub">{slot.note}</span>}
+                          </div>
+                        ) : (
+                          <span class="slot-empty">—</span>
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div class="schedule-mobile">
+            <table class="schedule-mobile-table">
+              <thead>
+                <tr>
+                  <th>星期</th>
+                  <th>上午</th>
+                  <th>下午</th>
+                  <th>晚上</th>
+                </tr>
+              </thead>
+              <tbody>
+                {SCHEDULE_MOBILE_DAYS.map((d) => (
+                  <tr>
+                    <td>{d.day}</td>
+                    <td>
+                      {d.morning ? (
+                        <span class={`doc-badge doc-badge--${d.morning.doc}`}>
+                          {d.morning.label}
+                          {d.morning.note && '*'}
+                        </span>
+                      ) : (
+                        <span class="slot-empty">—</span>
+                      )}
+                    </td>
+                    <td>
+                      {d.afternoon ? (
+                        <span class={`doc-badge doc-badge--${d.afternoon.doc}`}>
+                          {d.afternoon.label}
+                          {d.afternoon.note && '*'}
+                        </span>
+                      ) : (
+                        <span class="slot-empty">—</span>
+                      )}
+                    </td>
+                    <td>
+                      {d.evening ? (
+                        <span class={`doc-badge doc-badge--${d.evening.doc}`}>
+                          {d.evening.label}
+                        </span>
+                      ) : (
+                        <span class="slot-empty">—</span>
+                      )}
+                    </td>
+                  </tr>
+                ))}
+                <tr>
+                  <td>週日</td>
+                  <td colspan="3" class="slot-empty">全日休診</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="schedule-mobile-hours">
+              上午 10:00–13:30｜下午 14:00–17:30｜晚上 18:00–21:00<br />
+              * 週六 09:30–13:00 / 13:30–17:00
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IV. TREATMENTS -->
+    <section id="treatments" class="b-band-ivory" style="padding-top: 1rem;">
+      <div class="container">
+        <h2 class="b-h2">診療項目</h2>
+
+        <div class="b-chapters">
+          {chapters.map((ch) => {
+            const list = ch.slugs
+              .map((s) => TREATMENTS.find((t) => t.slug === s))
+              .filter(Boolean);
+            return (
+              <div>
+                <div class="b-chapter-head">
+                  <h3 class="b-chapter-title">{ch.title}</h3>
+                </div>
+                <div class="b-chapter-grid" data-cols={list.length}>
+                  {list.map((item) => item && (
+                    <a href={item.href} class="b-tr-item">
+                      <div class="b-tr-art">
+                        <img
+                          src={item.illustration}
+                          alt={item.name}
+                          width="340"
+                          height="340"
+                          loading="lazy"
+                        />
+                      </div>
+                      <h4 class="b-tr-name">{item.name}</h4>
+                      <p class="b-tr-desc">{item.shortDesc}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+
+    <!-- V. PHYSICIANS -->
+    <section id="doctor" class="b-band-oat">
+      <div class="container">
+        <h2 class="b-h2">醫師團隊</h2>
+
+        <div class="b-doc-grid">
+          {DOCTORS.map((doc) => (
+            <article id={doc.id} class="b-doc-card" data-reveal>
+              <div class="b-doc-portrait">
+                <img
+                  src={doc.photo}
+                  alt={doc.photoAlt}
+                  width="600"
+                  height="660"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="b-doc-name">{doc.name}</h3>
+              <p class="b-doc-sub">
+                {doc.subtitle}
+                {doc.metaNote ? `・${doc.metaNote}` : ''}
+              </p>
+              <p class="b-doc-quote">{doc.leadQuote}</p>
+              <p class="b-doc-focus">專注項目：{doc.keyTags.join(' · ')}</p>
+              <details style="border-top: 1px solid var(--line-gold); margin-bottom: 1rem;">
+                <summary style="padding-block: 0.65rem; cursor: pointer; color: var(--color-green); font-size: 0.88rem;">
+                  完整學經歷與專科主治 ▾
+                </summary>
+                <div style="padding-bottom: 0.9rem; font-size: 0.87rem; line-height: 1.85;">
+                  {doc.bio.map((p) => (
+                    <p style="margin-bottom: 0.55rem;">{p}</p>
+                  ))}
+                  <p>
+                    <strong>學經歷：</strong>
+                    {doc.credentials.join(' · ')}
+                  </p>
+                </div>
+              </details>
+              <a
+                href={SITE.bookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color: var(--color-forest); border-bottom: 1px solid var(--line-gold-strong); align-self: flex-start;"
+              >
+                {doc.ctaLabel}
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- VI. ENVIRONMENT FILMSTRIP -->
+    <section id="environment" class="b-band-ivory">
+      <div class="container">
+        <div class="b-env-head">
+          <h2 class="b-h2">診所空間</h2>
+          <div style="display: flex; gap: 0.5rem;">
+            <button type="button" id="bFilmPrev" aria-label="向左捲動空間照片" style="width:34px;height:34px;border:1px solid var(--line-gold-strong);background:transparent;cursor:pointer;color:var(--color-forest);">
+              ←
+            </button>
+            <button type="button" id="bFilmNext" aria-label="向右捲動空間照片" style="width:34px;height:34px;border:1px solid var(--line-gold-strong);background:transparent;cursor:pointer;color:var(--color-forest);">
+              →
+            </button>
+          </div>
+        </div>
+
+        <div class="b-filmstrip" id="bFilmstrip">
+          {ENVIRONMENT_PHOTOS.map((photo) => (
+            <figure class="b-film-slide">
+              <img
+                src={photo.src}
+                alt={photo.alt}
+                width="900"
+                height="590"
+                loading="lazy"
+              />
+              <figcaption class="b-film-caption">{photo.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- VII. TESTIMONIALS -->
+    <section id="testimonials" class="b-band-sage" style="background-color: #f4f2ea;">
+      <div class="container">
+        <div class="b-testi-head">
+          <h2 class="b-h2">患者評價</h2>
+          <div class="b-topic-chips" role="group" aria-label="依看診項目篩選回饋">
+            <button type="button" class="b-chip is-active" data-b-topic="all">全部回饋</button>
+            <button type="button" class="b-chip" data-b-topic="體態">體態掃描</button>
+            <button type="button" class="b-chip" data-b-topic="針">針刀・浮針・針灸</button>
+          </div>
+        </div>
+
+        <div class="b-testi-grid" id="bTestiGrid">
+          {TESTIMONIALS.slice(0, 6).map((item) => (
+            <article class="b-testi-card" data-topic-label={item.topic}>
+              <p class="b-testi-quote">「{item.quote}」</p>
+              <div class="b-testi-meta">
+                {item.author} · {item.topic}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- VIII. FAQ -->
+    <section id="faq" class="b-band-ivory">
+      <div class="container b-faq-grid">
+        <div class="b-faq-sticky">
+          <h2 class="b-h2">常見問題</h2>
+          <div class="b-faq-help">
+            初診約診或療程細節疑問，歡迎透過官方 LINE 或電話與診所聯繫。
+            <br />
+            <a href={SITE.lineUrl} target="_blank" rel="noopener noreferrer">
+              LINE 官方帳號 {SITE.lineHandle} →
+            </a>
+          </div>
+        </div>
+
+        <div>
+          {HOMEPAGE_FAQS.map((fq) => (
+            <details class="b-faq-item">
+              <summary>
+                <span>{fq.question}</span>
+                <span style="color: var(--color-forest); font-size: 1.15rem;">+</span>
+              </summary>
+              <div class="b-faq-answer">{fq.answer}</div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- IX. LOCATION -->
+    <section id="location" class="b-band-ivory" style="padding-top: 0;">
+      <div class="container b-loc-grid">
+        <div>
+          <h2 class="b-h2" style="margin-bottom: 1.15rem;">交通資訊</h2>
+          <p style="line-height: 1.9; margin-bottom: 0.85rem;">
+            <strong>台北市大安區<span style="white-space: nowrap;">仁愛路四段266巷15弄20號</span></strong> {SITE.addressNote}<br />
+            捷運信義安和站或忠孝敦化站步行約 <span style="white-space: nowrap;">7–9 分鐘</span>。
+          </p>
+          <p style="margin-bottom: 1.35rem;">
+            電話：<a href={SITE.phoneHref} style="color: var(--color-forest);">{SITE.phoneDisplay}</a>
+            <span style="margin-inline: 0.75rem;">｜</span>
+            <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" style="color: var(--color-green); border-bottom: 1px solid var(--line-gold-strong); white-space: nowrap;">
+              開啟 Google 地圖 ↗
+            </a>
+          </p>
+          <div style="max-width: 265px;">
+            <img
+              src="/images/illustrations/location-daan.webp"
+              alt="大安靜巷示意插畫"
+              width="500"
+              height="427"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="map-frame-wrap">
+          <iframe
+            src={SITE.mapsEmbedUrl}
+            title="森美中醫診所 Google 地圖"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const strip = document.getElementById('bFilmstrip');
+    document.getElementById('bFilmPrev')?.addEventListener('click', () => {
+      strip?.scrollBy({ left: -420, behavior: 'smooth' });
+    });
+    document.getElementById('bFilmNext')?.addEventListener('click', () => {
+      strip?.scrollBy({ left: 420, behavior: 'smooth' });
+    });
+
+    document.querySelectorAll('[data-b-topic]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const key = chip.getAttribute('data-b-topic') || 'all';
+        document.querySelectorAll('[data-b-topic]').forEach((c) => c.classList.remove('is-active'));
+        chip.classList.add('is-active');
+        document.querySelectorAll('#bTestiGrid .b-testi-card').forEach((card) => {
+          const topic = card.getAttribute('data-topic-label') || '';
+          if (key === 'all' || topic.includes(key)) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+  </script>
+</BaseLayout>
