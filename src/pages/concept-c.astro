@@ -83,25 +83,52 @@ const jsonLd = homepageMeta.jsonlds?.[0];
           </div>
         </div>
 
-        <div class="hero-c-medallion art-swap" data-hero-art>
-          <img
-            src="/images/concepts/hero-c-medallion.webp"
-            alt="森美中醫診所大廳實景與數據辨證、草本開方及中醫師把脈手繪插畫"
-            class="art-swap__day"
-            data-theme-art="day"
-            width="978"
-            height="761"
-            loading="eager"
-          />
-          <img
-            src="/images/concepts/hero-c-medallion-night.webp"
-            alt="森美中醫診所大廳實景與夜間本草圖誌手繪插畫"
-            class="art-swap__night"
-            data-theme-art="night"
-            width="978"
-            height="761"
-            loading="lazy"
-          />
+        <div class="hero-c-medallion" data-hero-art>
+          <div class="art-swap">
+            <img
+              src="/images/concepts/hero-c-medallion.webp"
+              alt="森美中醫診所大廳實景與草本把脈手繪插畫"
+              class="art-swap__day"
+              data-theme-art="day"
+              width="978"
+              height="761"
+              loading="eager"
+            />
+            <img
+              src="/images/concepts/hero-c-medallion-night.webp"
+              alt="森美中醫診所大廳實景與夜間本草圖誌手繪插畫"
+              class="art-swap__night"
+              data-theme-art="night"
+              width="978"
+              height="761"
+              loading="lazy"
+            />
+          </div>
+
+          <svg
+            class="c-medallion-svg"
+            viewBox="0 0 978 761"
+            fill="none"
+            aria-hidden="true"
+          >
+            <!-- 02 leader tick -->
+            <path d="M 144 148 L 172 176" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            <!-- Left arc above 01 -->
+            <path d="M 98 332 Q 76 356 72 382" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 6" opacity="0.72" />
+            <!-- Pulse waveform coordinate chart -->
+            <path d="M 20 440 V 498 H 104" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 97 493 L 105 498 L 97 503" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 20 476 L 34 476 L 41 468 L 48 480 L 56 448 L 64 490 L 72 464 L 78 476 L 95 476" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- Lower arc under pulse chart -->
+            <path d="M 64 506 Q 70 536 84 562" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 6" opacity="0.72" />
+          </svg>
+
+          <a href="#treatments" class="c-medallion-tag c-medallion-tag--02">
+            <span class="c-medallion-num">02</span> 草本開方
+          </a>
+          <a href="#about" class="c-medallion-tag c-medallion-tag--01">
+            <span class="c-medallion-num">01</span> 數據辨證
+          </a>
         </div>
       </div>
     </section>

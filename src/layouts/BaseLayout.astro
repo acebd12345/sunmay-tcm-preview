@@ -74,10 +74,8 @@ const {
           t = window.localStorage.getItem(k);
         } catch (e) {}
         if (t !== 'day' && t !== 'night') {
-          t =
-            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'night'
-              : 'day';
+          var h = new Date().getHours();
+          t = h >= 6 && h < 18 ? 'day' : 'night';
         }
         document.documentElement.dataset.theme = t;
         document.documentElement.style.colorScheme = t === 'night' ? 'dark' : 'light';
