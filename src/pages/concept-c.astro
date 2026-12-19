@@ -5,6 +5,7 @@ import '../styles/concept-c.css';
 import homepageMeta from '../data/homepage-meta.json';
 import {
   SITE,
+  SHARED_COPY,
   TREATMENTS,
   SCHEDULE_ROWS,
   SCHEDULE_MOBILE_DAYS,
@@ -36,7 +37,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
       <div class="container hero-c-grid">
         <div>
           <div class="hero-c-coords" data-hero-stagger>
-            <span>台北大安區 · 25°02'N 121°32'E</span>
+            <span>{SHARED_COPY.heroCoordsEyebrow}</span>
             <svg
               class="hero-c-pulse-svg"
               viewBox="0 0 60 18"
@@ -53,13 +54,13 @@ const jsonLd = homepageMeta.jsonlds?.[0];
             </svg>
           </div>
 
-          <p class="hero-c-eyebrow-mobile">台北大安區 · 中醫診所</p>
+          <p class="hero-c-eyebrow-mobile">{SHARED_COPY.heroLocationEyebrow}</p>
 
           <TitleWordmark variant="c" />
 
-          <p class="hero-c-motto" data-hero-stagger>用數據把脈，用溫度開方</p>
+          <p class="hero-c-motto" data-hero-stagger>{SHARED_COPY.brandMotto}</p>
           <p class="hero-c-sub" data-hero-stagger>
-            融合傳統智慧與數據醫學，為每位患者量身訂製<span style="white-space: nowrap;">最適切的療程。</span>
+            {SHARED_COPY.heroIntroShort}<span style="white-space: nowrap;">{SHARED_COPY.heroIntroShortTail}</span>
           </p>
 
           <div class="hero-c-actions" data-hero-stagger>
@@ -69,7 +70,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
               rel="noopener noreferrer"
               class="btn-primary"
             >
-              線上掛號預約 →
+              {SHARED_COPY.ctaPrimary}
             </a>
             <a href={SITE.phoneHref} class="hero-c-tel">{SITE.phoneDisplay}</a>
             <a
@@ -139,7 +140,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
         <div>
           <div class="c-info-label">診所位置</div>
           <div class="c-info-text">
-            仁愛路四段266巷15弄20號
+            {SHARED_COPY.addressStreet}
             <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer" class="c-info-action">
               地圖 ↗
             </a>
@@ -148,7 +149,7 @@ const jsonLd = homepageMeta.jsonlds?.[0];
         <div>
           <div class="c-info-label">門診時間</div>
           <div class="c-info-text">
-            週一至週六看診（週日休診）
+            {SHARED_COPY.scheduleQuickSummary}
             <a href="#schedule" class="c-info-action">時刻表</a>
           </div>
         </div>
@@ -206,12 +207,12 @@ const jsonLd = homepageMeta.jsonlds?.[0];
         <div class="c-philo-spread">
           <div data-reveal>
             <p class="c-philo-quote">
-              森，代表生機蓬勃的自然能量；<br />
-              美，代表身心和諧的完整健康。
+              {SHARED_COPY.aboutQuoteLine1}<br />
+              {SHARED_COPY.aboutQuoteLine2}
             </p>
             <div class="c-philo-prose">
               <p>
-                診所搭配 OutBody 3D 體態掃描、InBody 體組成與超音波影像，將把脈問診的判斷與客觀數據相互對照，讓療程前後的變化有憑有據。
+                {SHARED_COPY.aboutDiagnosticsC}
               </p>
             </div>
             <div class="c-metrics-wrap" data-m-specs-wrap>
@@ -220,18 +221,12 @@ const jsonLd = homepageMeta.jsonlds?.[0];
                 <span data-m-specs-sign aria-hidden="true">+</span>
               </button>
               <div class="c-metrics-row">
-                <div>
-                  <div class="c-metric-title">OutBody 體態掃描</div>
-                  <div class="c-metric-sub">站姿偏移與肌骨對稱追蹤</div>
-                </div>
-                <div>
-                  <div class="c-metric-title">InBody 體組成</div>
-                  <div class="c-metric-sub">基礎代謝與肌肉脂肪分析</div>
-                </div>
-                <div>
-                  <div class="c-metric-title">超音波影像</div>
-                  <div class="c-metric-sub">生長板評估與組織定位</div>
-                </div>
+                {SHARED_COPY.diagnosticMetrics.map((metric) => (
+                  <div>
+                    <div class="c-metric-title">{metric.title}</div>
+                    <div class="c-metric-sub">{metric.sub}</div>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -464,14 +459,14 @@ const jsonLd = homepageMeta.jsonlds?.[0];
             </tbody>
           </table>
           <div class="schedule-mobile-hours">
-            上午 10:00–13:30｜下午 14:00–17:30｜晚上 18:00–21:00<br />
-            * 週六上午 09:30–13:00｜週六下午 13:30–17:00
+            {SHARED_COPY.scheduleWeekdayHours}<br />
+            * {SHARED_COPY.scheduleSaturdayHours}
           </div>
         </div>
 
         <div class="schedule-actions">
           <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" class="btn-primary">
-            立即線上掛號 →
+            {SHARED_COPY.ctaSchedule}
           </a>
           <a href={SITE.phoneHref} class="btn-outline">
             預約專線 {SITE.phoneDisplay}
@@ -586,10 +581,10 @@ const jsonLd = homepageMeta.jsonlds?.[0];
         <div class="a-loc-grid" style="display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(2rem, 4vw, 3.5rem); align-items: stretch;">
           <div>
             <p style="font-size: 0.98rem; line-height: 1.88; margin-bottom: 0.85rem;">
-              <strong style="color: var(--color-forest);">台北市大安區<span style="white-space: nowrap;">仁愛路四段266巷15弄20號</span></strong> {SITE.addressNote}
+              <strong style="color: var(--color-forest);">台北市大安區<span style="white-space: nowrap;">{SHARED_COPY.addressStreet}</span></strong> {SITE.addressNote}
             </p>
             <p class="c-loc-mrt-mobile" style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 0.9rem;">
-              捷運信義安和站或忠孝敦化站步行約 <span style="white-space: nowrap;">7–9 分鐘</span>
+              捷運{SHARED_COPY.mrtDirection} <span style="white-space: nowrap;">{SHARED_COPY.mrtWalkTime}</span>
             </p>
             <p class="c-loc-links-desktop" style="font-size: 0.92rem; line-height: 1.85; margin-bottom: 1.25rem;">
               電話：<a href={SITE.phoneHref} style="color: var(--color-forest);">{SITE.phoneDisplay}</a><br />

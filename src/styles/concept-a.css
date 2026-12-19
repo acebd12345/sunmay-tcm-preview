@@ -162,8 +162,15 @@ html:not([data-theme="night"]) .theme-a .hero-a-fireflies .ff,
   letter-spacing: 0.04em;
   color: var(--color-nav);
   white-space: nowrap;
-  border-bottom: 1px solid var(--line-gold-strong);
-  padding-bottom: 3px;
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration-color: var(--line-gold-strong);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  padding-bottom: 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 
 /* ---------- CLEAN QUICK INFO BAR ---------- */
@@ -795,7 +802,8 @@ html:not([data-theme="night"]) .theme-a .hero-a-fireflies .ff,
 
 @media (max-width: 768px) {
   .theme-a .hero-a-canvas {
-    aspect-ratio: 9 / 16;
+    aspect-ratio: auto;
+    height: clamp(440px, calc(100svh - 188px), 600px);
     max-height: none;
     min-height: 0;
   }
@@ -806,11 +814,11 @@ html:not([data-theme="night"]) .theme-a .hero-a-fireflies .ff,
     display: block;
   }
   .theme-a .hero-a-bg img {
-    object-position: center center;
+    object-position: center bottom;
   }
   .theme-a .hero-a-overlay {
     position: absolute;
-    top: 30%;
+    top: 20%;
     left: 0;
     right: 0;
     height: auto;

@@ -30,6 +30,70 @@ export const SITE = {
   },
 };
 
+export const SHARED_COPY = {
+  brandShort: '森美中醫',
+  addressStreet: '仁愛路四段266巷15弄20號',
+  mrtDirection: '信義安和站或忠孝敦化站步行約',
+  mrtWalkTime: '7–9 分鐘',
+  heroLocationEyebrow: '台北大安區 · 中醫診所',
+  heroCoordsEyebrow: "台北大安區 · 25°02'N 121°32'E",
+  brandMotto: '用數據把脈，用溫度開方',
+  heroIntroShort: '融合傳統智慧與數據醫學，為每位患者量身訂製',
+  heroIntroShortTail: '最適切的療程。',
+  ctaPrimary: '線上掛號預約 →',
+  ctaSchedule: '立即線上掛號 →',
+  aboutQuoteLine1: '森，代表生機蓬勃的自然能量；',
+  aboutQuoteLine2: '美，代表身心和諧的完整健康。',
+  aboutPhilosophy:
+    '我們以精準現代中醫，融合傳統智慧與數據醫學，為每位患者量身訂製最適切的療程。',
+  aboutClinicDetailA:
+    '診所位於仁愛路四段國泰醫院後方巷弄，結合 OutBody 體態分析、InBody 體組成量測與把脈問診，讓療程評估與追蹤更明確。',
+  aboutDiagnosticsC:
+    '診所搭配 OutBody 3D 體態掃描、InBody 體組成與超音波影像，將把脈問診的判斷與客觀數據相互對照，讓療程前後的變化有憑有據。',
+  careSteps: [
+    {
+      title: '初診評估',
+      desc: '依症狀需求搭配 OutBody 體態掃描、InBody 體組成分析或超音波影像，客觀紀錄基準。',
+    },
+    {
+      title: '對症施治',
+      desc: '由醫師判斷選用超微針刀、浮針、傳統或雷射針灸、美顏針與長效埋線療法。',
+    },
+    {
+      title: '用藥與復原追蹤',
+      desc: '依體質與生活作息調整中藥方劑（水藥、藥粉或藥錠），搭配姿勢修正建議定期追蹤。',
+    },
+  ],
+  diagnosticMetrics: [
+    {
+      title: 'OutBody 體態掃描',
+      sub: '站姿偏移與肌骨對稱追蹤',
+    },
+    {
+      title: 'InBody 體組成',
+      sub: '基礎代謝與肌肉脂肪分析',
+    },
+    {
+      title: '超音波影像',
+      sub: '生長板評估與組織定位',
+    },
+  ],
+  scheduleQuickSummary: '週一至週六看診（週日休診）',
+  scheduleWeekdayHours: '上午 10:00–13:30｜下午 14:00–17:30｜晚上 18:00–21:00',
+  scheduleSaturdayHours: '週六上午 09:30–13:00｜週六下午 13:30–17:00',
+  scheduleNoteShort: '週日全天休診。採預約優先制，建議提前透過線上系統或 LINE 完成掛號。',
+  scheduleNoteDetailed:
+    '週一至週六看診，週日全日休診。初診評估約需 30 分鐘，建議提前透過線上掛號或 LINE 預約。',
+  locationIllustrationCaption: '診所周邊環境示意插畫（實際導航請依地圖）',
+  closingMortarHeading: '預約森美門診',
+  closingMortarSub: '初診建議預留約 30 分鐘評估時間，歡迎線上掛號或透過 LINE 聯繫診所。',
+  closingHillsideHeading: '預約門診與療程諮詢',
+  closingMonographHeading: '線上預約與門診洽詢',
+  footerTagline: '用數據把脈，用溫度開方。',
+  footerDesc: '位於台北大安區國泰醫院後方，結合身體數據檢測與中醫辨證施治。',
+  copyright: '© 2026 森美中醫診所 Sunmay TCM Clinic',
+} as const;
+
 export interface TreatmentSummary {
   num: string;
   slug: string;

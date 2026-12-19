@@ -1,5 +1,5 @@
 ---
-import { SITE, TREATMENTS } from '../data/site';
+import { SITE, SHARED_COPY, TREATMENTS } from '../data/site';
 
 interface Props {
   isHome?: boolean;
@@ -15,8 +15,8 @@ const prefix = isHome ? '' : '/';
   <section class="closing-cta closing-cta--mortar" aria-label="門診預約">
     <div class="closing-bleed-grid">
       <div class="closing-cta-copy">
-        <h2 class="closing-heading">預約森美門診</h2>
-        <p class="closing-sub">初診建議預留約 30 分鐘評估時間，歡迎線上掛號或透過 LINE 聯繫診所。</p>
+        <h2 class="closing-heading">{SHARED_COPY.closingMortarHeading}</h2>
+        <p class="closing-sub">{SHARED_COPY.closingMortarSub}</p>
         <div class="closing-actions">
           <a
             href={SITE.bookingUrl}
@@ -24,7 +24,7 @@ const prefix = isHome ? '' : '/';
             rel="noopener noreferrer"
             class="closing-btn-primary"
           >
-            線上掛號預約 →
+            {SHARED_COPY.ctaPrimary}
           </a>
           <a href={SITE.phoneHref} class="closing-phone">{SITE.phoneDisplay}</a>
           <a
@@ -76,7 +76,7 @@ const prefix = isHome ? '' : '/';
     </svg>
     <div class="closing-hill-inner">
       <div class="container closing-hill-content">
-        <h2 class="closing-heading closing-heading--light">預約門診與療程諮詢</h2>
+        <h2 class="closing-heading closing-heading--light">{SHARED_COPY.closingHillsideHeading}</h2>
         <div class="closing-actions closing-actions--center">
           <a
             href={SITE.bookingUrl}
@@ -84,7 +84,7 @@ const prefix = isHome ? '' : '/';
             rel="noopener noreferrer"
             class="closing-btn-ivory"
           >
-            線上掛號預約 →
+            {SHARED_COPY.ctaPrimary}
           </a>
           <a href={SITE.phoneHref} class="closing-phone closing-phone--light">
             {SITE.phoneDisplay}
@@ -107,8 +107,8 @@ const prefix = isHome ? '' : '/';
   <section class="closing-cta closing-cta--monograph" aria-label="門診預約">
     <div class="closing-bleed-grid">
       <div class="closing-mono-copy">
-        <h2 class="closing-heading">線上預約與門診洽詢</h2>
-        <p class="closing-sub">台北市大安區仁愛路四段266巷15弄20號（國泰醫院後方）</p>
+        <h2 class="closing-heading">{SHARED_COPY.closingMonographHeading}</h2>
+        <p class="closing-sub">{SITE.address}{SITE.addressNote}</p>
         <div class="closing-actions">
           <a
             href={SITE.bookingUrl}
@@ -116,7 +116,7 @@ const prefix = isHome ? '' : '/';
             rel="noopener noreferrer"
             class="closing-btn-primary"
           >
-            線上掛號預約 →
+            {SHARED_COPY.ctaPrimary}
           </a>
           <a href={SITE.phoneHref} class="closing-phone">{SITE.phoneDisplay}</a>
           <a
@@ -167,12 +167,12 @@ const prefix = isHome ? '' : '/';
         />
         <p class="footer-tagline">
           {lang === 'zh'
-            ? '用數據把脈，用溫度開方。'
+            ? SHARED_COPY.footerTagline
             : 'Precision Diagnostics, Warmth in Care.'}
         </p>
         <p class="footer-desc">
           {lang === 'zh'
-            ? '位於台北大安區國泰醫院後方，結合身體數據檢測與中醫辨證施治。'
+            ? SHARED_COPY.footerDesc
             : "Located in Taipei's Da'an District behind Cathay General Hospital."}
         </p>
       </div>
@@ -209,7 +209,7 @@ const prefix = isHome ? '' : '/';
           <li>
             <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
               {lang === 'zh'
-                ? '台北市大安區仁愛路四段266巷15弄20號'
+                ? SITE.address
                 : SITE.addressEn}
             </a>
           </li>
@@ -240,7 +240,7 @@ const prefix = isHome ? '' : '/';
         />
         <p class="footer-tagline">
           {lang === 'zh'
-            ? '用數據把脈，用溫度開方。'
+            ? SHARED_COPY.footerTagline
             : 'Precision Diagnostics, Warmth in Care.'}
         </p>
       </div>
@@ -274,7 +274,7 @@ const prefix = isHome ? '' : '/';
           <ul class="footer-links">
             <li>
               <a href={SITE.mapsUrl} target="_blank" rel="noopener noreferrer">
-                {lang === 'zh' ? '仁愛路四段266巷15弄20號' : SITE.addressEn}
+                {lang === 'zh' ? SHARED_COPY.addressStreet : SITE.addressEn}
               </a>
             </li>
             <li><a href={SITE.phoneHref}>{lang === 'zh' ? SITE.phoneDisplay : SITE.phoneIntl}</a></li>
@@ -295,8 +295,8 @@ const prefix = isHome ? '' : '/';
     </div>
 
     <div class="footer-bottom">
-      <span>© 2026 森美中醫診所 Sunmay TCM Clinic</span>
-      <span class="footer-bottom-desktop-meta">台北市大安區 · 02-2701-0768</span>
+      <span>{SHARED_COPY.copyright}</span>
+      <span class="footer-bottom-desktop-meta">台北市大安區 · {SITE.phoneDisplay}</span>
     </div>
   </div>
 </footer>

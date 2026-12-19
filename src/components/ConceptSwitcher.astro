@@ -123,7 +123,7 @@ const items = [
 
     .concept-switcher {
       right: 10px;
-      bottom: 10px;
+      bottom: calc(10px + env(safe-area-inset-bottom));
       padding: 3px;
       transition: bottom 260ms var(--ease-editorial);
     }
@@ -133,13 +133,15 @@ const items = [
     }
 
     .cs-toggle {
-      padding: 5px 7px;
-      font-size: 11px;
+      padding: 7px 10px;
+      font-size: 12px;
+      min-height: 36px;
     }
 
     .cs-link {
-      padding: 5px 7px;
-      font-size: 11px;
+      padding: 7px 9px;
+      font-size: 12px;
+      min-height: 36px;
     }
   }
 </style>

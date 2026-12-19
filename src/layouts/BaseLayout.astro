@@ -126,6 +126,9 @@ const {
     ))}
   </head>
   <body id="top" class={bodyClass}>
+    <a href="#main-content" class="skip-link">
+      {lang === 'en' ? 'Skip to main content' : '跳至主要內容'}
+    </a>
     {!hideHeader && (
       <Header
         isHome={isHome}

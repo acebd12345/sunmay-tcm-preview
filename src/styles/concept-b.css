@@ -163,31 +163,47 @@ html:not([data-theme="night"]) .theme-b .hero-b-night-fx *,
   letter-spacing: 0.04em;
   color: var(--color-nav);
   white-space: nowrap;
-  border-bottom: 1px solid var(--line-gold-strong);
-  padding-bottom: 3px;
+  border-bottom: none;
+  text-decoration: underline;
+  text-decoration-color: var(--line-gold-strong);
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  padding-bottom: 0;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
 }
 
 .theme-b .hero-b-actions .btn-primary {
   border-radius: 999px;
   padding-inline: 1.9rem;
+  min-height: 46px;
 }
 
 .theme-b .hero-b-scroll {
   margin-top: auto;
   margin-bottom: 1.15rem;
   display: inline-flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
-  gap: 0.2rem;
-  font-size: 0.82rem;
-  letter-spacing: 0.14em;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.5rem 1.3rem;
+  border-radius: 999px;
+  background-color: var(--surface-base);
+  border: 1px solid var(--line-forest);
+  box-shadow: 0 4px 16px rgba(26, 26, 24, 0.16);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   color: var(--color-forest);
-  text-shadow: var(--hero-scroll-shadow);
-  transition: transform 200ms ease, color 300ms ease;
+  transition: transform 200ms ease, background-color 220ms ease, color 300ms ease;
 }
 
 .theme-b .hero-b-scroll:hover {
-  transform: translateY(3px);
+  transform: translateY(2px);
+  background-color: var(--surface-linen);
 }
 
 /* ---------- CONTOUR WAVES & SURFACES ---------- */
@@ -654,7 +670,8 @@ html:not([data-theme="night"]) .theme-b .hero-b-night-fx *,
 
 @media (max-width: 768px) {
   .theme-b .hero-b-canvas {
-    aspect-ratio: 9 / 16;
+    aspect-ratio: auto;
+    height: clamp(440px, calc(100svh - 188px), 600px);
     max-height: none;
     min-height: 0;
   }
@@ -668,7 +685,7 @@ html:not([data-theme="night"]) .theme-b .hero-b-night-fx *,
     object-position: center bottom;
   }
   .theme-b .hero-b-overlay {
-    padding-top: 13%;
+    padding-top: 1.85rem;
     padding-inline: 1.25rem;
   }
   .theme-b .hero-b-title {
@@ -682,21 +699,22 @@ html:not([data-theme="night"]) .theme-b .hero-b-night-fx *,
     margin-bottom: 0.9rem;
   }
   .theme-b .hero-b-scroll {
-    margin-bottom: 0.7rem;
+    margin-bottom: 1rem;
   }
   .theme-b main#main-content {
     display: flex;
     flex-direction: column;
   }
   .theme-b .hero-b { order: 1; }
-  .theme-b #schedule { order: 2; }
-  .theme-b #treatments { order: 3; padding-top: 2.35rem !important; }
-  .theme-b #doctor { order: 4; }
-  .theme-b #about { order: 5; }
-  .theme-b #environment { order: 6; }
-  .theme-b #testimonials { order: 7; }
-  .theme-b #faq { order: 8; }
-  .theme-b #location { order: 9; padding-top: 2rem !important; padding-bottom: 2.5rem; }
+  .theme-b .m-shortcut-bar { order: 2; }
+  .theme-b #schedule { order: 3; }
+  .theme-b #treatments { order: 4; padding-top: 2.35rem !important; }
+  .theme-b #doctor { order: 5; }
+  .theme-b #about { order: 6; }
+  .theme-b #environment { order: 7; }
+  .theme-b #testimonials { order: 8; }
+  .theme-b #faq { order: 9; }
+  .theme-b #location { order: 10; padding-top: 2rem !important; padding-bottom: 2.5rem; }
   .theme-b .b-wave { display: none; }
 
   .theme-b .b-band-sage,
